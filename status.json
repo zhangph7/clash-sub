@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T22:11:15+08:00",
+  "generated_at": "2026-12-25T06:50:33+08:00",
   "repository": "zhangph7/clash-sub",
   "merged": {
-    "proxies": 7812,
-    "bytes": 3305489,
-    "sha256": "1ed4b7f90a4e0830084eb34e8020ec3b1ecb863c26bcd58eed91c0c0a4842da7"
+    "proxies": 8044,
+    "bytes": 3420506,
+    "sha256": "ea5c57475f2e48ec7b5e9a6788697d59ee86d94e95e240e7828cf2ef248aaa3c"
   },
   "sources": [
     {
@@ -14,13 +14,13 @@
       "merge_requested": true,
       "status": "ok",
       "reason": "",
-      "proxies": 2334,
+      "proxies": 2594,
       "used_in_merge": true,
-      "merged_proxies": 2334,
-      "upstream_updated_at": "2026-12-24T06:34:12Z",
-      "upstream_commit": "0d6d430536c06f940a5209cedd00e8d38d225041",
-      "fetched_from": "https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/clash-20261224.yaml",
-      "sha256": "3c666c522ae055632de1e708e718504d5ce1d94e1bc48da146e5e57f36258021"
+      "merged_proxies": 2594,
+      "upstream_updated_at": "2026-12-24T17:23:06Z",
+      "upstream_commit": "205268ff041794fa6967cd082394aed50227c421",
+      "fetched_from": "https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/clash-20261225.yaml",
+      "sha256": "6f5e4563615167246bc4d770fb36d49bb695c303c7789e7a08ed845f45301dbb"
     },
     {
       "slug": "yy1588133",
@@ -43,14 +43,14 @@
       "tier": "priority",
       "merge_requested": false,
       "status": "invalid_yaml",
-      "reason": "YAML 解析失败：expected ',' or '}', but got '<scalar>'（第 82 行，第 17 列）",
+      "reason": "YAML 解析失败：expected ',' or '}', but got '<scalar>'（第 84 行，第 17 列）",
       "proxies": null,
       "used_in_merge": false,
       "merged_proxies": null,
-      "upstream_updated_at": "2026-12-24T12:00:57Z",
-      "upstream_commit": "d57cf245d978cf2e657c12a50583a4fc5bc3ff80",
+      "upstream_updated_at": "2026-12-24T19:19:42Z",
+      "upstream_commit": "afbdaeaed6d70b14df8c8495949ebb4c1567cc10",
       "fetched_from": "https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub.yaml",
-      "sha256": "1e559a2cf46a893c254dc0cef6897f34c7472873f49b88008814de374a198559"
+      "sha256": "99b9eea6a34b2c77fd55f098bcce828bf31a205b5180cd4a79d7625e6c16f551"
     },
     {
       "slug": "looomix",
@@ -59,13 +59,13 @@
       "merge_requested": true,
       "status": "ok",
       "reason": "",
-      "proxies": 4749,
+      "proxies": 4712,
       "used_in_merge": true,
-      "merged_proxies": 4592,
-      "upstream_updated_at": "2026-12-24T05:49:11Z",
-      "upstream_commit": "266565a49c78196783dafdc21d5e89ada39efd3f",
+      "merged_proxies": 4564,
+      "upstream_updated_at": "2026-12-24T18:37:28Z",
+      "upstream_commit": "27f11373c1acf246c0eb472da22506a221b06371",
       "fetched_from": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/config.yaml",
-      "sha256": "943e63cc847db5190bb18e0b3bca1c61b388efe881d25b693de7c416f43ea428"
+      "sha256": "8f253a502fa21bbd5c539c0426864419bd486a495e664c8181552b975accc25e"
     },
     {
       "slug": "free-nodes",
@@ -77,10 +77,10 @@
       "proxies": null,
       "used_in_merge": false,
       "merged_proxies": null,
-      "upstream_updated_at": "2026-12-23T21:34:23Z",
-      "upstream_commit": "dfb8d4144f0bd4b0bbf55f095938c21122570c0f",
-      "fetched_from": "https://raw.githubusercontent.com/free-nodes/clashfree/main/clash20261224.yml",
-      "sha256": "d0c6cdcc6596b8afffa3d57b5080d766fb5be8f0f45ce95ef024025a552626d2"
+      "upstream_updated_at": "2026-12-24T21:31:54Z",
+      "upstream_commit": "703596d659ebc707aa2ba48443566c0eec35b44e",
+      "fetched_from": "https://cdn.jsdelivr.net/gh/free-nodes/clashfree@main/clash20261225.yml",
+      "sha256": "03a671411bffdedf10f523a3945ce26415690685c0e975049bed207660c54cee"
     },
     {
       "slug": "passionsu",
@@ -92,9 +92,9 @@
       "proxies": 544,
       "used_in_merge": true,
       "merged_proxies": 102,
-      "upstream_updated_at": "2026-12-24T05:59:45Z",
-      "upstream_commit": "b3111aebeb21ed597a9a0a092b4ae0960d4b342a",
-      "fetched_from": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/all.yaml",
+      "upstream_updated_at": "2026-12-24T21:18:57Z",
+      "upstream_commit": "407ff10d047861c921c3926ff14d3e83fe6c9507",
+      "fetched_from": "https://cdn.jsdelivr.net/gh/passionsu-su/free-nodes@main/clash/all.yaml",
       "sha256": "7edcfe4e7485590ce7a4501886f95c5525cff108ab5d5b242b81698b227f2eab"
     },
     {
@@ -124,7 +124,7 @@
       "merged_proxies": null,
       "upstream_updated_at": "2026-12-24T11:10:40Z",
       "upstream_commit": "720a6020eb79ef50f8c2c31784394e676012967b",
-      "fetched_from": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml",
+      "fetched_from": "https://cdn.jsdelivr.net/gh/Barabama/FreeNodes@main/nodes/merged.yaml",
       "sha256": "24bd76ee65bd71b90a1571be206a72acced8455878eb5356ce2e47fdd024721c"
     },
     {
@@ -139,7 +139,7 @@
       "merged_proxies": null,
       "upstream_updated_at": "2026-12-20T17:21:01Z",
       "upstream_commit": "1391cf092d01d13775f0834a9fdd63b833177de8",
-      "fetched_from": "https://raw.githubusercontent.com/free18/v2ray/main/c.yaml",
+      "fetched_from": "https://cdn.jsdelivr.net/gh/free18/v2ray@main/c.yaml",
       "sha256": "3d46aeb92851f8ae75f74e05d8ed6c29b247ee8bbd0c89f63babaf973c43d8da"
     },
     {
@@ -164,13 +164,13 @@
       "merge_requested": false,
       "status": "ok",
       "reason": "",
-      "proxies": 2454,
+      "proxies": 2464,
       "used_in_merge": false,
       "merged_proxies": null,
-      "upstream_updated_at": "2026-12-23T17:03:25Z",
-      "upstream_commit": "030baaae0ba7851e02a123b8589dcbeb69a1904b",
+      "upstream_updated_at": "2026-12-24T17:04:28Z",
+      "upstream_commit": "e45a0beb2e5cdc4ce2ec731f445f73c58b3efa60",
       "fetched_from": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
-      "sha256": "1bc43f06cae686997be533b79bc758b146a67f0b976bddeabe9eb8af343e47b7"
+      "sha256": "d909b8eb0a081a30d512ab5160b68b52feb499859b1ce91cf415cc9145cf82c3"
     }
   ]
 }
