@@ -24,7 +24,7 @@ https://gh-proxy.com/raw.githubusercontent.com/zhangph7/clash-sub/main/clash.yam
 
 ### 轻量单源（推荐第一次先用这个）
 
-`yy1588133/proxy-pool` 的订阅（最新一次检查约 800 节点，数字随上游更新变动），自带按地区分组的策略组：
+`yy1588133/proxy-pool` 的订阅（最新一次检查 741 节点，数字随上游更新变动），自带按地区分组的策略组：
 
 ```text
 https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/yy1588133.yaml
@@ -65,14 +65,14 @@ https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/passionsu.yaml
 3. 通过检查的来源写入 `configs/<slug>.yaml`；4 个优先源按「除节点名外完全相同即去重」的规则并入 `clash.yaml`。
 4. 生成 `status.md`、`status.json`，由 Actions 用内置 `GITHUB_TOKEN` 提交回仓库。
 
-### 本次检查发现（2026-12-24 17:05 北京时间）
+### 本次检查发现（2026-12-24 17:07 北京时间）
 
 | 来源 | 结果 |
 |---|---|
 | danmaifu/mianfeijiedian | ✅ 有效，2334 节点 |
-| yy1588133/proxy-pool | ✅ 有效，826 节点（16:28 检查时是 741，与所给推荐一致） |
+| yy1588133/proxy-pool | ✅ 有效，741 节点（与所给推荐一致） |
 | looomix/Node-Configs | ✅ 有效，4749 节点 |
-| passionsu-su/free-nodes | ✅ 有效，582 节点 |
+| passionsu-su/free-nodes | ✅ 有效，544 节点 |
 | ermaozi/get_subscribe | ✅ 有效，321 节点 |
 | anaer/Sub | ✅ 有效，2454 节点 |
 | Barabama/FreeNodes | ✅ 有效，4327 节点 |
