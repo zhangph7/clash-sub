@@ -1,7 +1,7 @@
 # 数据源检查状态
 
-最近检查：**2026-12-24 17:05:54（北京时间）**  
-结果：共 11 个来源，7 个通过检查，4 个跳过。主订阅并入 4 个来源，去重后共 **7833** 个节点。
+最近检查：**2026-12-24 17:07:18（北京时间）**  
+结果：共 11 个来源，7 个通过检查，4 个跳过。主订阅并入 4 个来源，去重后共 **7744** 个节点。
 
 > 这里只检查订阅能否下载、YAML 是否有效、节点数量是否合理，**没有做真实连通性测试，也不代表节点安全或可用**。
 
@@ -10,11 +10,11 @@
 | 来源 | 状态 | 节点数 | 并入主订阅 | 源最近提交（北京时间） | 说明 |
 |---|---:|---:|---:|---|---|
 | [danmaifu/mianfeijiedian](https://github.com/danmaifu/mianfeijiedian) | ✅ 有效 | 2334 | ✅ 2334 | 2026-12-24 14:34 | 每日更新；文件名带日期 |
-| [yy1588133/proxy-pool](https://github.com/yy1588133/proxy-pool) | ✅ 有效 | 826 | ✅ 821 | 2026-12-24 14:20 | 每 6 小时更新；自带策略组 |
+| [yy1588133/proxy-pool](https://github.com/yy1588133/proxy-pool) | ✅ 有效 | 741 | ✅ 739 | 2026-12-24 14:20 | 每 6 小时更新；自带策略组 |
 | [mfuu/FreeProxies](https://github.com/mfuu/FreeProxies) | ⏭️ YAML 无效 | — | — | 2026-12-24 09:00 | YAML 解析失败：expected ',' or '}', but got '<scalar>'（第 81 行，第 17 列） |
-| [looomix/Node-Configs](https://github.com/looomix/Node-Configs) | ✅ 有效 | 4749 | ✅ 4598 | 2026-12-24 13:49 | 每 12 小时更新；Mihomo 配置 |
+| [looomix/Node-Configs](https://github.com/looomix/Node-Configs) | ✅ 有效 | 4749 | ✅ 4606 | 2026-12-24 13:49 | 每 12 小时更新；Mihomo 配置 |
 | [free-nodes/clashfree](https://github.com/free-nodes/clashfree) | ⏭️ 占位节点 | — | — | 2026-12-24 05:34 | 占位节点（1 个，RFC 5737 测试地址） |
-| [passionsu-su/free-nodes](https://github.com/passionsu-su/free-nodes) | ✅ 有效 | 582 | ✅ 80 | 2026-12-24 13:59 | 带测速结果的聚合节点 |
+| [passionsu-su/free-nodes](https://github.com/passionsu-su/free-nodes) | ✅ 有效 | 544 | ✅ 65 | 2026-12-24 13:59 | 带测速结果的聚合节点 |
 | [clashv2ray-hub/clashfree](https://github.com/clashv2ray-hub/clashfree) | ⏭️ 空文件 | — | — | 2026-06-03 12:27 | 源文件为空（0 字节） |
 
 ## 其他 GitHub 来源
