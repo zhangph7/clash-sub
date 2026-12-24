@@ -65,7 +65,7 @@ https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/passionsu.yaml
 3. 通过检查的来源写入 `configs/<slug>.yaml`；4 个优先源按「除节点名外完全相同即去重」的规则并入 `clash.yaml`。
 4. 生成 `status.md`、`status.json`，由 Actions 用内置 `GITHUB_TOKEN` 提交回仓库。
 
-### 本次检查发现（2026-12-24 17:07 北京时间）
+### 本次检查发现（2026-12-24 17:09 北京时间）
 
 | 来源 | 结果 |
 |---|---|
