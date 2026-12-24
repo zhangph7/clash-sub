@@ -22,7 +22,17 @@ https://gh-proxy.com/raw.githubusercontent.com/zhangph7/clash-sub/main/clash.yam
 
 主订阅把 4 个优先源（`danmaifu`、`yy1588133`、`looomix`、`passionsu`）通过检查的节点去重后合并，节点名前的标签分别是 `DM｜`、`YY｜`、`LO｜`、`PS｜`。策略组「🚀 节点选择」里可以选「♻️ 自动选择」或按来源分组。
 
-### 轻量单源（推荐第一次先用这个）
+### 测速精选轻量版（2026-12-24 快照，17 个节点）
+
+```text
+https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-fast.yaml
+```
+
+按实测结果选出的 17 个节点：`📲 Telegram 最快` 10 个、`⬇️ 下载最快` 10 个（3 个重叠），另有 `⚡ 综合自动`。默认策略组是 Telegram 最快；需要下载时请切换到「⬇️ 下载最快」。Telegram 常用域名和官方 CIDR 已单独规则分流。
+
+这是一次性测速快照，**不会自动更新**；完整测试方法、Top 10 排名和两轮数据见 [speedtest.md](speedtest.md) 与 [speedtest.json](speedtest.json)。免费节点变化很快，失效后换回下面会自动更新的单源版即可。
+
+### 单源轻量版（741 节点）
 
 `yy1588133/proxy-pool` 的订阅（最新一次检查 741 节点，数字随上游更新变动），自带按地区分组的策略组：
 
@@ -44,7 +54,7 @@ https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/passionsu.yaml
 
 1. 用支持 **Mihomo / Clash Meta 内核**的客户端，例如 Clash Verge Rev、FlClash、Clash Meta for Android。
 2. 在「订阅 / Profiles」里新建订阅，粘贴上面的 URL，保存后点「更新」。
-3. 选一个策略组，先做延迟测试；建议先用 `configs/yy1588133.yaml`，节点少一些，加载更快。
+3. 选一个策略组，先做延迟测试；建议先用 `clash-fast.yaml`（17 节点，测速精选），失效后换用 `configs/yy1588133.yaml` 或主订阅。
 4. 使用过程中如果节点大面积失效，点一下「更新订阅」即可；免费节点的存活时间通常很短。
 
 说明：
@@ -129,7 +139,9 @@ CDN_FIRST=1 python3 scripts/update.py
 | 文件 | 作用 |
 |---|---|
 | `clash.yaml` | 主订阅，优先源去重聚合 |
+| `clash-fast.yaml` | 2026-12-24 测速精选轻量版（17 节点，一次性快照） |
 | `configs/*.yaml` | 通过检查的单源镜像 |
+| `speedtest.md` / `speedtest.json` | 测速方法、Top 10 排名和机器可读结果 |
 | `status.md` / `status.json` | 最近一次检查结果 |
 | `scripts/update.py` | 下载、校验、聚合、写状态 |
 | `.github/workflows/update.yml` | 每 6 小时自动运行并提交 |

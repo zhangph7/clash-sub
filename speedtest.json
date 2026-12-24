@@ -1,0 +1,315 @@
+{
+  "generated_at": "2026-12-24T17:54:09+08:00",
+  "repo": "zhangph7/clash-sub",
+  "subscription": "https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-fast.yaml",
+  "counts": {
+    "candidates": 12425,
+    "telegram_round1_ok": 471,
+    "telegram_round2_ok": 291,
+    "download_1mib_ok": 251,
+    "download_3mib_ok": 47,
+    "download_5mib_both_ok": 23,
+    "telegram_selected": 10,
+    "download_selected": 10,
+    "unique_selected": 17
+  },
+  "method": {
+    "core": "Mihomo v1.19.35",
+    "telegram_probe_url": "https://telegram.org/",
+    "telegram_method": "Mihomo delay API (HEAD), 3000 ms timeout, expected HTTP 200; two rounds, mean used for ranking",
+    "download_probe_url": "https://speed.cloudflare.com/__down?bytes=...",
+    "download_method": "real transfer; 1 MiB initial, 3 MiB shortlist, two 5 MiB sequential rounds; mean used for ranking"
+  },
+  "telegram_top10": [
+    {
+      "rank": 1,
+      "name": "LO｜🇩🇪 DE-Vless-1853",
+      "delay_ms_avg": 183,
+      "delays_ms": [
+        158,
+        208
+      ],
+      "type": "vless",
+      "server": "77.90.10.141",
+      "port": 8080
+    },
+    {
+      "rank": 2,
+      "name": "LO｜SS-594",
+      "delay_ms_avg": 200.5,
+      "delays_ms": [
+        228,
+        173
+      ],
+      "type": "ss",
+      "server": "3.70.248.44",
+      "port": 443
+    },
+    {
+      "rank": 3,
+      "name": "LO｜🇩🇪 DE-Vless-440",
+      "delay_ms_avg": 201,
+      "delays_ms": [
+        207,
+        195
+      ],
+      "type": "vless",
+      "server": "159.200.231.13",
+      "port": 443
+    },
+    {
+      "rank": 4,
+      "name": "LO｜🇫🇮 FI-Vless-1635",
+      "delay_ms_avg": 201,
+      "delays_ms": [
+        215,
+        187
+      ],
+      "type": "vless",
+      "server": "5.178.85.33",
+      "port": 443
+    },
+    {
+      "rank": 5,
+      "name": "YY｜[freeSub#016] D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_c17cf2b2",
+      "delay_ms_avg": 206,
+      "delays_ms": [
+        190,
+        222
+      ],
+      "type": "ss",
+      "server": "18.170.86.246",
+      "port": 443
+    },
+    {
+      "rank": 6,
+      "name": "YY｜[freeSub#059] D🔴🇫🇷hos[💬🔮🧩🎵]_dokng.com_a19a479b",
+      "delay_ms_avg": 206,
+      "delays_ms": [
+        206,
+        206
+      ],
+      "type": "hysteria",
+      "server": "62.210.124.132",
+      "port": 24667
+    },
+    {
+      "rank": 7,
+      "name": "LO｜🇬🇧 GB-Vless-795",
+      "delay_ms_avg": 208,
+      "delays_ms": [
+        202,
+        214
+      ],
+      "type": "vless",
+      "server": "178.107.58.9",
+      "port": 443
+    },
+    {
+      "rank": 8,
+      "name": "YY｜[freeSub#054] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c52f2f9b",
+      "delay_ms_avg": 211.5,
+      "delays_ms": [
+        216,
+        207
+      ],
+      "type": "http",
+      "server": "193.176.84.31",
+      "port": 9002
+    },
+    {
+      "rank": 9,
+      "name": "YY｜[freeSub#046] D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_caa83497",
+      "delay_ms_avg": 212,
+      "delays_ms": [
+        214,
+        210
+      ],
+      "type": "http",
+      "server": "193.176.84.23",
+      "port": 9002
+    },
+    {
+      "rank": 10,
+      "name": "LO｜🇬🇧 GB-Vless-793",
+      "delay_ms_avg": 213,
+      "delays_ms": [
+        224,
+        202
+      ],
+      "type": "vless",
+      "server": "178.107.58.7",
+      "port": 443
+    }
+  ],
+  "download_top10": [
+    {
+      "rank": 1,
+      "name": "LO｜🇭🇰 HK-SS-1054",
+      "speed_mbps_avg": 16.49,
+      "speeds_mbps": [
+        16.89,
+        16.1
+      ],
+      "telegram_delay_ms": 518.5,
+      "telegram_delay_rounds": [
+        312,
+        725
+      ],
+      "type": "ss",
+      "server": "82.38.81.33",
+      "port": 35551
+    },
+    {
+      "rank": 2,
+      "name": "YY｜[freeSub#016] D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_c17cf2b2",
+      "speed_mbps_avg": 15.3,
+      "speeds_mbps": [
+        15.75,
+        14.85
+      ],
+      "telegram_delay_ms": 206,
+      "telegram_delay_rounds": [
+        190,
+        222
+      ],
+      "type": "ss",
+      "server": "18.170.86.246",
+      "port": 443
+    },
+    {
+      "rank": 3,
+      "name": "LO｜🇫🇮 FI-Vless-1635",
+      "speed_mbps_avg": 14.47,
+      "speeds_mbps": [
+        13.82,
+        15.11
+      ],
+      "telegram_delay_ms": 201,
+      "telegram_delay_rounds": [
+        215,
+        187
+      ],
+      "type": "vless",
+      "server": "5.178.85.33",
+      "port": 443
+    },
+    {
+      "rank": 4,
+      "name": "YY｜[freeSub#018] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d16eb79e",
+      "speed_mbps_avg": 13.71,
+      "speeds_mbps": [
+        13.7,
+        13.73
+      ],
+      "telegram_delay_ms": 368.5,
+      "telegram_delay_rounds": [
+        367,
+        370
+      ],
+      "type": "http",
+      "server": "172.64.68.89",
+      "port": 443
+    },
+    {
+      "rank": 5,
+      "name": "PS｜[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_a773897f | 140ms",
+      "speed_mbps_avg": 13.71,
+      "speeds_mbps": [
+        14.48,
+        12.93
+      ],
+      "telegram_delay_ms": 337.5,
+      "telegram_delay_rounds": [
+        337,
+        338
+      ],
+      "type": "http",
+      "server": "138.199.35.219",
+      "port": 9002
+    },
+    {
+      "rank": 6,
+      "name": "LO｜SS-594",
+      "speed_mbps_avg": 13.7,
+      "speeds_mbps": [
+        16.8,
+        10.6
+      ],
+      "telegram_delay_ms": 200.5,
+      "telegram_delay_rounds": [
+        228,
+        173
+      ],
+      "type": "ss",
+      "server": "3.70.248.44",
+      "port": 443
+    },
+    {
+      "rank": 7,
+      "name": "LO｜SS-421",
+      "speed_mbps_avg": 13.67,
+      "speeds_mbps": [
+        13.98,
+        13.37
+      ],
+      "telegram_delay_ms": 289,
+      "telegram_delay_rounds": [
+        217,
+        361
+      ],
+      "type": "ss",
+      "server": "18.193.83.52",
+      "port": 443
+    },
+    {
+      "rank": 8,
+      "name": "DM｜🇺🇸US_198|7.7MB/s|K001-260618 [b2de528b4ce5]",
+      "speed_mbps_avg": 12.98,
+      "speeds_mbps": [
+        13.09,
+        12.88
+      ],
+      "telegram_delay_ms": 373,
+      "telegram_delay_rounds": [
+        373
+      ],
+      "type": "http",
+      "server": "172.64.68.89",
+      "port": 443
+    },
+    {
+      "rank": 9,
+      "name": "YY｜[freeSub#004] D🔴🇺🇸hos[🤖🔮🧩🎵]_dokng.com_1db8b948",
+      "speed_mbps_avg": 12.71,
+      "speeds_mbps": [
+        14.39,
+        11.03
+      ],
+      "telegram_delay_ms": 430,
+      "telegram_delay_rounds": [
+        430
+      ],
+      "type": "hysteria",
+      "server": "137.175.82.41",
+      "port": 25673
+    },
+    {
+      "rank": 10,
+      "name": "YY｜[freeSub#082] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_e1a5b654",
+      "speed_mbps_avg": 12.62,
+      "speeds_mbps": [
+        12.53,
+        12.72
+      ],
+      "telegram_delay_ms": 410,
+      "telegram_delay_rounds": [
+        395,
+        425
+      ],
+      "type": "hysteria",
+      "server": "137.175.82.44",
+      "port": 25673
+    }
+  ]
+}
