@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T11:05:41+08:00",
+  "generated_at": "2026-12-25T13:56:18+08:00",
   "repository": "zhangph7/clash-sub",
   "merged": {
-    "proxies": 8090,
-    "bytes": 3450879,
-    "sha256": "77b778111a0db867df315a1b618dd9a3d7e416ed79c333fe05c881a09f3ed4e9"
+    "proxies": 8412,
+    "bytes": 3628472,
+    "sha256": "92f0cd54bb3bd39defade8e0e8f03b077fc55dfb39dbfa870b269d86f61572c7"
   },
   "sources": [
     {
@@ -59,13 +59,13 @@
       "merge_requested": true,
       "status": "ok",
       "reason": "",
-      "proxies": 4712,
+      "proxies": 4940,
       "used_in_merge": true,
-      "merged_proxies": 4546,
-      "upstream_updated_at": "2026-12-24T18:37:28Z",
-      "upstream_commit": "27f11373c1acf246c0eb472da22506a221b06371",
+      "merged_proxies": 4745,
+      "upstream_updated_at": "2026-12-25T05:39:50Z",
+      "upstream_commit": "7d1805ef536cec0c9a8b0774841042c77787a0f7",
       "fetched_from": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/config.yaml",
-      "sha256": "8f253a502fa21bbd5c539c0426864419bd486a495e664c8181552b975accc25e"
+      "sha256": "01e07bf664f546a934eb1d23f42c3373529cff5ed4caa8b3a431a17adbe5b0c6"
     },
     {
       "slug": "ruk1ng001",
@@ -74,13 +74,13 @@
       "merge_requested": true,
       "status": "ok",
       "reason": "",
-      "proxies": 373,
+      "proxies": 346,
       "used_in_merge": true,
-      "merged_proxies": 81,
-      "upstream_updated_at": "2026-12-24T04:07:04Z",
-      "upstream_commit": "28c77e9450c59365cfc10ff793fda48c433607da",
+      "merged_proxies": 171,
+      "upstream_updated_at": "2026-12-25T04:15:59Z",
+      "upstream_commit": "a2e105fa58a9b7939a6d08a60f9995d1f7800bc1",
       "fetched_from": "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml",
-      "sha256": "6881dd434fbe3c3c83088b00edb7ef4f831a40739628e6e5953b1e26eb031a1a"
+      "sha256": "1c237d255cd0966e845b2e4036590eb87e96da55be4ee50dd4c47ccba34403e1"
     },
     {
       "slug": "free-nodes",
@@ -104,13 +104,13 @@
       "merge_requested": true,
       "status": "ok",
       "reason": "",
-      "proxies": 565,
+      "proxies": 597,
       "used_in_merge": true,
-      "merged_proxies": 40,
-      "upstream_updated_at": "2026-12-24T21:18:57Z",
-      "upstream_commit": "407ff10d047861c921c3926ff14d3e83fe6c9507",
+      "merged_proxies": 73,
+      "upstream_updated_at": "2026-12-25T05:54:57Z",
+      "upstream_commit": "3662a9fbe38af71d0db57ee6e94f0c1f7d532d0d",
       "fetched_from": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/all.yaml",
-      "sha256": "eac09843affff814c413e084c0c5ae276bc042bf1303524275d83630b98ce8ed"
+      "sha256": "48e32bc2cc54ac6fb257d9469c1c3ea0ef12ce3351b88acccf70c2f5b1ac2519"
     },
     {
       "slug": "clashv2ray-hub",
