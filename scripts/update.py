@@ -87,6 +87,16 @@ SOURCES: list[dict[str, Any]] = [
         "note": "每 12 小时更新；Mihomo 配置",
     },
     {
+        "slug": "ruk1ng001",
+        "tag": "RK",
+        "repo": "Ruk1ng001/freeSub",
+        "branch": "main",
+        "path": "clash.yaml",
+        "tier": "priority",
+        "merge": True,
+        "note": "作者称实测筛选；更新频繁",
+    },
+    {
         "slug": "free-nodes",
         "tag": "FN",
         "repo": "free-nodes/clashfree",
@@ -156,6 +166,18 @@ SOURCES: list[dict[str, Any]] = [
         "merge": False,
         "note": "Clash 订阅",
     },
+    {
+        "slug": "nodesfree",
+        "tag": "NF",
+        "repo": "nodesfree/nodesfree.github.io",
+        "branch": "main",
+        "path": "clashnode/clash.yaml",
+        "url": "https://nodesfree.github.io/clashnode/clash.yaml",
+        "tier": "other",
+        "merge": False,
+        "note": "GitHub Pages；每 3 小时更新",
+        "no_meta": True,
+    },
 ]
 
 
@@ -220,6 +242,8 @@ def mirror_order() -> tuple[str, ...]:
 
 
 def url_for(src: dict[str, Any], path: str, mirror: str) -> str:
+    if src.get("url"):
+        return str(src["url"])
     if mirror == "cdn":
         return f"https://cdn.jsdelivr.net/gh/{src['repo']}@{src['branch']}/{path}"
     return f"https://raw.githubusercontent.com/{src['repo']}/{src['branch']}/{path}"
@@ -242,8 +266,9 @@ def fetch_source(src: dict[str, Any]) -> dict[str, Any]:
     """Return the first successfully downloaded copy of a source."""
     errors: list[str] = []
     saw_empty = False
+    mirrors = ("url",) if src.get("url") else mirror_order()
     for path in source_paths(src):
-        for mirror in mirror_order():
+        for mirror in mirrors:
             url = url_for(src, path, mirror)
             try:
                 body = fetch_url(url)
@@ -268,6 +293,8 @@ def fetch_source(src: dict[str, Any]) -> dict[str, Any]:
 
 def upstream_meta(src: dict[str, Any], path: str) -> dict[str, Any] | None:
     """Ask the GitHub API for the latest commit touching the source file."""
+    if src.get("no_meta"):
+        return None
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     quoted_path = urllib.parse.quote(path, safe="")
     url = (
