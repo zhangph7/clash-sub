@@ -1,5 +1,5 @@
 # clash-fast.yaml — speedtest-selected lightweight profile
-# Generated: 2026-12-24 22:35:16 UTC+08:00 (snapshot, not auto-refreshed)
+# Generated: 2026-12-25 11:27:55 UTC+08:00 (snapshot, not auto-refreshed)
 # Telegram: top 10 by two-round average delay to https://telegram.org/
 # Download: top 10 by two-round average 5 MiB speed from speed.cloudflare.com
 # Details: speedtest.md / speedtest.json
@@ -34,25 +34,54 @@
   - "time.*.com"
   - "*.stun.*.*"
 "proxies":
-- "name": "YY｜[zhuhaiuk#006] DE - zhuhai.uk 02"
-  "type": "http"
-  "server": "158.173.154.3"
-  "port": 9002
-  "username": "null"
-  "password": "null"
+- "cipher": "2022-blake3-chacha20-poly1305"
+  "name": "YY｜[freeSub#016] D\U0001F534\U0001F1E9\U0001F1EAmob[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_c17cf2b2"
+  "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+  "port": 443
+  "server": "18.170.86.246"
+  "type": "ss"
+- "name": "YY｜[zhuhaiuk#024] TH - zhuhai.uk 12"
+  "type": "vless"
+  "server": "119.59.98.52"
+  "port": 443
+  "uuid": "64f1b1f0-6544-41c0-9ebf-c57997383b63"
+  "udp": true
+  "network": "tcp"
   "tls": true
-  "skip-cert-verify": true
-- "alterId": 0
-  "cipher": "auto"
-  "name": "YY｜[AutoMerge#006] \U0001F1E9\U0001F1EA 德国 | DEU 13"
-  "port": 1270
-  "server": "95.177.109.35"
-  "servername": "xmfhlpy.com"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "vmess"
-  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-- "name": "LO｜\U0001F1EB\U0001F1EE FI-Vless-1635"
+  "servername": "www.cloudflare.com"
+  "client-fingerprint": "chrome"
+  "reality-opts":
+    "public-key": "bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A"
+    "short-id": "a6d88500078b6e0e"
+- "name": "YY｜[zhuhaiuk#023] DE - zhuhai.uk 02"
+  "type": "ss"
+  "server": "3.127.220.86"
+  "port": 443
+  "cipher": "2022-blake3-chacha20-poly1305"
+  "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  "udp": true
+- "name": "EM｜\U0001F1E9\U0001F1EA 德国 | DEU 9"
+  "server": "34.242.86.74"
+  "port": 443
+  "type": "ss"
+  "cipher": "2022-blake3-chacha20-poly1305"
+  "password": "y9RqGlm3DxwvmFxl+wmbCcCkxdN6gnFU7RNd02+u3rs="
+  "udp": true
+- "name": "EM｜\U0001F1E9\U0001F1EA 德国 | DEU"
+  "server": "18.170.86.246"
+  "port": 443
+  "type": "ss"
+  "cipher": "2022-blake3-chacha20-poly1305"
+  "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+  "udp": true
+- "name": "LO｜SS-608"
+  "type": "ss"
+  "server": "34.244.181.74"
+  "port": 443
+  "cipher": "2022-blake3-chacha20-poly1305"
+  "password": "vVa973vgk9WS+wcjL7DujT0DBtTelUl6hUJLjX3Noe8="
+  "udp": true
+- "name": "LO｜\U0001F1EB\U0001F1EE FI-Vless-1450"
   "type": "vless"
   "server": "5.178.85.33"
   "port": 443
@@ -62,133 +91,112 @@
   "tls": true
   "servername": "vk.mensnewspaper.ru"
   "client-fingerprint": "ios"
-- "name": "YY｜[freeSub#283] D\U0001F534\U0001F1E9\U0001F1EAhos[\U0001F916\U0001F4AC\U0001F3B5\U0001F3AE]_dokng.com_f53c6917"
-  "port": 9002
-  "server": "158.173.154.1"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "x-toolall-mihomo": true
-- "name": "YY｜[freeSub#021] D\U0001F534\U0001F1E9\U0001F1EAhos[\U0001F916\U0001F4AC\U0001F9E9\U0001F3B5]_dokng.com_8d208906"
-  "password": "None"
-  "port": 9002
-  "server": "158.173.154.4"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "x-toolall-mihomo": true
-- "name": "LO｜\U0001F1F5\U0001F1F1 PL-Vless-807"
+- "name": "LO｜\U0001F1EA\U0001F1EA EE-Vless-103"
   "type": "vless"
-  "server": "178.20.46.61"
-  "port": 2053
-  "uuid": "ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426"
+  "server": "132.243.65.220"
+  "port": 8443
+  "uuid": "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
   "udp": true
-  "flow": "xtls-rprx-vision"
   "tls": true
-  "servername": "spbu.ru"
-  "client-fingerprint": "chrome"
-  "reality-opts":
-    "public-key": "e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ"
-    "short-id": "be6f7f3b9e3a816c"
-- "name": "LO｜\U0001F1FA\U0001F1F8 US-Vmess-391"
+  "servername": "ee3.relayhub.icu"
+  "client-fingerprint": "firefox"
+  "alpn":
+  - "h2"
+  - "http/1.1"
+  "network": "xhttp"
+  "xhttp-opts":
+    "path": "/connect"
+    "mode": "packet-up"
+- "name": "DM｜\U0001F1FA\U0001F1F8US_191|5.3MB/s|K001-260618 [b2de528b4ce5]"
+  "password": ""
+  "port": 443
+  "server": "172.64.68.89"
+  "skip-cert-verify": true
+  "sub_tag": "K001-260618"
+  "tls": true
+  "type": "http"
+  "username": ""
+  "udp": true
+- "name": "DM｜\U0001F1FA\U0001F1F8US_26|8.2MB/s|R002-260618 [f60433afb5c8]"
+  "port": 9002
+  "server": "138.199.35.196"
+  "skip-cert-verify": true
+  "sub_tag": "R002-260618"
+  "tls": true
+  "type": "http"
+  "udp": true
+- "name": "YY｜[AutoMerge#001] \U0001F1E9\U0001F1EA250440 | ⚡️Telegram = t.me/S..."
+  "password": "f50c6965-df53-46fb-8015-bb7633af6835"
+  "port": 57733
+  "server": "45.132.245.195"
+  "skip-cert-verify": true
+  "sni": "qq.edgeo.site"
+  "tls": false
+  "type": "hysteria2"
+- "name": "LO｜\U0001F1EB\U0001F1F7 FR-Vmess-546"
   "type": "vmess"
-  "server": "185.230.230.17"
-  "port": 1270
-  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+  "server": "207.180.209.72"
+  "port": 443
+  "uuid": "cd000ca9-085a-4967-8fac-f7c40b5f5914"
   "alterId": 0
   "cipher": "auto"
   "udp": true
   "tls": true
-  "servername": "xmfhlpy.com"
-  "client-fingerprint": "firefox"
-- "name": "YY｜[NoMoreWalls#272] DK_speednode_0006"
-  "port": 9002
-  "server": "158.173.154.5"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "YY｜[freeSub#118] D\U0001F534\U0001F1F3\U0001F1F1hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_f4205fb0"
-  "password": "null"
-  "port": 9002
-  "server": "84.17.47.148"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-  "x-toolall-mihomo": true
-- "name": "PS｜[ermaozi] NL_speednode_0020 | 611ms"
-  "password": "None"
-  "port": 9002
-  "server": "84.17.47.123"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "cipher": "2022-blake3-chacha20-poly1305"
-  "name": "YY｜[freeSub#016] D\U0001F534\U0001F1E9\U0001F1EAmob[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_c17cf2b2"
-  "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
-  "port": 443
-  "server": "18.170.86.246"
-  "type": "ss"
-- "name": "PS｜[ermaozi] DK_speednode_0004 | 661ms"
-  "port": 9002
-  "server": "158.173.154.1"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "PS｜[ermaozi] DK_speednode_0005 | 647ms"
-  "password": "None"
-  "port": 9002
-  "server": "158.173.154.4"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "alterId": 0
-  "cipher": "auto"
-  "name": "YY｜[NoMoreWalls#261] \U0001F1F3\U0001F1F1 荷兰 | NLD"
-  "port": 11371
-  "server": "217.217.212.51"
-  "servername": "xmfhlpy.com"
-  "skip-cert-verify": true
-  "tls": true
+  "servername": "recorderstruggling.com"
+  "network": "ws"
+  "ws-opts":
+    "path": "/gfvpn/gfvpn-v2ray-ws"
+    "headers":
+      "Host": "de4.any.domain"
+- "name": "LO｜\U0001F1EB\U0001F1F7 FR-Vmess-545"
   "type": "vmess"
+  "server": "207.180.209.71"
+  "port": 443
+  "uuid": "cd000ca9-085a-4967-8fac-f7c40b5f5914"
+  "alterId": 0
+  "cipher": "auto"
   "udp": true
-  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+  "tls": true
+  "servername": "recorderstruggling.com"
+  "network": "ws"
+  "ws-opts":
+    "path": "/gfvpn/gfvpn-v2ray-ws"
+    "headers":
+      "Host": "de4.any.domain"
+- "name": "LO｜\U0001F1EB\U0001F1F7 FR-Vmess-549"
+  "type": "vmess"
+  "server": "207.180.209.76"
+  "port": 443
+  "uuid": "cd000ca9-085a-4967-8fac-f7c40b5f5914"
+  "alterId": 0
+  "cipher": "auto"
+  "udp": true
+  "tls": true
+  "servername": "recorderstruggling.com"
+  "network": "ws"
+  "ws-opts":
+    "path": "/gfvpn/gfvpn-v2ray-ws"
+    "headers":
+      "Host": "de4.any.domain"
+- "name": "LO｜SS-586"
+  "type": "ss"
+  "server": "3.70.235.6"
+  "port": 443
+  "cipher": "2022-blake3-chacha20-poly1305"
+  "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  "udp": true
 - "alpn":
   - "h3"
   "auth-str": "dongtaiwang.com"
-  "auth_str": "dongtaiwang.com"
-  "down": 55
-  "name": "EM｜\U0001F1EB\U0001F1F7 法国 | FRA"
+  "down": "55"
+  "name": "YY｜[freeSub#074] C\U0001F7E0\U0001F1EB\U0001F1F7hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_a73b7cf3"
   "port": 36699
   "protocol": "udp"
   "server": "163.172.117.163"
   "skip-cert-verify": true
   "type": "hysteria"
-  "up": 11
-- "name": "LO｜\U0001F1E9\U0001F1EA DE-Vless-2071"
-  "type": "vless"
-  "server": "87.228.92.116"
-  "port": 22981
-  "uuid": "5a193882-3672-41cc-aef9-bb69bf6fa353"
-  "udp": true
-  "tls": true
-  "servername": "494bbfx.de37.kettlemoor.icu"
-  "client-fingerprint": "firefox"
-  "reality-opts":
-    "public-key": "H_r7ruK_12dbMtb-L18XxE91kxSIeXsNsg6HQBJSNl8"
-    "short-id": "3c339eb4b445bd10"
-  "network": "xhttp"
-  "xhttp-opts":
-    "path": "/d93a7e7df7f1"
-    "host": "494bbfx.de37.kettlemoor.icu"
-    "mode": "auto"
+  "up": "11"
+  "x-toolall-mihomo": true
 "proxy-groups":
 - "name": "\U0001F680 轻量选择"
   "type": "select"
@@ -205,16 +213,16 @@
   "timeout": 5000
   "lazy": true
   "proxies":
-  - "YY｜[AutoMerge#006] \U0001F1E9\U0001F1EA 德国 | DEU 13"
+  - "YY｜[AutoMerge#001] \U0001F1E9\U0001F1EA250440 | ⚡️Telegram = t.me/S..."
+  - "LO｜\U0001F1EB\U0001F1F7 FR-Vmess-546"
+  - "LO｜\U0001F1EB\U0001F1F7 FR-Vmess-545"
+  - "LO｜\U0001F1EB\U0001F1F7 FR-Vmess-549"
+  - "LO｜SS-586"
+  - "LO｜SS-608"
+  - "YY｜[zhuhaiuk#023] DE - zhuhai.uk 02"
+  - "EM｜\U0001F1E9\U0001F1EA 德国 | DEU 9"
   - "YY｜[freeSub#016] D\U0001F534\U0001F1E9\U0001F1EAmob[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_c17cf2b2"
-  - "PS｜[ermaozi] DK_speednode_0004 | 661ms"
-  - "YY｜[zhuhaiuk#006] DE - zhuhai.uk 02"
-  - "PS｜[ermaozi] DK_speednode_0005 | 647ms"
-  - "YY｜[freeSub#283] D\U0001F534\U0001F1E9\U0001F1EAhos[\U0001F916\U0001F4AC\U0001F3B5\U0001F3AE]_dokng.com_f53c6917"
-  - "YY｜[NoMoreWalls#261] \U0001F1F3\U0001F1F1 荷兰 | NLD"
-  - "EM｜\U0001F1EB\U0001F1F7 法国 | FRA"
-  - "LO｜\U0001F1E9\U0001F1EA DE-Vless-2071"
-  - "YY｜[freeSub#021] D\U0001F534\U0001F1E9\U0001F1EAhos[\U0001F916\U0001F4AC\U0001F9E9\U0001F3B5]_dokng.com_8d208906"
+  - "YY｜[freeSub#074] C\U0001F7E0\U0001F1EB\U0001F1F7hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_a73b7cf3"
 - "name": "⬇️ 下载最快"
   "type": "fallback"
   "url": "https://www.gstatic.com/generate_204"
@@ -223,16 +231,16 @@
   "timeout": 5000
   "lazy": true
   "proxies":
-  - "YY｜[zhuhaiuk#006] DE - zhuhai.uk 02"
-  - "YY｜[AutoMerge#006] \U0001F1E9\U0001F1EA 德国 | DEU 13"
-  - "LO｜\U0001F1EB\U0001F1EE FI-Vless-1635"
-  - "YY｜[freeSub#283] D\U0001F534\U0001F1E9\U0001F1EAhos[\U0001F916\U0001F4AC\U0001F3B5\U0001F3AE]_dokng.com_f53c6917"
-  - "YY｜[freeSub#021] D\U0001F534\U0001F1E9\U0001F1EAhos[\U0001F916\U0001F4AC\U0001F9E9\U0001F3B5]_dokng.com_8d208906"
-  - "LO｜\U0001F1F5\U0001F1F1 PL-Vless-807"
-  - "LO｜\U0001F1FA\U0001F1F8 US-Vmess-391"
-  - "YY｜[NoMoreWalls#272] DK_speednode_0006"
-  - "YY｜[freeSub#118] D\U0001F534\U0001F1F3\U0001F1F1hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_f4205fb0"
-  - "PS｜[ermaozi] NL_speednode_0020 | 611ms"
+  - "YY｜[freeSub#016] D\U0001F534\U0001F1E9\U0001F1EAmob[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_c17cf2b2"
+  - "YY｜[zhuhaiuk#024] TH - zhuhai.uk 12"
+  - "YY｜[zhuhaiuk#023] DE - zhuhai.uk 02"
+  - "EM｜\U0001F1E9\U0001F1EA 德国 | DEU 9"
+  - "EM｜\U0001F1E9\U0001F1EA 德国 | DEU"
+  - "LO｜SS-608"
+  - "LO｜\U0001F1EB\U0001F1EE FI-Vless-1450"
+  - "LO｜\U0001F1EA\U0001F1EA EE-Vless-103"
+  - "DM｜\U0001F1FA\U0001F1F8US_191|5.3MB/s|K001-260618 [b2de528b4ce5]"
+  - "DM｜\U0001F1FA\U0001F1F8US_26|8.2MB/s|R002-260618 [f60433afb5c8]"
 - "name": "⚡ 综合自动"
   "type": "url-test"
   "url": "https://www.gstatic.com/generate_204"
@@ -242,22 +250,22 @@
   "tolerance": 100
   "lazy": true
   "proxies":
-  - "YY｜[zhuhaiuk#006] DE - zhuhai.uk 02"
-  - "YY｜[AutoMerge#006] \U0001F1E9\U0001F1EA 德国 | DEU 13"
-  - "LO｜\U0001F1EB\U0001F1EE FI-Vless-1635"
-  - "YY｜[freeSub#283] D\U0001F534\U0001F1E9\U0001F1EAhos[\U0001F916\U0001F4AC\U0001F3B5\U0001F3AE]_dokng.com_f53c6917"
-  - "YY｜[freeSub#021] D\U0001F534\U0001F1E9\U0001F1EAhos[\U0001F916\U0001F4AC\U0001F9E9\U0001F3B5]_dokng.com_8d208906"
-  - "LO｜\U0001F1F5\U0001F1F1 PL-Vless-807"
-  - "LO｜\U0001F1FA\U0001F1F8 US-Vmess-391"
-  - "YY｜[NoMoreWalls#272] DK_speednode_0006"
-  - "YY｜[freeSub#118] D\U0001F534\U0001F1F3\U0001F1F1hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_f4205fb0"
-  - "PS｜[ermaozi] NL_speednode_0020 | 611ms"
   - "YY｜[freeSub#016] D\U0001F534\U0001F1E9\U0001F1EAmob[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_c17cf2b2"
-  - "PS｜[ermaozi] DK_speednode_0004 | 661ms"
-  - "PS｜[ermaozi] DK_speednode_0005 | 647ms"
-  - "YY｜[NoMoreWalls#261] \U0001F1F3\U0001F1F1 荷兰 | NLD"
-  - "EM｜\U0001F1EB\U0001F1F7 法国 | FRA"
-  - "LO｜\U0001F1E9\U0001F1EA DE-Vless-2071"
+  - "YY｜[zhuhaiuk#024] TH - zhuhai.uk 12"
+  - "YY｜[zhuhaiuk#023] DE - zhuhai.uk 02"
+  - "EM｜\U0001F1E9\U0001F1EA 德国 | DEU 9"
+  - "EM｜\U0001F1E9\U0001F1EA 德国 | DEU"
+  - "LO｜SS-608"
+  - "LO｜\U0001F1EB\U0001F1EE FI-Vless-1450"
+  - "LO｜\U0001F1EA\U0001F1EA EE-Vless-103"
+  - "DM｜\U0001F1FA\U0001F1F8US_191|5.3MB/s|K001-260618 [b2de528b4ce5]"
+  - "DM｜\U0001F1FA\U0001F1F8US_26|8.2MB/s|R002-260618 [f60433afb5c8]"
+  - "YY｜[AutoMerge#001] \U0001F1E9\U0001F1EA250440 | ⚡️Telegram = t.me/S..."
+  - "LO｜\U0001F1EB\U0001F1F7 FR-Vmess-546"
+  - "LO｜\U0001F1EB\U0001F1F7 FR-Vmess-545"
+  - "LO｜\U0001F1EB\U0001F1F7 FR-Vmess-549"
+  - "LO｜SS-586"
+  - "YY｜[freeSub#074] C\U0001F7E0\U0001F1EB\U0001F1F7hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_a73b7cf3"
 "rules":
 - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
 - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
