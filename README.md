@@ -45,6 +45,7 @@ https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/yy1588133.yaml
 ```text
 https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/danmaifu.yaml
 https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/looomix.yaml
+https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/ruk1ng001.yaml
 https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/passionsu.yaml
 ```
 
