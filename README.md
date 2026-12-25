@@ -22,19 +22,19 @@ https://gh-proxy.com/raw.githubusercontent.com/zhangph7/clash-sub/main/clash.yam
 
 主订阅把 5 个优先源（`danmaifu`、`yy1588133`、`looomix`、`ruk1ng001`、`passionsu`）通过检查的节点去重后合并，节点名前的标签分别是 `DM｜`、`YY｜`、`LO｜`、`RK｜`、`PS｜`。策略组「🚀 节点选择」里可以选「♻️ 自动选择」或按来源分组。
 
-### 测速精选轻量版（2026-12-25 14:36 快照，19 个节点）
+### 测速精选轻量版（2026-12-26 00:39 快照，18 个节点）
 
 ```text
 https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-fast.yaml
 ```
 
-按实测结果选出的 19 个节点：`📲 Telegram 最快` 10 个、`⬇️ 下载最快` 10 个（1 个重叠），另有 `⚡ 综合自动`。默认策略组是 Telegram 最快；需要下载时请切换到「⬇️ 下载最快」。Telegram 常用域名和官方 CIDR 已单独规则分流。
+按实测结果选出的 18 个节点：`📲 Telegram 最快` 10 个、`⬇️ 下载最快` 10 个（2 个重叠），另有 `⚡ 综合自动`。默认策略组是 Telegram 最快；需要下载时请切换到「⬇️ 下载最快」。Telegram 常用域名和官方 CIDR 已单独规则分流。
 
 这是一次性测速快照，**不会自动更新**；完整测试方法、Top 10 排名和两轮数据见 [speedtest.md](speedtest.md) 与 [speedtest.json](speedtest.json)。免费节点变化很快，失效后换回下面会自动更新的单源版即可。
 
-### 单源轻量版（831 节点）
+### 单源轻量版（819 节点）
 
-`yy1588133/proxy-pool` 的订阅（最新一次检查 831 节点，数字随上游更新变动），自带按地区分组的策略组：
+`yy1588133/proxy-pool` 的订阅（最新一次检查 819 节点，数字随上游更新变动），自带按地区分组的策略组：
 
 ```text
 https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/yy1588133.yaml
@@ -55,7 +55,7 @@ https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/passionsu.yaml
 
 1. 用支持 **Mihomo / Clash Meta 内核**的客户端，例如 Clash Verge Rev、FlClash、Clash Meta for Android。
 2. 在「订阅 / Profiles」里新建订阅，粘贴上面的 URL，保存后点「更新」。
-3. 选一个策略组，先做延迟测试；建议先用 `clash-fast.yaml`（19 节点，测速精选），失效后换用 `configs/yy1588133.yaml` 或主订阅。
+3. 选一个策略组，先做延迟测试；建议先用 `clash-fast.yaml`（18 节点，测速精选），失效后换用 `configs/yy1588133.yaml` 或主订阅。
 4. 使用过程中如果节点大面积失效，点一下「更新订阅」即可；免费节点的存活时间通常很短。
 
 说明：
@@ -76,19 +76,19 @@ https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/passionsu.yaml
 3. 通过检查的来源写入 `configs/<slug>.yaml`；5 个优先源按「除节点名外完全相同即去重」的规则并入 `clash.yaml`。
 4. 生成 `status.md`、`status.json`，由 Actions 用内置 `GITHUB_TOKEN` 提交回仓库。
 
-### 本次检查发现（2026-12-25 13:56 北京时间）
+### 本次检查发现（2026-12-25 21:41 北京时间）
 
 | 来源 | 结果 |
 |---|---|
-| danmaifu/mianfeijiedian | ✅ 有效，2594 节点 |
-| yy1588133/proxy-pool | ✅ 有效，831 节点 |
+| danmaifu/mianfeijiedian | ✅ 有效，2515 节点 |
+| yy1588133/proxy-pool | ✅ 有效，819 节点 |
 | looomix/Node-Configs | ✅ 有效，4940 节点 |
-| Ruk1ng001/freeSub | ✅ 有效，346 节点（并入主订阅时去重后 171） |
+| Ruk1ng001/freeSub | ✅ 有效，346 节点（并入主订阅时去重后 60） |
 | passionsu-su/free-nodes | ✅ 有效，597 节点 |
-| ermaozi/get_subscribe | ✅ 有效，412 节点 |
+| ermaozi/get_subscribe | ✅ 有效，600 节点 |
 | anaer/Sub | ✅ 有效，2464 节点 |
-| Barabama/FreeNodes | ✅ 有效，4706 节点 |
-| mfuu/FreeProxies | ⏭️ YAML 语法错误（第 84 行附近的节点名/短 ID 引号问题），Mihomo 也无法解析 |
+| Barabama/FreeNodes | ✅ 有效，4848 节点 |
+| mfuu/FreeProxies | ⏭️ YAML 语法错误（第 90 行附近的节点名/短 ID 引号问题），Mihomo 也无法解析 |
 | free-nodes/clashfree | ⏭️ 只有 1 个 `192.0.2.1` 占位节点，不是可用订阅 |
 | clashv2ray-hub/clashfree | ⏭️ `clash.yaml` 是 0 字节（最后修改停在 2026-06-03） |
 | free18/v2ray | ⏭️ 只有 4 个节点，且最后更新停在 2026-12-21 01:21（北京时间） |
@@ -144,7 +144,7 @@ CDN_FIRST=1 python3 scripts/update.py
 | 文件 | 作用 |
 |---|---|
 | `clash.yaml` | 主订阅，优先源去重聚合 |
-| `clash-fast.yaml` | 2026-12-25 14:36 测速精选轻量版（19 节点，一次性快照） |
+| `clash-fast.yaml` | 2026-12-26 00:39 测速精选轻量版（18 节点，一次性快照） |
 | `configs/*.yaml` | 通过检查的单源镜像 |
 | `speedtest.md` / `speedtest.json` | 测速方法、Top 10 排名和机器可读结果 |
 | `status.md` / `status.json` | 最近一次检查结果 |
