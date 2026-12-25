@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T06:50:33+08:00",
+  "generated_at": "2026-12-25T11:05:41+08:00",
   "repository": "zhangph7/clash-sub",
   "merged": {
-    "proxies": 8044,
-    "bytes": 3420506,
-    "sha256": "ea5c57475f2e48ec7b5e9a6788697d59ee86d94e95e240e7828cf2ef248aaa3c"
+    "proxies": 8090,
+    "bytes": 3450879,
+    "sha256": "77b778111a0db867df315a1b618dd9a3d7e416ed79c333fe05c881a09f3ed4e9"
   },
   "sources": [
     {
@@ -29,13 +29,13 @@
       "merge_requested": true,
       "status": "ok",
       "reason": "",
-      "proxies": 786,
+      "proxies": 831,
       "used_in_merge": true,
-      "merged_proxies": 784,
-      "upstream_updated_at": "2026-12-24T14:05:59Z",
-      "upstream_commit": "8d167700759c7247337ffad5a05173321687132f",
+      "merged_proxies": 829,
+      "upstream_updated_at": "2026-12-24T23:03:29Z",
+      "upstream_commit": "accacf4318d588d901cec3299773aae17652811a",
       "fetched_from": "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/clash.yaml",
-      "sha256": "4405ebdb1f06295204747093fc4918cb8e50e2cf50ee3359de2309e942162efc"
+      "sha256": "295d4df4f345a7b159db2beefde06414761a3ffbbee2a5d04863f687bf86f1ca"
     },
     {
       "slug": "mfuu",
@@ -47,10 +47,10 @@
       "proxies": null,
       "used_in_merge": false,
       "merged_proxies": null,
-      "upstream_updated_at": "2026-12-24T19:19:42Z",
-      "upstream_commit": "afbdaeaed6d70b14df8c8495949ebb4c1567cc10",
+      "upstream_updated_at": "2026-12-25T00:58:24Z",
+      "upstream_commit": "d109c558855dc28365a65ddaec193617031c445a",
       "fetched_from": "https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub.yaml",
-      "sha256": "99b9eea6a34b2c77fd55f098bcce828bf31a205b5180cd4a79d7625e6c16f551"
+      "sha256": "a33e6d0a5346e6288eb9caf1c9eaee551eae186af6009bc5cc775cdad857a589"
     },
     {
       "slug": "looomix",
@@ -61,11 +61,26 @@
       "reason": "",
       "proxies": 4712,
       "used_in_merge": true,
-      "merged_proxies": 4564,
+      "merged_proxies": 4546,
       "upstream_updated_at": "2026-12-24T18:37:28Z",
       "upstream_commit": "27f11373c1acf246c0eb472da22506a221b06371",
       "fetched_from": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/config.yaml",
       "sha256": "8f253a502fa21bbd5c539c0426864419bd486a495e664c8181552b975accc25e"
+    },
+    {
+      "slug": "ruk1ng001",
+      "repo": "Ruk1ng001/freeSub",
+      "tier": "priority",
+      "merge_requested": true,
+      "status": "ok",
+      "reason": "",
+      "proxies": 373,
+      "used_in_merge": true,
+      "merged_proxies": 81,
+      "upstream_updated_at": "2026-12-24T04:07:04Z",
+      "upstream_commit": "28c77e9450c59365cfc10ff793fda48c433607da",
+      "fetched_from": "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml",
+      "sha256": "6881dd434fbe3c3c83088b00edb7ef4f831a40739628e6e5953b1e26eb031a1a"
     },
     {
       "slug": "free-nodes",
@@ -79,7 +94,7 @@
       "merged_proxies": null,
       "upstream_updated_at": "2026-12-24T21:31:54Z",
       "upstream_commit": "703596d659ebc707aa2ba48443566c0eec35b44e",
-      "fetched_from": "https://cdn.jsdelivr.net/gh/free-nodes/clashfree@main/clash20261225.yml",
+      "fetched_from": "https://raw.githubusercontent.com/free-nodes/clashfree/main/clash20261225.yml",
       "sha256": "03a671411bffdedf10f523a3945ce26415690685c0e975049bed207660c54cee"
     },
     {
@@ -89,13 +104,13 @@
       "merge_requested": true,
       "status": "ok",
       "reason": "",
-      "proxies": 544,
+      "proxies": 565,
       "used_in_merge": true,
-      "merged_proxies": 102,
+      "merged_proxies": 40,
       "upstream_updated_at": "2026-12-24T21:18:57Z",
       "upstream_commit": "407ff10d047861c921c3926ff14d3e83fe6c9507",
-      "fetched_from": "https://cdn.jsdelivr.net/gh/passionsu-su/free-nodes@main/clash/all.yaml",
-      "sha256": "7edcfe4e7485590ce7a4501886f95c5525cff108ab5d5b242b81698b227f2eab"
+      "fetched_from": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/all.yaml",
+      "sha256": "eac09843affff814c413e084c0c5ae276bc042bf1303524275d83630b98ce8ed"
     },
     {
       "slug": "clashv2ray-hub",
@@ -124,7 +139,7 @@
       "merged_proxies": null,
       "upstream_updated_at": "2026-12-24T11:10:40Z",
       "upstream_commit": "720a6020eb79ef50f8c2c31784394e676012967b",
-      "fetched_from": "https://cdn.jsdelivr.net/gh/Barabama/FreeNodes@main/nodes/merged.yaml",
+      "fetched_from": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml",
       "sha256": "24bd76ee65bd71b90a1571be206a72acced8455878eb5356ce2e47fdd024721c"
     },
     {
@@ -139,7 +154,7 @@
       "merged_proxies": null,
       "upstream_updated_at": "2026-12-20T17:21:01Z",
       "upstream_commit": "1391cf092d01d13775f0834a9fdd63b833177de8",
-      "fetched_from": "https://cdn.jsdelivr.net/gh/free18/v2ray@main/c.yaml",
+      "fetched_from": "https://raw.githubusercontent.com/free18/v2ray/main/c.yaml",
       "sha256": "3d46aeb92851f8ae75f74e05d8ed6c29b247ee8bbd0c89f63babaf973c43d8da"
     },
     {
@@ -149,13 +164,13 @@
       "merge_requested": false,
       "status": "ok",
       "reason": "",
-      "proxies": 380,
+      "proxies": 412,
       "used_in_merge": false,
       "merged_proxies": null,
-      "upstream_updated_at": "2026-12-24T12:12:22Z",
-      "upstream_commit": "44829b981f511077c846e4a71a865ccff7dcd43f",
+      "upstream_updated_at": "2026-12-25T00:22:46Z",
+      "upstream_commit": "c5957dd5f1ec211db2b1c34cb6aa5dacdbd3893b",
       "fetched_from": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
-      "sha256": "74364f7a28d7d7cba5afc2bb0c0eacb0751cbc7654f2c743287a5e20a0d8243f"
+      "sha256": "112127e07503264b5f3d28c44f348feb7ff93df3b27c2d97fb6fd0e198790242"
     },
     {
       "slug": "anaer",
@@ -171,6 +186,21 @@
       "upstream_commit": "e45a0beb2e5cdc4ce2ec731f445f73c58b3efa60",
       "fetched_from": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "sha256": "d909b8eb0a081a30d512ab5160b68b52feb499859b1ce91cf415cc9145cf82c3"
+    },
+    {
+      "slug": "nodesfree",
+      "repo": "nodesfree/nodesfree.github.io",
+      "tier": "other",
+      "merge_requested": false,
+      "status": "empty",
+      "reason": "源文件为空（0 字节）",
+      "proxies": null,
+      "used_in_merge": false,
+      "merged_proxies": null,
+      "upstream_updated_at": null,
+      "upstream_commit": null,
+      "fetched_from": null,
+      "sha256": null
     }
   ]
 }
