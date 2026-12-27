@@ -7,6 +7,22 @@
 
 ## 我的订阅地址
 
+### 测速轻量版（2026-12-27 23:25–23:31，北京时间）
+
+使用 Clash Verge Rev 时，复制下面的订阅地址，在「订阅」里新建远程配置。日常使用推荐综合版，Telegram 榜取 10 个节点，下载榜取 10 个节点，合并后共 **19 个节点**。
+
+| 订阅地址 | 节点数 | 使用方式 |
+|---|---:|---|
+| [clash-fast.yaml](https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-fast.yaml) | 19 | Telegram 域名和官方 IP 网段优先走低延迟组，其他代理流量默认走下载组 |
+| [clash-telegram.yaml](https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-telegram.yaml) | 10 | 代理流量优先走 Telegram 官网延迟最低的可用节点 |
+| [clash-download.yaml](https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-download.yaml) | 10 | 代理流量优先走 Cloudflare 文件下载速度最高的可用节点 |
+
+三份配置均保留局域网和中国大陆 IP 直连。策略组按排名自动切换可用节点，也可以在「🚀 轻量选择」中手动选择。综合版的 Telegram 专用规则优先于手动选择。
+
+本次 Telegram 官网响应最低为 **673 ms**，最高下载速度为 **13.48 Mbps**，均为两轮平均值。查看 [完整排名及原 17 个节点的复测结果](speedtest.md) 或 [JSON 数据](speedtest.json)。
+
+轻量版只更新连通状态，节点名单固定到下一次测速。部分公开节点跳过代理服务器证书验证，请避免传输敏感信息。需要定期获取新节点时可使用下方主订阅。
+
 ### 主订阅：`clash.yaml`（优先源去重聚合）
 
 ```text
@@ -31,16 +47,6 @@ https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-tested.yaml
 [下载本次快照](clash-tested.yaml)。这 17 个节点均通过了 Google 和 Cloudflare 两个 HTTPS 204 测试，按服务器 IP 去重，并按两站平均延迟从低到高排列。轻量版会自动测延迟，节点名单固定。主订阅会随上游变化调整精选组成员。
 
 本次抽测包括不同订阅中的同一服务器。连通性结果仅代表测试时的本机网络，Telegram 和下载速度排名见下方独立测速版。
-
-### 测速精选轻量版（2026-12-26 00:39 快照，18 个节点）
-
-```text
-https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-fast.yaml
-```
-
-按实测结果选出的 18 个节点：`📲 Telegram 最快` 10 个、`⬇️ 下载最快` 10 个（2 个重叠），另有 `⚡ 综合自动`。默认策略组是 Telegram 最快；需要下载时请切换到「⬇️ 下载最快」。Telegram 常用域名和官方 CIDR 已单独规则分流。
-
-这是一次性测速快照，**不会自动更新**；完整测试方法、Top 10 排名和两轮数据见 [speedtest.md](speedtest.md) 与 [speedtest.json](speedtest.json)。免费节点变化很快，失效后换回下面会自动更新的单源版即可。
 
 ### 单源镜像
 
@@ -72,7 +78,7 @@ https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/wzmwayne.yaml
 
 1. 用支持 **Mihomo / Clash Meta 内核**的客户端，例如 Clash Verge Rev、FlClash、Clash Meta for Android。
 2. 在「订阅 / Profiles」里新建订阅，粘贴上面的 URL，保存后点「更新」。
-3. 建议用主订阅 `clash.yaml`，在「🚀 节点选择」中打开「🧪 实测精选」并测试延迟。想只加载 17 个节点时，可直接导入 `clash-tested.yaml`。
+3. 日常使用可选 `clash-fast.yaml`。想在更多节点中挑选时，导入 `clash.yaml` 并在「🚀 节点选择」中切换来源或打开「🧪 实测精选」。
 4. 使用过程中如果节点大面积失效，点一下「更新订阅」即可；免费节点的存活时间通常很短。
 
 说明：
@@ -93,7 +99,7 @@ https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/wzmwayne.yaml
 3. 将通过检查的来源写入 `configs/<slug>.yaml`，优先源合并到 `clash.yaml`。除节点名外配置完全相同的条目只保留首个，并按相同规则匹配实测快照。
 4. 生成 `status.md`、`status.json`，由 Actions 用内置 `GITHUB_TOKEN` 提交回仓库。
 
-自动任务检查订阅文件和配置结构。查看 [最近一次来源检查结果](status.md) 了解各来源的提交时间、状态和实际并入数量。自动任务不会复测连通性或改写两份实测快照。
+自动任务检查订阅文件和配置结构。查看 [最近一次来源检查结果](status.md) 了解各来源的提交时间、状态和实际并入数量。自动任务不会复测连通性或改写实测快照和测速榜。
 
 ## 更换成自己的仓库名
 
@@ -149,7 +155,8 @@ CDN_FIRST=1 python3 scripts/update.py
 |---|---|
 | `clash.yaml` | 主订阅，优先源去重聚合 |
 | `clash-tested.yaml` | 2026-12-27 18:34 实测连通快照（17 个节点），用于匹配主订阅的精选组 |
-| `clash-fast.yaml` | 2026-12-26 00:39 测速精选轻量版（18 节点，一次性快照） |
+| `clash-fast.yaml` | Telegram 和下载综合轻量版 |
+| `clash-telegram.yaml` / `clash-download.yaml` | 两个单项榜单各最多 10 个节点，固定快照 |
 | `configs/*.yaml` | 通过检查的单源镜像 |
 | `speedtest.md` / `speedtest.json` | 测速方法、Top 10 排名和机器可读结果 |
 | `status.md` / `status.json` | 最近一次检查结果 |

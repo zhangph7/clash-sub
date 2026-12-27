@@ -1,0 +1,180 @@
+# clash-download.yaml | 2026-12-27 23:31 UTC+8 | 10 个节点，静态测速快照
+# TG 表示 Telegram 官网响应延迟排名，DL 表示 Cloudflare 文件下载速度排名。
+# 节点来自公开订阅，请勿传输敏感信息。测试方法和数据见 speedtest.md。
+"mixed-port": 7890
+"allow-lan": false
+"mode": "rule"
+"log-level": "info"
+"ipv6": false
+"unified-delay": true
+"tcp-concurrent": true
+"dns":
+  "enable": true
+  "listen": "127.0.0.1:1053"
+  "ipv6": false
+  "enhanced-mode": "fake-ip"
+  "fake-ip-range": "198.18.0.1/16"
+  "nameserver":
+  - "223.5.5.5"
+  - "119.29.29.29"
+  "fallback":
+  - "https://dns.google/dns-query"
+  - "https://1.1.1.1/dns-query"
+  "default-nameserver":
+  - "223.5.5.5"
+  - "119.29.29.29"
+  "fake-ip-filter":
+  - "*.lan"
+  - "*.local"
+  - "localhost.*"
+  - "*.msftconnecttest.com"
+  - "*.msftncsi.com"
+  - "time.*.com"
+  - "*.stun.*.*"
+"proxies":
+- "alterId": 0
+  "cipher": "auto"
+  "name": "DL01 · 英国 · VMESS · YY"
+  "port": 11371
+  "server": "176.126.192.15"
+  "servername": "xmfhlpy.com"
+  "skip-cert-verify": true
+  "tls": true
+  "type": "vmess"
+  "udp": true
+  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+- "name": "DL02 · 台湾 · HTTP · YY"
+  "type": "http"
+  "server": "tw4-cdn-route.couldflare-cdn.com"
+  "port": 443
+  "username": "mrwdfNTD8M79LCukCieldrqZWqs="
+  "password": "exaxgqkKkd0TAMrCxeonWg=="
+  "tls": true
+  "sni": "tw4-cdn-route.couldflare-cdn.com"
+  "skip-cert-verify": true
+- "name": "DL03 · 美国 · VLESS · LO"
+  "type": "vless"
+  "server": "185.116.173.7"
+  "port": 52014
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "udp": true
+  "flow": "xtls-rprx-vision"
+  "tls": true
+  "servername": "cloudflare.com"
+  "client-fingerprint": "random"
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+- "name": "DL04 · 墨西哥 · VMESS · DM"
+  "alterId": 0
+  "cipher": "auto"
+  "port": 1270
+  "server": "151.242.20.26"
+  "skip-cert-verify": false
+  "sub_tag": "Z001-260618"
+  "tls": true
+  "type": "vmess"
+  "udp": true
+  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+  "network": "tcp"
+  "servername": "xmfhlpy.com"
+- "cipher": "aes-256-gcm"
+  "name": "TG09+DL05 · 德国 · SS · YY"
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  "port": 19999
+  "server": "64.204.147.90"
+  "type": "ss"
+  "udp": true
+- "name": "DL06 · 美国 · HTTP · DM"
+  "password": ""
+  "port": 443
+  "server": "172.64.68.89"
+  "skip-cert-verify": true
+  "sub_tag": "K001-260618"
+  "tls": true
+  "type": "http"
+  "username": ""
+  "udp": true
+- "name": "DL07 · 阿联酋 · SS · LO"
+  "type": "ss"
+  "server": "151.244.213.18"
+  "port": 19999
+  "cipher": "aes-256-gcm"
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  "udp": true
+- "name": "DL08 · 巴西 · VLESS · LO"
+  "type": "vless"
+  "server": "151.244.213.16"
+  "port": 52014
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "udp": true
+  "flow": "xtls-rprx-vision"
+  "tls": true
+  "servername": "cloudflare.com"
+  "client-fingerprint": "random"
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+- "cipher": "aes-256-gcm"
+  "name": "DL09 · 尼日利亚 · SS · YY"
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  "port": 19999
+  "server": "31.57.98.9"
+  "type": "ss"
+  "udp": true
+- "name": "DL10 · 阿联酋 · SS · LO"
+  "type": "ss"
+  "server": "151.244.213.63"
+  "port": 19999
+  "cipher": "aes-256-gcm"
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  "udp": true
+"proxy-groups":
+- "name": "\U0001F680 轻量选择"
+  "type": "select"
+  "proxies":
+  - "⬇️ 下载最快"
+  - "DL01 · 英国 · VMESS · YY"
+  - "DL02 · 台湾 · HTTP · YY"
+  - "DL03 · 美国 · VLESS · LO"
+  - "DL04 · 墨西哥 · VMESS · DM"
+  - "TG09+DL05 · 德国 · SS · YY"
+  - "DL06 · 美国 · HTTP · DM"
+  - "DL07 · 阿联酋 · SS · LO"
+  - "DL08 · 巴西 · VLESS · LO"
+  - "DL09 · 尼日利亚 · SS · YY"
+  - "DL10 · 阿联酋 · SS · LO"
+  - "DIRECT"
+- "name": "⬇️ 下载最快"
+  "type": "fallback"
+  "url": "https://cp.cloudflare.com/generate_204"
+  "expected-status": "204"
+  "interval": 300
+  "timeout": 5000
+  "lazy": true
+  "proxies":
+  - "DL01 · 英国 · VMESS · YY"
+  - "DL02 · 台湾 · HTTP · YY"
+  - "DL03 · 美国 · VLESS · LO"
+  - "DL04 · 墨西哥 · VMESS · DM"
+  - "TG09+DL05 · 德国 · SS · YY"
+  - "DL06 · 美国 · HTTP · DM"
+  - "DL07 · 阿联酋 · SS · LO"
+  - "DL08 · 巴西 · VLESS · LO"
+  - "DL09 · 尼日利亚 · SS · YY"
+  - "DL10 · 阿联酋 · SS · LO"
+"rules":
+- "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
+- "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
+- "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve"
+- "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve"
+- "IP-CIDR,100.64.0.0/10,DIRECT,no-resolve"
+- "IP-CIDR6,::1/128,DIRECT,no-resolve"
+- "IP-CIDR6,fc00::/7,DIRECT,no-resolve"
+- "IP-CIDR6,fe80::/10,DIRECT,no-resolve"
+- "DOMAIN-SUFFIX,local,DIRECT"
+- "GEOIP,CN,DIRECT"
+- "MATCH,\U0001F680 轻量选择"
+"profile":
+  "store-selected": true
+  "store-fake-ip": true
