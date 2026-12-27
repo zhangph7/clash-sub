@@ -6,166 +6,179 @@
 "mode": "rule"
 "log-level": "info"
 "proxies":
-- "name": "DE - zhuhai.uk"
-  "type": "http"
-  "server": "149.36.50.1"
-  "port": 443
-  "tls": true
-  "skip-cert-verify": true
 - "name": "NL - zhuhai.uk"
   "type": "http"
-  "server": "51.15.24.45"
+  "server": "5.255.118.82"
   "port": 443
   "tls": true
   "skip-cert-verify": true
-- "name": "DE - zhuhai.uk 02"
+- "name": "MX - zhuhai.uk"
+  "type": "socks5"
+  "server": "144.225.47.25"
+  "port": 42000
+  "username": "DJy1T0dt"
+  "password": "sZnD8GTz"
+- "name": "US - zhuhai.uk"
   "type": "http"
-  "server": "158.173.154.2"
+  "server": "fan.365747.xyz"
+  "port": 443
+  "username": "bnVsbDpudWxs"
+  "tls": true
+  "sni": "fan.365747.xyz"
+- "name": "US - zhuhai.uk 02"
+  "type": "http"
+  "server": "137.175.22.116"
+  "port": 443
+  "tls": true
+  "sni": "137.175.22.116"
+  "skip-cert-verify": true
+- "name": "DE - zhuhai.uk"
+  "type": "http"
+  "server": "158.173.154.1"
   "port": 9002
+  "username": "null"
+  "password": "null"
+  "tls": true
+  "skip-cert-verify": true
+- "name": "BR - zhuhai.uk"
+  "type": "http"
+  "server": "134.65.17.77"
+  "port": 443
+  "username": "null"
+  "password": "null"
   "tls": true
   "skip-cert-verify": true
 - "name": "SG - zhuhai.uk"
   "type": "http"
-  "server": "154.26.138.253"
+  "server": "154.26.138.246"
   "port": 443
   "tls": true
-  "sni": "154.26.138.253"
+  "sni": "154.26.138.246"
   "skip-cert-verify": true
-- "name": "FR - zhuhai.uk"
+- "name": "SG - zhuhai.uk 02"
   "type": "http"
-  "server": "82.66.235.221"
+  "server": "51.79.173.71"
   "port": 443
-  "tls": true
-  "sni": "82.66.235.221"
-  "skip-cert-verify": true
-- "name": "ID - zhuhai.uk"
-  "type": "socks5"
-  "server": "202.155.99.119"
-  "port": 62000
-  "username": "gebHTLF6"
-  "password": "APJ7RmY9"
-- "name": "ID - zhuhai.uk 02"
-  "type": "socks5"
-  "server": "202.155.99.222"
-  "port": 62000
-  "username": "gebHTLF6"
-  "password": "APJ7RmY9"
-- "name": "JP - zhuhai.uk"
-  "type": "socks5"
-  "server": "103.248.150.238"
-  "port": 42000
-  "username": "tB4vN7qP"
-  "password": "J5rM2xL9"
-- "name": "AL - zhuhai.uk"
-  "type": "http"
-  "server": "91.92.250.33"
-  "port": 443
-  "username": "null"
-  "password": "null"
-  "tls": true
-  "skip-cert-verify": true
-- "name": "FR - zhuhai.uk 02"
-  "type": "http"
-  "server": "141.94.16.4"
-  "port": 443
-  "tls": true
-  "sni": "141.94.16.4"
-  "skip-cert-verify": true
-- "name": "NL - zhuhai.uk 02"
-  "type": "http"
-  "server": "84.17.47.146"
-  "port": 9002
-  "username": "null"
-  "password": "null"
-  "tls": true
-  "sni": "84.17.47.146"
-  "skip-cert-verify": true
-- "name": "MX - zhuhai.uk"
-  "type": "socks5"
-  "server": "144.225.47.106"
-  "port": 42000
-  "username": "DJy1T0dt"
-  "password": "sZnD8GTz"
-- "name": "NL - zhuhai.uk 03"
-  "type": "http"
-  "server": "51.158.243.91"
-  "port": 443
-  "username": "null"
-  "password": "null"
   "tls": true
   "skip-cert-verify": true
 - "name": "VN - zhuhai.uk"
+  "type": "http"
+  "server": "14.225.71.128"
+  "port": 443
+  "tls": true
+  "sni": "14.225.71.128"
+  "skip-cert-verify": true
+- "name": "SG - zhuhai.uk 03"
+  "type": "http"
+  "server": "154.26.138.248"
+  "port": 443
+  "tls": true
+  "sni": "154.26.138.248"
+  "skip-cert-verify": true
+- "name": "MX - zhuhai.uk 02"
   "type": "socks5"
-  "server": "221.133.22.51"
-  "port": 62000
-  "username": "KUs4xRXd"
-  "password": "480w0Yy4"
+  "server": "144.225.47.8"
+  "port": 42000
+  "username": "Tek2x6av"
+  "password": "DJy1T0dt"
+- "name": "NL - zhuhai.uk 02"
+  "type": "http"
+  "server": "5.255.118.82"
+  "port": 443
+  "username": "null"
+  "password": "null"
+  "tls": true
+  "sni": "5.255.118.82"
+  "skip-cert-verify": true
+- "name": "TH - zhuhai.uk"
+  "type": "socks5"
+  "server": "151.246.108.70"
+  "port": 42000
+  "username": "h87527jJ"
+  "password": "fAgE2jqK"
 - "name": "IL - zhuhai.uk"
   "type": "http"
   "server": "62.90.77.30"
   "port": 443
   "tls": true
   "skip-cert-verify": true
-- "name": "TH - zhuhai.uk"
+- "name": "TH - zhuhai.uk 02"
   "type": "socks5"
-  "server": "168.222.8.4"
-  "port": 42000
-  "username": "JPjarpW3"
-  "password": "ao3W5ZML"
-- "name": "US - zhuhai.uk"
+  "server": "131.143.142.68"
+  "port": 62000
+  "username": "91X6zEp7"
+  "password": "4bnDELxq"
+- "name": "NL - zhuhai.uk 03"
   "type": "http"
-  "server": "138.199.35.208"
+  "server": "84.17.47.125"
   "port": 9002
-  "username": "null"
-  "password": "null"
+  "tls": true
+  "sni": "84.17.47.125"
+  "skip-cert-verify": true
+- "name": "JP - zhuhai.uk"
+  "type": "http"
+  "server": "64.176.51.83"
+  "port": 8443
+  "tls": true
+  "sni": "64.176.51.83"
+  "skip-cert-verify": true
+- "name": "SG - zhuhai.uk 04"
+  "type": "http"
+  "server": "213.35.107.110"
+  "port": 443
   "tls": true
   "skip-cert-verify": true
-- "name": "DE - zhuhai.uk 03"
-  "type": "trojan"
-  "server": "sclass-c2.catcat321.com"
-  "port": 20003
-  "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+- "name": "DK - zhuhai.uk"
+  "type": "http"
+  "server": "185.245.84.50"
+  "port": 443
   "tls": true
-  "sni": "sclass-c2.catcat321.com"
   "skip-cert-verify": true
-- "name": "BR - zhuhai.uk"
+- "name": "FR - zhuhai.uk"
+  "type": "http"
+  "server": "141.94.16.4"
+  "port": 443
+  "tls": true
+  "skip-cert-verify": true
+- "name": "BR - zhuhai.uk 02"
   "type": "vmess"
-  "server": "151.244.213.26"
+  "server": "151.244.213.53"
   "port": 1270
   "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
   "alterId": 0
   "cipher": "auto"
   "tls": true
   "servername": "xmfhlpy.com"
-- "name": "AL - zhuhai.uk 02"
+- "name": "TW - zhuhai.uk"
   "type": "http"
-  "server": "91.92.250.33"
-  "port": 443
-  "username": "null"
-  "password": "null"
+  "server": "twmoon1-cdn-route.couldflare-cdn.com"
+  "port": 1443
+  "username": "mrwdfNTD8M79LCukCieldrqZWqs="
+  "password": "exaxgqkKkd0TAMrCxeonWg=="
   "tls": true
-  "sni": "91.92.250.33"
+  "sni": "twmoon1-cdn-route.couldflare-cdn.com"
   "skip-cert-verify": true
-- "name": "RU - zhuhai.uk"
-  "type": "http"
-  "server": "178.219.43.226"
-  "port": 443
-  "username": "null"
-  "password": "null"
+- "name": "BR - zhuhai.uk 03"
+  "type": "vless"
+  "server": "151.244.213.61"
+  "port": 52014
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "flow": "xtls-rprx-vision"
   "tls": true
-  "skip-cert-verify": true
-- "name": "DE - zhuhai.uk 04"
-  "type": "http"
-  "server": "158.173.154.5"
-  "port": 9002
+  "servername": "cloudflare.com"
+  "client-fingerprint": "random"
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+- "name": "DE - zhuhai.uk 02"
+  "type": "vmess"
+  "server": "64.204.147.53"
+  "port": 1270
+  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+  "alterId": 0
+  "cipher": "auto"
   "tls": true
-  "skip-cert-verify": true
-- "name": "TH - zhuhai.uk 02"
-  "type": "socks5"
-  "server": "87.81.71.89"
-  "port": 42000
-  "username": "user9353"
-  "password": "KsIJdV2U"
+  "servername": "xmfhlpy.com"
 - "name": "HK - zhuhai.uk"
   "type": "socks5"
   "server": "47.242.19.215"
@@ -174,12 +187,22 @@
   "password": "admin"
 - "name": "HK - zhuhai.uk 02"
   "type": "socks5"
-  "server": "43.198.26.236"
-  "port": 1080
-- "name": "KR - zhuhai.uk"
-  "type": "socks5"
-  "server": "183.106.215.208"
-  "port": 1080
+  "server": "8.210.222.7"
+  "port": 6666
+  "username": "6666"
+  "password": "6666"
+- "name": "BR - zhuhai.uk 04"
+  "type": "ss"
+  "server": "151.244.213.45"
+  "port": 19999
+  "cipher": "aes-256-gcm"
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+- "name": "DE - zhuhai.uk 03"
+  "type": "ss"
+  "server": "64.204.147.90"
+  "port": 19999
+  "cipher": "aes-256-gcm"
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 - "name": "DE - zhuhai.uk 01"
   "type": "ss"
   "server": "8.211.31.20"
@@ -257,32 +280,34 @@
   "type": "select"
   "proxies":
   - "DIRECT"
-  - "DE - zhuhai.uk"
   - "NL - zhuhai.uk"
-  - "DE - zhuhai.uk 02"
-  - "SG - zhuhai.uk"
-  - "FR - zhuhai.uk"
-  - "ID - zhuhai.uk"
-  - "ID - zhuhai.uk 02"
-  - "JP - zhuhai.uk"
-  - "AL - zhuhai.uk"
-  - "FR - zhuhai.uk 02"
-  - "NL - zhuhai.uk 02"
   - "MX - zhuhai.uk"
-  - "NL - zhuhai.uk 03"
-  - "VN - zhuhai.uk"
-  - "IL - zhuhai.uk"
-  - "TH - zhuhai.uk"
   - "US - zhuhai.uk"
-  - "DE - zhuhai.uk 03"
+  - "US - zhuhai.uk 02"
+  - "DE - zhuhai.uk"
   - "BR - zhuhai.uk"
-  - "AL - zhuhai.uk 02"
-  - "RU - zhuhai.uk"
-  - "DE - zhuhai.uk 04"
+  - "SG - zhuhai.uk"
+  - "SG - zhuhai.uk 02"
+  - "VN - zhuhai.uk"
+  - "SG - zhuhai.uk 03"
+  - "MX - zhuhai.uk 02"
+  - "NL - zhuhai.uk 02"
+  - "TH - zhuhai.uk"
+  - "IL - zhuhai.uk"
   - "TH - zhuhai.uk 02"
+  - "NL - zhuhai.uk 03"
+  - "JP - zhuhai.uk"
+  - "SG - zhuhai.uk 04"
+  - "DK - zhuhai.uk"
+  - "FR - zhuhai.uk"
+  - "BR - zhuhai.uk 02"
+  - "TW - zhuhai.uk"
+  - "BR - zhuhai.uk 03"
+  - "DE - zhuhai.uk 02"
   - "HK - zhuhai.uk"
   - "HK - zhuhai.uk 02"
-  - "KR - zhuhai.uk"
+  - "BR - zhuhai.uk 04"
+  - "DE - zhuhai.uk 03"
   - "DE - zhuhai.uk 01"
   - "DE - zhuhai.uk 06"
   - "ID - zhuhai.uk 01"
