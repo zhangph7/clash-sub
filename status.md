@@ -1,7 +1,7 @@
 # 数据源检查状态
 
-最近检查：**2026-12-27 05:47:00（北京时间）**  
-结果：共 13 个来源，9 个通过检查，4 个跳过。主订阅并入 5 个来源，去重后共 **9418** 个节点。
+最近检查：**2026-12-27 13:39:50（北京时间）**  
+结果：共 13 个来源，8 个通过检查，5 个跳过。主订阅并入 5 个来源，去重后共 **9847** 个节点。
 
 > 这里只检查订阅能否下载、YAML 是否有效、节点数量是否合理，**没有做真实连通性测试，也不代表节点安全或可用**。
 
@@ -9,13 +9,13 @@
 
 | 来源 | 状态 | 节点数 | 并入主订阅 | 源最近提交（北京时间） | 说明 |
 |---|---:|---:|---:|---|---|
-| [danmaifu/mianfeijiedian](https://github.com/danmaifu/mianfeijiedian) | ✅ 有效 | 2850 | ✅ 2850 | 2026-12-26 14:17 | 每日更新；文件名带日期 |
-| [yy1588133/proxy-pool](https://github.com/yy1588133/proxy-pool) | ✅ 有效 | 882 | ✅ 878 | 2026-12-26 21:24 | 每 6 小时更新；自带策略组 |
-| [mfuu/FreeProxies](https://github.com/mfuu/FreeProxies) | ✅ 有效 | 81 | 仅镜像 | 2026-12-27 01:53 | Clash/V2ray 免费代理 |
-| [looomix/Node-Configs](https://github.com/looomix/Node-Configs) | ✅ 有效 | 5697 | ✅ 5515 | 2026-12-27 01:36 | 每 12 小时更新；Mihomo 配置 |
+| [danmaifu/mianfeijiedian](https://github.com/danmaifu/mianfeijiedian) | ✅ 有效 | 2850 | ✅ 2850 | 2026-12-27 09:05 | 每日更新；文件名带日期 |
+| [yy1588133/proxy-pool](https://github.com/yy1588133/proxy-pool) | ✅ 有效 | 922 | ✅ 918 | 2026-12-27 06:00 | 每 6 小时更新；自带策略组 |
+| [mfuu/FreeProxies](https://github.com/mfuu/FreeProxies) | ⏭️ YAML 无效 | — | — | 2026-12-27 08:14 | YAML 解析失败：expected ',' or '}', but got '<scalar>'（第 101 行，第 17 列） |
+| [looomix/Node-Configs](https://github.com/looomix/Node-Configs) | ✅ 有效 | 6140 | ✅ 5948 | 2026-12-27 13:26 | 每 12 小时更新；Mihomo 配置 |
 | [Ruk1ng001/freeSub](https://github.com/Ruk1ng001/freeSub) | ✅ 有效 | 346 | ✅ 60 | 2026-12-25 12:15 | 作者称实测筛选；更新频繁 |
 | [free-nodes/clashfree](https://github.com/free-nodes/clashfree) | ⏭️ 占位节点 | — | — | 2026-12-27 04:27 | 占位节点（1 个，RFC 5737 测试地址） |
-| [passionsu-su/free-nodes](https://github.com/passionsu-su/free-nodes) | ✅ 有效 | 596 | ✅ 115 | 2026-12-27 04:09 | 带测速结果的聚合节点 |
+| [passionsu-su/free-nodes](https://github.com/passionsu-su/free-nodes) | ✅ 有效 | 596 | ✅ 71 | 2026-12-27 13:39 | 带测速结果的聚合节点 |
 | [clashv2ray-hub/clashfree](https://github.com/clashv2ray-hub/clashfree) | ⏭️ 空文件 | — | — | 2026-06-03 12:27 | 源文件为空（0 字节） |
 
 ## 其他 GitHub 来源
@@ -24,7 +24,7 @@
 |---|---:|---:|---|---|
 | [Barabama/FreeNodes](https://github.com/Barabama/FreeNodes) | ✅ 有效 | 4958 | 2026-12-26 18:50 | 多源爬虫聚合 |
 | [free18/v2ray](https://github.com/free18/v2ray) | ⏭️ 节点过少 | — | 2026-12-21 01:21 | 有效节点仅 4 个（少于阈值 20） |
-| [ermaozi/get_subscribe](https://github.com/ermaozi/get_subscribe) | ✅ 有效 | 554 | 2026-12-26 20:11 | 每日更新 |
+| [ermaozi/get_subscribe](https://github.com/ermaozi/get_subscribe) | ✅ 有效 | 598 | 2026-12-27 08:24 | 每日更新 |
 | [anaer/Sub](https://github.com/anaer/Sub) | ✅ 有效 | 269 | 2026-12-27 00:01 | Clash 订阅 |
 | [nodesfree/nodesfree.github.io](https://github.com/nodesfree/nodesfree.github.io) | ⏭️ 空文件 | — | — | 源文件为空（0 字节） |
 
