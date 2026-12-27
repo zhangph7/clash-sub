@@ -9,6 +9,7 @@ on:
   push:
     paths:
       - "scripts/update.py"
+      - "clash-tested.yaml"
       - ".github/workflows/update.yml"
 
 permissions:

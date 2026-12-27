@@ -33,6 +33,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG_DIR = ROOT / "configs"
 MERGED_PATH = ROOT / "clash.yaml"
+TESTED_PATH = ROOT / "clash-tested.yaml"
+TESTED_GROUP = "🧪 实测精选"
 STATUS_MD = ROOT / "status.md"
 STATUS_JSON = ROOT / "status.json"
 
@@ -125,6 +127,57 @@ SOURCES: list[dict[str, Any]] = [
         "tier": "priority",
         "merge": False,
         "note": "每日更新",
+    },
+    {
+        "slug": "haiwanai",
+        "tag": "HW",
+        "repo": "haiwanai/free-nodes",
+        "branch": "main",
+        "path": "sub.yaml",
+        "tier": "priority",
+        "merge": True,
+        "note": "轻量订阅，带自动选择",
+    },
+    {
+        "slug": "zhuhaiuk",
+        "tag": "ZH",
+        "repo": "zhuhaiuk/free-nodes",
+        "branch": "main",
+        "path": "clash_config.yaml",
+        "tier": "priority",
+        "merge": True,
+        "note": "单源版默认直连，需手动选择出口",
+    },
+    {
+        "slug": "kooker",
+        "tag": "KO",
+        "repo": "kooker/FreeSubsCheck",
+        "branch": "main",
+        "path": "mihomo.yaml",
+        "tier": "priority",
+        "merge": True,
+        "note": "Mihomo 配置，单源版依赖外部规则集",
+    },
+    {
+        "slug": "shaoyouvip",
+        "tag": "SY",
+        "repo": "shaoyouvip/free",
+        "branch": "main",
+        "path": "mihomo.yaml",
+        "tier": "priority",
+        "merge": True,
+        "min_proxies": 5,
+        "note": "小型订阅，至少 5 个节点，单源版依赖外部规则集",
+    },
+    {
+        "slug": "wzmwayne",
+        "tag": "WZ",
+        "repo": "wzmwayne/proxy-node",
+        "branch": "main",
+        "path": "output/aio/clash.yaml",
+        "tier": "priority",
+        "merge": True,
+        "note": "多源聚合，排除本机回环地址的说明条目",
     },
     {
         "slug": "barabama",
@@ -337,7 +390,9 @@ def is_placeholder(proxy: dict[str, Any]) -> bool:
     return server.startswith(("192.0.2.", "198.51.100.", "203.0.113."))
 
 
-def classify(body: bytes) -> tuple[dict[str, Any] | None, list[dict[str, Any]] | None, str | None, str | None]:
+def classify(
+    body: bytes, min_proxies: int = MIN_PROXIES,
+) -> tuple[dict[str, Any] | None, list[dict[str, Any]] | None, str | None, str | None]:
     """Return (config, valid_proxies, status, reason).
 
     status is either "ok" or a machine-friendly error code.  A valid, but
@@ -358,6 +413,26 @@ def classify(body: bytes) -> tuple[dict[str, Any] | None, list[dict[str, Any]] |
     if not isinstance(proxies, list) or not proxies:
         return None, None, "no_proxies", "没有 proxies 节点列表"
 
+    # wzmwayne encodes its changelog as loopback proxies in a separate group.
+    info = {
+        p["name"] for p in proxies
+        if isinstance(p, dict) and p.get("server") == "127.0.0.1"
+        and str(p.get("name", "")).startswith("说明-")
+    }
+    if info:
+        proxies = cfg["proxies"] = [
+            p for p in proxies if not isinstance(p, dict) or p.get("name") not in info
+        ]
+        groups = cfg.get("proxy-groups") or []
+        if not isinstance(groups, list) or not all(isinstance(g, dict) for g in groups):
+            return None, None, "invalid_config", "代理组格式错误"
+        for group in groups:
+            if isinstance(group.get("proxies"), list):
+                group["proxies"] = [name for name in group["proxies"] if name not in info]
+        cfg["proxy-groups"] = [
+            g for g in groups if g.get("name") != "说明" or g.get("proxies")
+        ]
+
     valid = [
         p
         for p in proxies
@@ -373,8 +448,8 @@ def classify(body: bytes) -> tuple[dict[str, Any] | None, list[dict[str, Any]] |
     if all(is_placeholder(p) for p in valid):
         return None, None, "placeholder", f"占位节点（{len(valid)} 个，RFC 5737 测试地址）"
 
-    if len(valid) < MIN_PROXIES:
-        return None, None, "too_few", f"有效节点仅 {len(valid)} 个（少于阈值 {MIN_PROXIES}）"
+    if len(valid) < min_proxies:
+        return None, None, "too_few", f"有效节点仅 {len(valid)} 个（少于阈值 {min_proxies}）"
 
     return cfg, valid, "ok", None
 
@@ -422,7 +497,7 @@ def process_source(src: dict[str, Any]) -> tuple[dict[str, Any], dict[str, Any] 
         result["upstream_updated_at"] = meta.get("date")
         result["upstream_commit"] = meta.get("sha")
 
-    cfg, valid, status, reason = classify(body)
+    cfg, valid, status, reason = classify(body, src.get("min_proxies", MIN_PROXIES))
     if status != "ok" or cfg is None or valid is None:
         result["status"] = status or "invalid_config"
         result["reason"] = reason or "配置不可用"
@@ -469,7 +544,7 @@ def build_merged(
 ) -> dict[str, Any]:
     merged_proxies: list[dict[str, Any]] = []
     used_names: set[str] = set()
-    used_signatures: set[str] = set()
+    names_by_signature: dict[str, str] = {}
     by_source: dict[str, list[str]] = {}
 
     for src in SOURCES:
@@ -478,9 +553,8 @@ def build_merged(
         bucket = by_source.setdefault(src["slug"], [])
         for original in accepted[src["slug"]]["valid"]:
             signature = proxy_signature(original)
-            if signature in used_signatures:
+            if signature in names_by_signature:
                 continue
-            used_signatures.add(signature)
             proxy = copy.deepcopy(original)
             base_name = f"{src['tag']}｜{original.get('name', 'node')}"
             name = base_name
@@ -489,6 +563,7 @@ def build_merged(
                 name = f"{base_name} #{suffix}"
                 suffix += 1
             used_names.add(name)
+            names_by_signature[signature] = name
             proxy["name"] = name
             merged_proxies.append(proxy)
             bucket.append(name)
@@ -516,6 +591,17 @@ def build_merged(
         "proxies": [p["name"] for p in merged_proxies],
     }
     groups: list[dict[str, Any]] = [main_group, auto_group]
+    # Match the last connectivity snapshot by configuration, not by display
+    # name. Never reintroduce endpoints that disappeared from the live feeds.
+    if TESTED_PATH.is_file():
+        snapshot = yaml.safe_load(TESTED_PATH.read_bytes())
+        matched = [
+            names_by_signature[sig] for p in snapshot["proxies"]
+            if (sig := proxy_signature(p)) in names_by_signature
+        ]
+        if matched:
+            main_group["proxies"].insert(1, TESTED_GROUP)
+            groups.append({"name": TESTED_GROUP, "type": "select", "proxies": matched})
     for slug, group_name in source_group_pairs:
         groups.append(
             {
@@ -582,7 +668,7 @@ def build_merged(
     builtins = {"DIRECT", "REJECT", "REJECT-DROP", "PASS", "COMPATIBLE"}
     for group in groups:
         for ref in group.get("proxies", []):
-            if ref not in group_names_set and ref not in set(all_names) and ref not in builtins:
+            if ref not in group_names_set and ref not in used_names and ref not in builtins:
                 raise RuntimeError(f"代理组 {group['name']} 引用了不存在的节点: {ref}")
 
     return config
@@ -642,7 +728,8 @@ def write_status(results: list[dict[str, Any]], merged: dict[str, Any]) -> None:
     lines: list[str] = []
     lines.append("# 数据源检查状态")
     lines.append("")
-    lines.append(f"最近检查：**{NOW.strftime('%Y-%m-%d %H:%M:%S')}（北京时间）**  ")
+    lines.append(f"最近检查时间为 **{NOW.strftime('%Y-%m-%d %H:%M:%S')}（北京时间）**。")
+    lines.append("")
     lines.append(
         f"结果：共 {len(results)} 个来源，{ok_count} 个通过检查，"
         f"{len(results) - ok_count} 个跳过。主订阅并入 {used_count} 个来源，"
@@ -715,7 +802,12 @@ def write_status(results: list[dict[str, Any]], merged: dict[str, Any]) -> None:
     lines.append("")
     lines.append("- 主订阅：`clash.yaml`（上方标为“并入主订阅”的来源去重合并）。")
     lines.append("- 单源镜像：`configs/<slug>.yaml`，例如 `configs/yy1588133.yaml`。")
-    lines.append("- 镜像已统一改为 `allow-lan: false` 并移除 `external-controller`；节点和策略组未改动。")
+    lines.append("- 镜像已关闭局域网访问并移除控制接口。回环地址上的说明条目不计入节点。")
+    if merged["tested_matches"]:
+        lines.append(
+            f"- 主订阅的「{TESTED_GROUP}」保留了 [实测快照](clash-tested.yaml) 中"
+            f"仍与上游配置匹配的 {merged['tested_matches']} 个节点。自动更新不会重新测速。"
+        )
     lines.append("- 字段含义和导入方法见 [README.md](README.md)。")
     lines.append("")
     lines.append(
@@ -761,11 +853,15 @@ def main() -> int:
                 target.unlink()
                 log(f"removed stale mirror configs/{slug}.yaml")
             continue
+        detail = (
+            "# Loopback changelog entries are excluded."
+            if slug == "wzmwayne" else "# Node definitions and proxy-groups are kept from the source."
+        )
         header = (
             f"# Mirrored from https://github.com/{src['repo']} "
             f"(branch {src['branch']}, path {src['path']})\n"
             "# Sanitized by scripts/update.py: allow-lan=false, no external-controller.\n"
-            "# Node definitions and proxy-groups are kept from the source.\n"
+            f"{detail}\n"
         )
         safe_cfg = sanitized_for_mirror(accepted[slug]["cfg"])
         text = dump_yaml(safe_cfg, header)
@@ -791,6 +887,9 @@ def main() -> int:
     skipped = [r for r in results if r["status"] != "ok"]
     merged_info = {
         "proxies": len(merged["proxies"]),
+        "tested_matches": sum(
+            len(group["proxies"]) for group in merged["proxy-groups"] if group["name"] == TESTED_GROUP
+        ),
         "bytes": len(text.encode("utf-8")),
         "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
     }
