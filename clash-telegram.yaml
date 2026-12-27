@@ -1,0 +1,165 @@
+# clash-telegram.yaml | 2026-12-27 23:26 UTC+8 | 10 个节点，静态测速快照
+# TG 表示 Telegram 官网响应延迟排名，DL 表示 Cloudflare 文件下载速度排名。
+# 节点来自公开订阅，请勿传输敏感信息。测试方法和数据见 speedtest.md。
+"mixed-port": 7890
+"allow-lan": false
+"mode": "rule"
+"log-level": "info"
+"ipv6": false
+"unified-delay": true
+"tcp-concurrent": true
+"dns":
+  "enable": true
+  "listen": "127.0.0.1:1053"
+  "ipv6": false
+  "enhanced-mode": "fake-ip"
+  "fake-ip-range": "198.18.0.1/16"
+  "nameserver":
+  - "223.5.5.5"
+  - "119.29.29.29"
+  "fallback":
+  - "https://dns.google/dns-query"
+  - "https://1.1.1.1/dns-query"
+  "default-nameserver":
+  - "223.5.5.5"
+  - "119.29.29.29"
+  "fake-ip-filter":
+  - "*.lan"
+  - "*.local"
+  - "localhost.*"
+  - "*.msftconnecttest.com"
+  - "*.msftncsi.com"
+  - "time.*.com"
+  - "*.stun.*.*"
+"proxies":
+- "name": "TG01 · 德国 · SS · DM"
+  "cipher": "aes-256-gcm"
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  "port": 19999
+  "server": "82.153.62.145"
+  "sub_tag": "K001-260618"
+  "type": "ss"
+  "udp": true
+- "name": "TG02 · 德国 · HTTP · PS"
+  "port": 443
+  "server": "159.69.94.125"
+  "skip-cert-verify": true
+  "tls": true
+  "type": "http"
+  "udp": true
+- "name": "TG03 · 德国 · HTTP · ZH"
+  "type": "http"
+  "server": "158.173.154.2"
+  "port": 9002
+  "tls": true
+  "skip-cert-verify": true
+- "alterId": 0
+  "cipher": "auto"
+  "name": "TG04 · 德国 · VMESS · KO"
+  "port": 1270
+  "server": "82.153.62.44"
+  "skip-cert-verify": false
+  "tls": true
+  "type": "vmess"
+  "udp": true
+  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+  "network": "tcp"
+  "servername": "xmfhlpy.com"
+- "name": "TG05 · 丹麦 · HTTP · PS"
+  "port": 9002
+  "server": "158.173.154.5"
+  "skip-cert-verify": true
+  "tls": true
+  "type": "http"
+  "udp": true
+- "name": "TG06 · 丹麦 · HTTP · YY"
+  "port": 9002
+  "server": "158.173.154.3"
+  "skip-cert-verify": true
+  "tls": true
+  "type": "http"
+  "udp": true
+- "name": "TG07 · 丹麦 · HTTP · EM"
+  "port": 9002
+  "server": "158.173.154.1"
+  "skip-cert-verify": true
+  "tls": true
+  "type": "http"
+  "udp": true
+- "name": "TG08 · 德国 · VLESS · YY"
+  "type": "vless"
+  "server": "82.153.62.97"
+  "port": 52014
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "udp": true
+  "network": "tcp"
+  "flow": "xtls-rprx-vision"
+  "tls": true
+  "servername": "cloudflare.com"
+  "client-fingerprint": "random"
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+- "cipher": "aes-256-gcm"
+  "name": "TG09 · 德国 · SS · YY"
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  "port": 19999
+  "server": "64.204.147.90"
+  "type": "ss"
+  "udp": true
+- "name": "TG10 · 德国 · SS · LO"
+  "type": "ss"
+  "server": "64.204.147.216"
+  "port": 19999
+  "cipher": "aes-256-gcm"
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  "udp": true
+"proxy-groups":
+- "name": "\U0001F680 轻量选择"
+  "type": "select"
+  "proxies":
+  - "\U0001F4F2 Telegram 最快"
+  - "TG01 · 德国 · SS · DM"
+  - "TG02 · 德国 · HTTP · PS"
+  - "TG03 · 德国 · HTTP · ZH"
+  - "TG04 · 德国 · VMESS · KO"
+  - "TG05 · 丹麦 · HTTP · PS"
+  - "TG06 · 丹麦 · HTTP · YY"
+  - "TG07 · 丹麦 · HTTP · EM"
+  - "TG08 · 德国 · VLESS · YY"
+  - "TG09 · 德国 · SS · YY"
+  - "TG10 · 德国 · SS · LO"
+  - "DIRECT"
+- "name": "\U0001F4F2 Telegram 最快"
+  "type": "fallback"
+  "url": "https://telegram.org/"
+  "expected-status": "200"
+  "interval": 300
+  "timeout": 5000
+  "lazy": true
+  "proxies":
+  - "TG01 · 德国 · SS · DM"
+  - "TG02 · 德国 · HTTP · PS"
+  - "TG03 · 德国 · HTTP · ZH"
+  - "TG04 · 德国 · VMESS · KO"
+  - "TG05 · 丹麦 · HTTP · PS"
+  - "TG06 · 丹麦 · HTTP · YY"
+  - "TG07 · 丹麦 · HTTP · EM"
+  - "TG08 · 德国 · VLESS · YY"
+  - "TG09 · 德国 · SS · YY"
+  - "TG10 · 德国 · SS · LO"
+"rules":
+- "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
+- "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
+- "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve"
+- "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve"
+- "IP-CIDR,100.64.0.0/10,DIRECT,no-resolve"
+- "IP-CIDR6,::1/128,DIRECT,no-resolve"
+- "IP-CIDR6,fc00::/7,DIRECT,no-resolve"
+- "IP-CIDR6,fe80::/10,DIRECT,no-resolve"
+- "DOMAIN-SUFFIX,local,DIRECT"
+- "GEOIP,CN,DIRECT"
+- "MATCH,\U0001F680 轻量选择"
+"profile":
+  "store-selected": true
+  "store-fake-ip": true
