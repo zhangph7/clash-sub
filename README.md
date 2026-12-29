@@ -13,7 +13,7 @@
 https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-fast.yaml
 ```
 
-最新一次实测为 **2026-12-29 19:26–19:37（北京时间）**：Telegram 延迟 Top 10 与 Cloudflare 下载 Top 10 合并去重后共 **17 个节点**（3 个节点同时上榜，17 个节点来自不同服务器）。
+最新一次实测为 **2026-12-30 00:20–00:31（北京时间）**：Telegram 延迟 Top 10 与 Cloudflare 下载 Top 10 合并去重后共 **19 个节点**（1 个节点同时上榜，19 个节点来自不同服务器）。
 
 这是一份实时测速快照，不会自动重新测速；节点有效性和速度会随时间变化。完整 Top 10、测试方法和统计见 [speedtest.md](speedtest.md) / [speedtest.json](speedtest.json)。
 
@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-fast.yaml
 https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash.yaml
 ```
 
-主订阅由 **16 个并入来源**去重合并，当前共 **11,840 个节点**。最新来源状态见 [status.md](status.md) / [status.json](status.json)。
+主订阅由 **15 个并入来源**去重合并，当前共 **12,157 个节点**。最新来源状态见 [status.md](status.md) / [status.json](status.json)。
 
 ```text
 https://cdn.jsdelivr.net/gh/zhangph7/clash-sub@main/clash.yaml
@@ -32,29 +32,19 @@ https://gh-proxy.com/raw.githubusercontent.com/zhangph7/clash-sub/main/clash.yam
 
 ## 综合轻量版怎么用
 
-`clash-fast.yaml` 在同一个配置里提供以下策略组：
+`clash-fast.yaml` 只保留一个 `🚀 节点选择`（`select`）策略组，内含全部 **19 个精选节点**和 `DIRECT`，不再保留 Telegram、下载、自动、手动等子分组。节点名里的 `TGxx` / `DLxx` 是本次 Telegram 延迟 / 下载速度排名，可直接在这个组里选择任意节点。
 
-| 策略组 | 类型 | 成员 | 作用 |
-|---|---|---:|---|
-| `🚀 节点选择` | select | 5 | 默认 `⚡ 综合自动选择`；可切到 Telegram / 下载 / 手动 / DIRECT |
-| `⚡ 综合自动选择` | url-test | 17 | 包含全部精选节点，每 300 秒按低延迟自动选择 |
-| `📲 Telegram 最快` | fallback | 10 | 按两轮平均延迟排序，自动故障切换 |
-| `⬇️ 下载最快` | fallback | 10 | 按两轮 5 MiB 均速排序，自动故障切换 |
-| `🎯 手动选择` | select | 17 | 可手动选任意精选节点 |
+分流规则仅保留：
 
-分流顺序：
-
-1. 局域网、本机、保留地址直接 `DIRECT`。
-2. Telegram 官方域名、相关域名及 `core.telegram.org` 官方 CIDR 网段继续走 `📲 Telegram 最快`（不随主策略组切换）。
-3. 常见文件下载、软件更新和大型资源下载域名（如 GitHub、Apple/Microsoft 更新、Steam、Ubuntu、Docker、Cloudflare 测速、软件下载站等）走 `⬇️ 下载最快`。
-4. 常见中国大陆网站和 CN IP 走 `DIRECT`（`GEOSITE,cn` + `GEOIP,CN`）。
-5. 其他流量走 `🚀 节点选择`，默认选择 `⚡ 综合自动选择`；需要 Telegram 或下载专用线路时可在该组手动切换。
+1. 局域网、本机、保留地址 `DIRECT`。
+2. 中国大陆常用域名和 IP 直连（`GEOSITE,cn` + `GEOIP,CN`）。
+3. 其他流量走 `🚀 节点选择`。
 
 配置保留了 `fake-ip` DNS、`allow-lan: false`，不含 `external-controller` / `secret`。节点来自公开订阅，测速时刻的延迟和速度不代表长期可用性。
 
 ## 数据源
 
-当前共登记 **24 个 GitHub 来源**，其中 **19 个通过检查**；16 个并入主订阅，其余作为单源镜像。2026-12-29 新增 6 个来源：
+当前共登记 **24 个 GitHub 来源**，其中 **18 个通过检查**；15 个并入主订阅，其余作为单源镜像。2026-12-29 新增 6 个来源：
 
 | 新增来源 | 标签 | 文件 |
 |---|---|---|
@@ -76,7 +66,7 @@ https://gh-proxy.com/raw.githubusercontent.com/zhangph7/clash-sub/main/clash.yam
 | PS | passionsu-su/free-nodes | 并入 |
 | HW | haiwanai/free-nodes | 并入 |
 | ZH | zhuhaiuk/free-nodes | 并入 |
-| KO | kooker/FreeSubsCheck | 并入 |
+| KO | kooker/FreeSubsCheck | 跳过（节点过少） |
 | SY | shaoyouvip/free | 并入 |
 | WZ | wzmwayne/proxy-node | 并入 |
 | CP | chengaopan/AutoMergePublicNodes | 并入 |
@@ -113,7 +103,7 @@ https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/ruk1ng001.yaml
 - RFC 5737 测试地址的占位节点；
 - 完全相同配置的重复节点（忽略显示名称）。
 
-本轮结构检查累计剔除：无效 1、占位 2、非公网 51、重复 180 条。输出前会关闭单源配置的 `allow-lan` 并移除 `external-controller` / `secret`。
+本轮结构检查累计剔除：无效 1、占位 1、非公网 51、重复 180 条。输出前会关闭单源配置的 `allow-lan` 并移除 `external-controller` / `secret`。
 
 ## 自动更新
 
@@ -123,7 +113,7 @@ https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/ruk1ng001.yaml
 
 1. 从 `raw.githubusercontent.com` 或 jsDelivr 下载 24 个来源；带日期的来源会尝试今天及前两天的日期文件。
 2. 用 PyYAML 解析，检查节点字段、端口、公网地址、占位和重复项，并要求有效节点数达到来源阈值。
-3. 写入通过检查的 `configs/<slug>.yaml`，把 16 个合并来源去重后写入 `clash.yaml`。
+3. 写入通过检查的 `configs/<slug>.yaml`，把 15 个合并来源去重后写入 `clash.yaml`。
 4. 生成 `status.md` 和 `status.json`，由 Actions 用内置 `GITHUB_TOKEN` 提交。
 
 自动任务只更新来源检查、单源镜像和主订阅，**不会重新测速**，也不会改写 `clash-fast.yaml`、`speedtest.md`、`speedtest.json`。
@@ -144,9 +134,9 @@ python3 -m unittest discover -s tests
 
 | 文件 | 作用 |
 |---|---|
-| `clash.yaml` | 主订阅：16 个并入来源去重聚合（当前 11,840 节点） |
-| `clash-fast.yaml` | 唯一的综合轻量版：17 节点实测筛选快照 |
-| `configs/*.yaml` | 19 个通过检查的单源镜像 |
+| `clash.yaml` | 主订阅：15 个并入来源去重聚合（当前 12,157 节点） |
+| `clash-fast.yaml` | 唯一的综合轻量版：19 节点实测筛选快照，单一 `🚀 节点选择` 组 |
+| `configs/*.yaml` | 18 个通过检查的单源镜像 |
 | `status.md` / `status.json` | 最近一次来源检查结果 |
 | `speedtest.md` / `speedtest.json` | 最新一轮 Telegram 延迟和下载速度排行 |
 | `scripts/update.py` | 抓取、过滤、聚合、写状态 |
