@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T06:24:21+08:00",
+  "generated_at": "2026-12-29T15:00:29+08:00",
   "repository": "zhangph7/clash-sub",
   "merged": {
-    "proxies": 11370,
+    "proxies": 11583,
     "tested_matches": 8,
-    "bytes": 4851138,
-    "sha256": "8c1fd47ef28ab87ddf19ca0561c1710ac7bca4f79c5ab796c1fb93827a366a61"
+    "bytes": 5046569,
+    "sha256": "f7442b6808cfa722477e66164954c0a0cac720f44b02d2964a0cea4d77a823ee"
   },
   "sources": [
     {
@@ -15,13 +15,13 @@
       "merge_requested": true,
       "status": "ok",
       "reason": "",
-      "proxies": 3056,
+      "proxies": 3091,
       "used_in_merge": true,
-      "merged_proxies": 3056,
-      "upstream_updated_at": "2026-12-28T18:28:06Z",
-      "upstream_commit": "2724c5b5fed47fa453557f54701d36036f307725",
+      "merged_proxies": 3091,
+      "upstream_updated_at": "2026-12-29T00:24:05Z",
+      "upstream_commit": "7a49bf4c5b0ca74261840fd746e7d3e4e14f8998",
       "fetched_from": "https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/clash-20261229.yaml",
-      "sha256": "16198a4627a7aeb89ad85d248a46f890bf1744497c49de810fd453a4e5ac9461"
+      "sha256": "f6f007460aae349013e8344711276819de6062fcc3b3b3bd090615baea76d261"
     },
     {
       "slug": "yy1588133",
@@ -30,13 +30,13 @@
       "merge_requested": true,
       "status": "ok",
       "reason": "",
-      "proxies": 854,
+      "proxies": 842,
       "used_in_merge": true,
-      "merged_proxies": 852,
-      "upstream_updated_at": "2026-12-28T06:54:23Z",
-      "upstream_commit": "fa191635cc1192f88932d2a5334e03860b72aeca",
+      "merged_proxies": 841,
+      "upstream_updated_at": "2026-12-28T22:39:52Z",
+      "upstream_commit": "bbc9786020ce0b9866bd99a7ce4dfdd36b79d6b5",
       "fetched_from": "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/clash.yaml",
-      "sha256": "4bb4c59ddb4aec0522d224ccf4ae917196f0a113a044d95e6992f59cb91a6fa2"
+      "sha256": "3a21f8f1b0518748f4149f5146c3a2e1ce569a3770249c5ab431aa1026158943"
     },
     {
       "slug": "mfuu",
@@ -44,14 +44,14 @@
       "tier": "priority",
       "merge_requested": false,
       "status": "invalid_yaml",
-      "reason": "YAML 解析失败：expected ',' or '}', but got '<scalar>'（第 86 行，第 17 列）",
+      "reason": "YAML 解析失败：expected ',' or '}', but got '<scalar>'（第 87 行，第 17 列）",
       "proxies": null,
       "used_in_merge": false,
       "merged_proxies": null,
-      "upstream_updated_at": "2026-12-28T13:48:04Z",
-      "upstream_commit": "c4dcb86698bb7069d77399e0ba4e10c0ad3af150",
+      "upstream_updated_at": "2026-12-29T03:19:28Z",
+      "upstream_commit": "55f2b402ecc2a052f18b847517d5010f7f7b3f77",
       "fetched_from": "https://raw.githubusercontent.com/mfuu/FreeProxies/master/sub.yaml",
-      "sha256": "d9b04963e8fde45b24c77e60fcb32740ae40b397b063817b497e1ac1df2fa7d4"
+      "sha256": "777f9e1dc174c78a94852131a7b17d2e1fecd0af701f223bace916d48b3e6d12"
     },
     {
       "slug": "looomix",
@@ -60,13 +60,13 @@
       "merge_requested": true,
       "status": "ok",
       "reason": "",
-      "proxies": 5627,
+      "proxies": 5665,
       "used_in_merge": true,
-      "merged_proxies": 5431,
-      "upstream_updated_at": "2026-12-28T22:16:54Z",
-      "upstream_commit": "c4bf4d1fba9d285a5dc43c99ffd0cdeddddcbe57",
+      "merged_proxies": 5474,
+      "upstream_updated_at": "2026-12-29T06:53:56Z",
+      "upstream_commit": "48911b73d48869463b73074410b720d31d67d683",
       "fetched_from": "https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/config.yaml",
-      "sha256": "957991f92e1146d85f8e8ebae19c0daed5f80bf0801f101bc9c5c97cf754231f"
+      "sha256": "a63b814bb14140fcc93e2f5a6c05e32949fe713fbdba3ad28aeba2f8df9c9152"
     },
     {
       "slug": "ruk1ng001",
@@ -107,7 +107,7 @@
       "reason": "",
       "proxies": 516,
       "used_in_merge": true,
-      "merged_proxies": 125,
+      "merged_proxies": 82,
       "upstream_updated_at": "2026-12-28T19:00:38Z",
       "upstream_commit": "e8e3246cff01c2106819a7ede270702be5ebc608",
       "fetched_from": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/all.yaml",
@@ -137,7 +137,7 @@
       "reason": "",
       "proxies": 151,
       "used_in_merge": true,
-      "merged_proxies": 29,
+      "merged_proxies": 17,
       "upstream_updated_at": "2026-12-28T16:05:42Z",
       "upstream_commit": "3d2f9a25759449f404a7679c56796ed490ef1334",
       "fetched_from": "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml",
@@ -152,11 +152,11 @@
       "reason": "",
       "proxies": 32,
       "used_in_merge": true,
-      "merged_proxies": 26,
-      "upstream_updated_at": "2026-12-28T22:24:32Z",
-      "upstream_commit": "c58f2d825364afcc3415fa8469e79627819db78e",
+      "merged_proxies": 28,
+      "upstream_updated_at": "2026-12-29T03:37:40Z",
+      "upstream_commit": "3235f605f80a22c0799e23ca6648474cdfeb7dad",
       "fetched_from": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
-      "sha256": "b6e066d390b4d4d0e5f6e659bc7991f6168b1259da1e40e8b0c5e22e3df0783b"
+      "sha256": "43d4c3a8230f9e02db41a76a720b3f08861a6ac38a51d2bc0acdf5c732380bad"
     },
     {
       "slug": "kooker",
@@ -165,13 +165,13 @@
       "merge_requested": true,
       "status": "ok",
       "reason": "",
-      "proxies": 154,
+      "proxies": 68,
       "used_in_merge": true,
-      "merged_proxies": 83,
-      "upstream_updated_at": "2026-12-28T22:01:03Z",
-      "upstream_commit": "49deb25c08aba3a882748f56f67d94b4197b10f1",
+      "merged_proxies": 39,
+      "upstream_updated_at": "2026-12-29T04:35:36Z",
+      "upstream_commit": "72111c7321baf65363b93e0a4238f0760a6c8d52",
       "fetched_from": "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/mihomo.yaml",
-      "sha256": "b08cc749fb8a0e18e5e6d80b26025c631e1e95a0e663ed29fae47c9621b2b640"
+      "sha256": "c1da5dba73a8d926cb559d12fc2873875580049e4d0d49add223e913057b9caf"
     },
     {
       "slug": "shaoyouvip",
@@ -180,13 +180,13 @@
       "merge_requested": true,
       "status": "ok",
       "reason": "",
-      "proxies": 100,
+      "proxies": 39,
       "used_in_merge": true,
-      "merged_proxies": 52,
-      "upstream_updated_at": "2026-12-28T20:57:21Z",
-      "upstream_commit": "6889a528ade1cb6fe86f35a8bd275d2b97e97b8a",
+      "merged_proxies": 28,
+      "upstream_updated_at": "2026-12-29T06:42:20Z",
+      "upstream_commit": "7f11a8d98d183d9ed859574280f3d4a0ace537f2",
       "fetched_from": "https://raw.githubusercontent.com/shaoyouvip/free/main/mihomo.yaml",
-      "sha256": "c2a772463ec93e6206b15ffb8403dfe7ad4f126ebbecf6d3aaa2bb5ff4c3428e"
+      "sha256": "6a645322a6ac4b26bc7b2eebf9b761c3fddb95fbe923aaad74ffe4737d73eba5"
     },
     {
       "slug": "wzmwayne",
@@ -195,13 +195,13 @@
       "merge_requested": true,
       "status": "ok",
       "reason": "",
-      "proxies": 3637,
+      "proxies": 3952,
       "used_in_merge": true,
-      "merged_proxies": 1574,
-      "upstream_updated_at": "2026-12-28T18:48:45Z",
-      "upstream_commit": "4daff230786c84645850c2101913cae16fa1b223",
+      "merged_proxies": 1841,
+      "upstream_updated_at": "2026-12-29T02:58:07Z",
+      "upstream_commit": "cc8b2c8afcd2026b9f519fb8b188570fe4afe11f",
       "fetched_from": "https://raw.githubusercontent.com/wzmwayne/proxy-node/main/output/aio/clash.yaml",
-      "sha256": "522baeb50d08d7d5c73e1521be6369adf04625446e903966fd5e72d97603693d"
+      "sha256": "03ea8960d51b79a9bb740364f3f91c450b6b198749100a50c551e834bfca20bf"
     },
     {
       "slug": "barabama",
@@ -240,13 +240,13 @@
       "merge_requested": false,
       "status": "ok",
       "reason": "",
-      "proxies": 528,
+      "proxies": 571,
       "used_in_merge": false,
       "merged_proxies": null,
-      "upstream_updated_at": "2026-12-28T12:13:44Z",
-      "upstream_commit": "5c4cfc7d9ca14d570ce92662eca6a583c5300dde",
+      "upstream_updated_at": "2026-12-29T00:27:09Z",
+      "upstream_commit": "b882c4cfe0d87cdefca7a1e94344355b883ebe7d",
       "fetched_from": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
-      "sha256": "6052e17f14a432a99b4d8e5ccdf2119317a30300b6cd87e91bde6a0f3da95e3f"
+      "sha256": "acf875e77245393320f3ff340dfcb4cf693e9ae6cac8e91166d2c60e0cd639f1"
     },
     {
       "slug": "anaer",

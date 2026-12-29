@@ -1,8 +1,8 @@
 # 数据源检查状态
 
-最近检查时间为 **2026-12-29 06:24:21（北京时间）**。
+最近检查时间为 **2026-12-29 15:00:29（北京时间）**。
 
-结果：共 18 个来源，13 个通过检查，5 个跳过。主订阅并入 10 个来源，去重后共 **11370** 个节点。
+结果：共 18 个来源，13 个通过检查，5 个跳过。主订阅并入 10 个来源，去重后共 **11583** 个节点。
 
 > 这里只检查订阅能否下载、YAML 是否有效、节点数量是否合理，**没有做真实连通性测试，也不代表节点安全或可用**。
 
@@ -10,19 +10,19 @@
 
 | 来源 | 状态 | 节点数 | 并入主订阅 | 源最近提交（北京时间） | 说明 |
 |---|---:|---:|---:|---|---|
-| [danmaifu/mianfeijiedian](https://github.com/danmaifu/mianfeijiedian) | ✅ 有效 | 3056 | ✅ 3056 | 2026-12-29 02:28 | 每日更新；文件名带日期 |
-| [yy1588133/proxy-pool](https://github.com/yy1588133/proxy-pool) | ✅ 有效 | 854 | ✅ 852 | 2026-12-28 14:54 | 每 6 小时更新；自带策略组 |
-| [mfuu/FreeProxies](https://github.com/mfuu/FreeProxies) | ⏭️ YAML 无效 | — | — | 2026-12-28 21:48 | YAML 解析失败：expected ',' or '}', but got '<scalar>'（第 86 行，第 17 列） |
-| [looomix/Node-Configs](https://github.com/looomix/Node-Configs) | ✅ 有效 | 5627 | ✅ 5431 | 2026-12-29 06:16 | 每 12 小时更新；Mihomo 配置 |
+| [danmaifu/mianfeijiedian](https://github.com/danmaifu/mianfeijiedian) | ✅ 有效 | 3091 | ✅ 3091 | 2026-12-29 08:24 | 每日更新；文件名带日期 |
+| [yy1588133/proxy-pool](https://github.com/yy1588133/proxy-pool) | ✅ 有效 | 842 | ✅ 841 | 2026-12-29 06:39 | 每 6 小时更新；自带策略组 |
+| [mfuu/FreeProxies](https://github.com/mfuu/FreeProxies) | ⏭️ YAML 无效 | — | — | 2026-12-29 11:19 | YAML 解析失败：expected ',' or '}', but got '<scalar>'（第 87 行，第 17 列） |
+| [looomix/Node-Configs](https://github.com/looomix/Node-Configs) | ✅ 有效 | 5665 | ✅ 5474 | 2026-12-29 14:53 | 每 12 小时更新；Mihomo 配置 |
 | [Ruk1ng001/freeSub](https://github.com/Ruk1ng001/freeSub) | ✅ 有效 | 501 | ✅ 142 | 2026-12-28 12:23 | 作者称实测筛选；更新频繁 |
 | [free-nodes/clashfree](https://github.com/free-nodes/clashfree) | ⏭️ 占位节点 | — | — | 2026-12-29 03:26 | 占位节点（1 个，RFC 5737 测试地址） |
-| [passionsu-su/free-nodes](https://github.com/passionsu-su/free-nodes) | ✅ 有效 | 516 | ✅ 125 | 2026-12-29 03:00 | 带测速结果的聚合节点 |
+| [passionsu-su/free-nodes](https://github.com/passionsu-su/free-nodes) | ✅ 有效 | 516 | ✅ 82 | 2026-12-29 03:00 | 带测速结果的聚合节点 |
 | [clashv2ray-hub/clashfree](https://github.com/clashv2ray-hub/clashfree) | ⏭️ 空文件 | — | — | 2026-06-03 12:27 | 源文件为空（0 字节） |
-| [haiwanai/free-nodes](https://github.com/haiwanai/free-nodes) | ✅ 有效 | 151 | ✅ 29 | 2026-12-29 00:05 | 轻量订阅，带自动选择 |
-| [zhuhaiuk/free-nodes](https://github.com/zhuhaiuk/free-nodes) | ✅ 有效 | 32 | ✅ 26 | 2026-12-29 06:24 | 单源版默认直连，需手动选择出口 |
-| [kooker/FreeSubsCheck](https://github.com/kooker/FreeSubsCheck) | ✅ 有效 | 154 | ✅ 83 | 2026-12-29 06:01 | Mihomo 配置，单源版依赖外部规则集 |
-| [shaoyouvip/free](https://github.com/shaoyouvip/free) | ✅ 有效 | 100 | ✅ 52 | 2026-12-29 04:57 | 小型订阅，至少 5 个节点，单源版依赖外部规则集 |
-| [wzmwayne/proxy-node](https://github.com/wzmwayne/proxy-node) | ✅ 有效 | 3637 | ✅ 1574 | 2026-12-29 02:48 | 多源聚合，排除本机回环地址的说明条目 |
+| [haiwanai/free-nodes](https://github.com/haiwanai/free-nodes) | ✅ 有效 | 151 | ✅ 17 | 2026-12-29 00:05 | 轻量订阅，带自动选择 |
+| [zhuhaiuk/free-nodes](https://github.com/zhuhaiuk/free-nodes) | ✅ 有效 | 32 | ✅ 28 | 2026-12-29 11:37 | 单源版默认直连，需手动选择出口 |
+| [kooker/FreeSubsCheck](https://github.com/kooker/FreeSubsCheck) | ✅ 有效 | 68 | ✅ 39 | 2026-12-29 12:35 | Mihomo 配置，单源版依赖外部规则集 |
+| [shaoyouvip/free](https://github.com/shaoyouvip/free) | ✅ 有效 | 39 | ✅ 28 | 2026-12-29 14:42 | 小型订阅，至少 5 个节点，单源版依赖外部规则集 |
+| [wzmwayne/proxy-node](https://github.com/wzmwayne/proxy-node) | ✅ 有效 | 3952 | ✅ 1841 | 2026-12-29 10:58 | 多源聚合，排除本机回环地址的说明条目 |
 
 ## 其他 GitHub 来源
 
@@ -30,7 +30,7 @@
 |---|---:|---:|---|---|
 | [Barabama/FreeNodes](https://github.com/Barabama/FreeNodes) | ✅ 有效 | 5559 | 2026-12-28 20:47 | 多源爬虫聚合 |
 | [free18/v2ray](https://github.com/free18/v2ray) | ⏭️ 节点过少 | — | 2026-12-21 01:21 | 有效节点仅 4 个（少于阈值 20） |
-| [ermaozi/get_subscribe](https://github.com/ermaozi/get_subscribe) | ✅ 有效 | 528 | 2026-12-28 20:13 | 每日更新 |
+| [ermaozi/get_subscribe](https://github.com/ermaozi/get_subscribe) | ✅ 有效 | 571 | 2026-12-29 08:27 | 每日更新 |
 | [anaer/Sub](https://github.com/anaer/Sub) | ✅ 有效 | 1569 | 2026-12-29 04:39 | Clash 订阅 |
 | [nodesfree/nodesfree.github.io](https://github.com/nodesfree/nodesfree.github.io) | ⏭️ 空文件 | — | — | 源文件为空（0 字节） |
 
