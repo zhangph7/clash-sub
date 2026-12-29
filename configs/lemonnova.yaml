@@ -683,6 +683,19 @@
   "down": "20"
   "auth-str": "dongtaiwang.com"
   "name": "美国 <1MB/s 1a9ffd"
+- "type": "vless"
+  "server": "195.211.96.208"
+  "port": 443
+  "uuid": "bf52369e-108b-424a-b8fb-d6fd92bfd50f"
+  "network": "tcp"
+  "flow": "xtls-rprx-vision"
+  "servername": "usa6.alpaca-community.com"
+  "client-fingerprint": "firefox"
+  "udp": true
+  "tls": true
+  "reality-opts":
+    "public-key": "LsbkcJqc1hp5C-k5oaXjKFpE2_OmtbJOOvgpsq8gSH4"
+  "name": "\U0001F1FA\U0001F1F8 美国 <1MB/s 961687"
 "proxy-groups":
 - "name": "手动选择"
   "type": "select"
@@ -713,9 +726,21 @@
 - "name": "\U0001F680 Gemini"
   "type": "select"
   "proxies":
+  - "\U0001F504 Gemini 故障切换"
+  - "\U0001F1FA\U0001F1F8 美国 <1MB/s 961687"
   - "手动选择"
-  - "美国优选"
-  - "网页优先"
+- "name": "\U0001F504 Gemini 故障切换"
+  "type": "url-test"
+  "proxies":
+  - "\U0001F1FA\U0001F1F8 美国 <1MB/s 961687"
+  "hidden": true
+  "url": "https://gemini.google.com/app"
+  "expected-status": "200/204"
+  "timeout": 6000
+  "tolerance": 30000
+  "lazy": true
+  "interval": 180
+  "max-failed-times": 2
 - "name": "香港"
   "type": "select"
   "proxies":
@@ -5554,9 +5579,11 @@
   "modification": "Added service policies, CN domains, local and GeoIP routing and UDP fallback guards. GPL-2.0, without warranty."
   "modified_at": "2026-12-29T15:34:25.826117+00:00"
 "x-dsh-gemini":
-  "version": 1
-  "stamp": ""
-  "api": []
+  "version": 2
+  "stamp": "20261230-000501"
+  "api":
+  - "\U0001F1FA\U0001F1F8 美国 <1MB/s 961687"
   "backup": []
-  "added": []
+  "added":
+  - "\U0001F1FA\U0001F1F8 美国 <1MB/s 961687"
   "main_count": 78
