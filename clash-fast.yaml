@@ -1,6 +1,6 @@
-# clash-fast.yaml | 2026-12-27 23:31 UTC+8 | 19 个节点，静态测速快照
-# TG 表示 Telegram 官网响应延迟排名，DL 表示 Cloudflare 文件下载速度排名。
-# 节点来自公开订阅，请勿传输敏感信息。测试方法和数据见 speedtest.md。
+# clash-fast.yaml | 综合轻量版 | 2026-12-29 19:40:04 UTC+08:00
+# 17 个精选节点 = Telegram Top 10 + 下载 Top 10 合并去重。
+# TGxx / DLxx 为实测排名；节点仅有一个综合轻量版。
 "mixed-port": 7890
 "allow-lan": false
 "mode": "rule"
@@ -31,224 +31,214 @@
   - "*.msftncsi.com"
   - "time.*.com"
   - "*.stun.*.*"
+"profile":
+  "store-selected": true
+  "store-fake-ip": true
 "proxies":
-- "name": "TG01 · 德国 · SS · DM"
-  "cipher": "aes-256-gcm"
-  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  "port": 19999
-  "server": "82.153.62.145"
-  "sub_tag": "K001-260618"
-  "type": "ss"
-  "udp": true
-- "name": "TG02 · 德国 · HTTP · PS"
-  "port": 443
-  "server": "159.69.94.125"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "TG03 · 德国 · HTTP · ZH"
-  "type": "http"
-  "server": "158.173.154.2"
-  "port": 9002
-  "tls": true
-  "skip-cert-verify": true
-- "alterId": 0
-  "cipher": "auto"
-  "name": "TG04 · 德国 · VMESS · KO"
-  "port": 1270
-  "server": "82.153.62.44"
-  "skip-cert-verify": false
-  "tls": true
+- "name": "TG01+DL02 · LO｜\U0001F1E9\U0001F1EA DE-Vmess-718"
   "type": "vmess"
-  "udp": true
-  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-  "network": "tcp"
-  "servername": "xmfhlpy.com"
-- "name": "TG05 · 丹麦 · HTTP · PS"
-  "port": 9002
-  "server": "158.173.154.5"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "TG06 · 丹麦 · HTTP · YY"
-  "port": 9002
-  "server": "158.173.154.3"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "TG07 · 丹麦 · HTTP · EM"
-  "port": 9002
-  "server": "158.173.154.1"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "TG08 · 德国 · VLESS · YY"
-  "type": "vless"
-  "server": "82.153.62.97"
-  "port": 52014
-  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-  "udp": true
-  "network": "tcp"
-  "flow": "xtls-rprx-vision"
-  "tls": true
-  "servername": "cloudflare.com"
-  "client-fingerprint": "random"
-  "reality-opts":
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-    "short-id": "d4b7e8c1a9f2b3e5"
-- "cipher": "aes-256-gcm"
-  "name": "TG09+DL05 · 德国 · SS · YY"
-  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  "port": 19999
-  "server": "64.204.147.90"
-  "type": "ss"
-  "udp": true
-- "name": "TG10 · 德国 · SS · LO"
-  "type": "ss"
-  "server": "64.204.147.216"
-  "port": 19999
-  "cipher": "aes-256-gcm"
-  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  "udp": true
-- "alterId": 0
-  "cipher": "auto"
-  "name": "DL01 · 英国 · VMESS · YY"
-  "port": 11371
-  "server": "176.126.192.15"
-  "servername": "xmfhlpy.com"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "vmess"
-  "udp": true
-  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-- "name": "DL02 · 台湾 · HTTP · YY"
-  "type": "http"
-  "server": "tw4-cdn-route.couldflare-cdn.com"
+  "server": "188.40.20.154"
   "port": 443
-  "username": "mrwdfNTD8M79LCukCieldrqZWqs="
-  "password": "exaxgqkKkd0TAMrCxeonWg=="
-  "tls": true
-  "sni": "tw4-cdn-route.couldflare-cdn.com"
-  "skip-cert-verify": true
-- "name": "DL03 · 美国 · VLESS · LO"
-  "type": "vless"
-  "server": "185.116.173.7"
-  "port": 52014
-  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-  "udp": true
-  "flow": "xtls-rprx-vision"
-  "tls": true
-  "servername": "cloudflare.com"
-  "client-fingerprint": "random"
-  "reality-opts":
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-    "short-id": "d4b7e8c1a9f2b3e5"
-- "name": "DL04 · 墨西哥 · VMESS · DM"
+  "uuid": "e265efc4-9000-4167-9641-151bf3876f2d"
   "alterId": 0
   "cipher": "auto"
-  "port": 1270
-  "server": "151.242.20.26"
-  "skip-cert-verify": false
-  "sub_tag": "Z001-260618"
-  "tls": true
-  "type": "vmess"
   "udp": true
-  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-  "network": "tcp"
-  "servername": "xmfhlpy.com"
-- "name": "DL06 · 美国 · HTTP · DM"
-  "password": ""
+- "name": "TG02 · SN｜\U0001F1E9\U0001F1EA 德国 | DEU 11"
+  "server": "8.209.118.36"
+  "port": 443
+  "type": "ss"
+  "cipher": "2022-blake3-chacha20-poly1305"
+  "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  "udp": true
+- "name": "TG03 · SN｜\U0001F1E9\U0001F1EA 德国 | DEU 5"
+  "server": "8.211.53.194"
+  "port": 443
+  "type": "ss"
+  "cipher": "2022-blake3-chacha20-poly1305"
+  "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  "udp": true
+- "encryption": "mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM"
+  "http-opts":
+    "headers":
+      "Host":
+      - "tgju.org"
+    "method": "GET"
+    "path":
+    - "/api/v1/stream"
+  "name": "TG04+DL03 · YY｜[NoMoreWalls#292] \U0001F1E9\U0001F1EA 德国 | DEU #9"
+  "network": "http"
+  "port": 80
+  "server": "grs2.camellora1.ir"
+  "tls": false
+  "type": "vless"
+  "udp": true
+  "uuid": "f45a9021-3ce4-419b-9c43-c1f1703ee168"
+- "name": "TG05 · YY｜[zhuhaiuk#007] DE - zhuhai.uk 02"
+  "type": "http"
+  "server": "213.109.163.119"
+  "port": 443
+  "username": "null"
+  "password": "null"
+  "tls": true
+  "sni": "213.109.163.119"
+  "skip-cert-verify": true
+- "cipher": "2022-blake3-chacha20-poly1305"
+  "name": "TG06 · YY｜[NoMoreWalls#291] \U0001F1E9\U0001F1EA 德国 | DEU #8"
+  "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+  "port": 443
+  "server": "47.87.178.171"
+  "type": "ss"
+  "udp": true
+- "name": "TG07+DL01 · LO｜\U0001F1EC\U0001F1E7 GB-Vless-1843"
+  "type": "vless"
+  "server": "5.178.85.33"
+  "port": 443
+  "uuid": "17213fe7-767f-40ad-8012-71721994ecd3"
+  "udp": true
+  "flow": "xtls-rprx-vision"
+  "tls": true
+  "servername": "vk.mensnewspaper.ru"
+  "client-fingerprint": "ios"
+- "name": "TG08 · XY｜\U0001F1F3\U0001F1F1NL - udptoos.com #7"
+  "password": "null"
+  "port": 443
+  "server": "103.97.88.154"
+  "skip-cert-verify": true
+  "tls": true
+  "type": "http"
+  "udp": true
+  "username": "null"
+- "cipher": "aes-256-gcm"
+  "name": "TG09 · YY｜[NoMoreWalls#301] \U0001F1EE\U0001F1F9 意大利 | ITA #2"
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  "port": 19999
+  "server": "202.50.253.83"
+  "type": "ss"
+  "udp": true
+- "name": "TG10 · YY｜[freeSub#167] U⚪\U0001F1F3\U0001F1F1ukn[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_53aa4a87"
+  "password": "freeuser1"
+  "port": 9251
+  "server": "nl207.freeconnect.link"
+  "tls": true
+  "type": "http"
+  "username": "freeuser1"
+- "alpn":
+  - "h2"
+  "client-fingerprint": "chrome"
+  "name": "DL04 · YY｜[NoMoreWalls#247] \U0001F1EC\U0001F1E7 英国 | GBR #1"
+  "network": "xhttp"
+  "port": 2053
+  "server": "179.253.95.188"
+  "servername": "streamlive.portal-guard.com"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "d78cfeb8-5286-4d0e-8fa8-96c0bd173a24"
+  "xhttp-opts":
+    "host": "streamlive.portal-guard.com"
+    "mode": "auto"
+    "path": "/assets/stream-7e92c4/"
+- "name": "DL05 · YY｜[freeSub#029] D\U0001F534\U0001F1FA\U0001F1F8hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_488acb25"
+  "password": "null"
   "port": 443
   "server": "172.64.68.89"
   "skip-cert-verify": true
   "sub_tag": "K001-260618"
   "tls": true
   "type": "http"
-  "username": ""
   "udp": true
-- "name": "DL07 · 阿联酋 · SS · LO"
-  "type": "ss"
-  "server": "151.244.213.18"
-  "port": 19999
-  "cipher": "aes-256-gcm"
-  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  "udp": true
-- "name": "DL08 · 巴西 · VLESS · LO"
+  "username": "null"
+  "x-toolall-mihomo": true
+- "name": "DL06 · LO｜Vless-1920"
   "type": "vless"
-  "server": "151.244.213.16"
-  "port": 52014
-  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "server": "52.84.150.167"
+  "port": 443
+  "uuid": "65e817bd-d972-489d-865c-1a165dee79df"
   "udp": true
-  "flow": "xtls-rprx-vision"
   "tls": true
-  "servername": "cloudflare.com"
-  "client-fingerprint": "random"
-  "reality-opts":
-    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-    "short-id": "d4b7e8c1a9f2b3e5"
-- "cipher": "aes-256-gcm"
-  "name": "DL09 · 尼日利亚 · SS · YY"
-  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  "port": 19999
-  "server": "31.57.98.9"
-  "type": "ss"
+  "servername": "sh.zyrpaketsalam.online"
+  "client-fingerprint": "chrome"
+  "network": "xhttp"
+  "xhttp-opts":
+    "path": "/api/sync/v3"
+    "host": "sh.zyrpaketsalam.online"
+    "mode": "packet-up"
+- "type": "hysteria2"
+  "server": "66.70.179.198"
+  "port": 8444
+  "password": "capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl"
   "udp": true
-- "name": "DL10 · 阿联酋 · SS · LO"
-  "type": "ss"
-  "server": "151.244.213.63"
-  "port": 19999
-  "cipher": "aes-256-gcm"
-  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  "sni": "vpn.local"
+  "skip-cert-verify": true
+  "obfs": "salamander"
+  "obfs-password": "KCxd7iT2uwrrWvLM"
+  "name": "DL07 · WZ｜[641ms] 加拿大_Quebec_01"
+- "alpn":
+  - "h3"
+  "auth-str": "github.com/Alvin9999-newpac/fanqiang"
+  "down": "20"
+  "name": "DL08 · YY｜[freeSub#119] C\U0001F7E0\U0001F1EB\U0001F1F7hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_99929907"
+  "port": 55668
+  "server": "195.154.44.227"
+  "skip-cert-verify": true
+  "type": "hysteria"
+  "up": "20"
+  "x-toolall-mihomo": true
+- "alpn":
+  - "h3"
+  "auth-str": "dongtaiwang.com"
+  "auth_str": "dongtaiwang.com"
+  "down": 55
+  "name": "DL09 · YY｜[NoMoreWalls#269] \U0001F1EB\U0001F1F7FR_1|1.0MB/s"
+  "port": 36699
+  "protocol": "udp"
+  "server": "163.172.117.163"
+  "skip-cert-verify": true
+  "type": "hysteria"
+  "up": 11
+- "name": "DL10 · YY｜[freeSub#027] D\U0001F534\U0001F1FA\U0001F1F8hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_a0228fd5"
+  "port": 443
+  "server": "172.64.69.89"
+  "skip-cert-verify": true
+  "tls": true
+  "type": "http"
   "udp": true
+  "x-toolall-mihomo": true
 "proxy-groups":
-- "name": "\U0001F680 轻量选择"
+- "name": "\U0001F680 节点选择"
   "type": "select"
   "proxies":
-  - "⬇️ 下载最快"
+  - "⚡ 综合自动选择"
   - "\U0001F4F2 Telegram 最快"
-  - "⚡ 综合自动"
-  - "TG01 · 德国 · SS · DM"
-  - "TG02 · 德国 · HTTP · PS"
-  - "TG03 · 德国 · HTTP · ZH"
-  - "TG04 · 德国 · VMESS · KO"
-  - "TG05 · 丹麦 · HTTP · PS"
-  - "TG06 · 丹麦 · HTTP · YY"
-  - "TG07 · 丹麦 · HTTP · EM"
-  - "TG08 · 德国 · VLESS · YY"
-  - "TG09+DL05 · 德国 · SS · YY"
-  - "TG10 · 德国 · SS · LO"
-  - "DL01 · 英国 · VMESS · YY"
-  - "DL02 · 台湾 · HTTP · YY"
-  - "DL03 · 美国 · VLESS · LO"
-  - "DL04 · 墨西哥 · VMESS · DM"
-  - "DL06 · 美国 · HTTP · DM"
-  - "DL07 · 阿联酋 · SS · LO"
-  - "DL08 · 巴西 · VLESS · LO"
-  - "DL09 · 尼日利亚 · SS · YY"
-  - "DL10 · 阿联酋 · SS · LO"
+  - "⬇️ 下载最快"
+  - "\U0001F3AF 手动选择"
   - "DIRECT"
-- "name": "⬇️ 下载最快"
-  "type": "fallback"
-  "url": "https://cp.cloudflare.com/generate_204"
+- "name": "⚡ 综合自动选择"
+  "type": "url-test"
+  "url": "https://www.gstatic.com/generate_204"
   "expected-status": "204"
   "interval": 300
+  "tolerance": 100
   "timeout": 5000
   "lazy": true
   "proxies":
-  - "DL01 · 英国 · VMESS · YY"
-  - "DL02 · 台湾 · HTTP · YY"
-  - "DL03 · 美国 · VLESS · LO"
-  - "DL04 · 墨西哥 · VMESS · DM"
-  - "TG09+DL05 · 德国 · SS · YY"
-  - "DL06 · 美国 · HTTP · DM"
-  - "DL07 · 阿联酋 · SS · LO"
-  - "DL08 · 巴西 · VLESS · LO"
-  - "DL09 · 尼日利亚 · SS · YY"
-  - "DL10 · 阿联酋 · SS · LO"
+  - "TG01+DL02 · LO｜\U0001F1E9\U0001F1EA DE-Vmess-718"
+  - "TG02 · SN｜\U0001F1E9\U0001F1EA 德国 | DEU 11"
+  - "TG03 · SN｜\U0001F1E9\U0001F1EA 德国 | DEU 5"
+  - "TG04+DL03 · YY｜[NoMoreWalls#292] \U0001F1E9\U0001F1EA 德国 | DEU #9"
+  - "TG05 · YY｜[zhuhaiuk#007] DE - zhuhai.uk 02"
+  - "TG06 · YY｜[NoMoreWalls#291] \U0001F1E9\U0001F1EA 德国 | DEU #8"
+  - "TG07+DL01 · LO｜\U0001F1EC\U0001F1E7 GB-Vless-1843"
+  - "TG08 · XY｜\U0001F1F3\U0001F1F1NL - udptoos.com #7"
+  - "TG09 · YY｜[NoMoreWalls#301] \U0001F1EE\U0001F1F9 意大利 | ITA #2"
+  - "TG10 · YY｜[freeSub#167] U⚪\U0001F1F3\U0001F1F1ukn[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_53aa4a87"
+  - "DL04 · YY｜[NoMoreWalls#247] \U0001F1EC\U0001F1E7 英国 | GBR #1"
+  - "DL05 · YY｜[freeSub#029] D\U0001F534\U0001F1FA\U0001F1F8hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_488acb25"
+  - "DL06 · LO｜Vless-1920"
+  - "DL07 · WZ｜[641ms] 加拿大_Quebec_01"
+  - "DL08 · YY｜[freeSub#119] C\U0001F7E0\U0001F1EB\U0001F1F7hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_99929907"
+  - "DL09 · YY｜[NoMoreWalls#269] \U0001F1EB\U0001F1F7FR_1|1.0MB/s"
+  - "DL10 · YY｜[freeSub#027] D\U0001F534\U0001F1FA\U0001F1F8hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_a0228fd5"
 - "name": "\U0001F4F2 Telegram 最快"
   "type": "fallback"
   "url": "https://telegram.org/"
@@ -257,63 +247,80 @@
   "timeout": 5000
   "lazy": true
   "proxies":
-  - "TG01 · 德国 · SS · DM"
-  - "TG02 · 德国 · HTTP · PS"
-  - "TG03 · 德国 · HTTP · ZH"
-  - "TG04 · 德国 · VMESS · KO"
-  - "TG05 · 丹麦 · HTTP · PS"
-  - "TG06 · 丹麦 · HTTP · YY"
-  - "TG07 · 丹麦 · HTTP · EM"
-  - "TG08 · 德国 · VLESS · YY"
-  - "TG09+DL05 · 德国 · SS · YY"
-  - "TG10 · 德国 · SS · LO"
-- "name": "⚡ 综合自动"
-  "type": "url-test"
-  "url": "https://www.gstatic.com/generate_204"
+  - "TG01+DL02 · LO｜\U0001F1E9\U0001F1EA DE-Vmess-718"
+  - "TG02 · SN｜\U0001F1E9\U0001F1EA 德国 | DEU 11"
+  - "TG03 · SN｜\U0001F1E9\U0001F1EA 德国 | DEU 5"
+  - "TG04+DL03 · YY｜[NoMoreWalls#292] \U0001F1E9\U0001F1EA 德国 | DEU #9"
+  - "TG05 · YY｜[zhuhaiuk#007] DE - zhuhai.uk 02"
+  - "TG06 · YY｜[NoMoreWalls#291] \U0001F1E9\U0001F1EA 德国 | DEU #8"
+  - "TG07+DL01 · LO｜\U0001F1EC\U0001F1E7 GB-Vless-1843"
+  - "TG08 · XY｜\U0001F1F3\U0001F1F1NL - udptoos.com #7"
+  - "TG09 · YY｜[NoMoreWalls#301] \U0001F1EE\U0001F1F9 意大利 | ITA #2"
+  - "TG10 · YY｜[freeSub#167] U⚪\U0001F1F3\U0001F1F1ukn[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_53aa4a87"
+- "name": "⬇️ 下载最快"
+  "type": "fallback"
+  "url": "https://cp.cloudflare.com/generate_204"
   "expected-status": "204"
   "interval": 300
   "timeout": 5000
   "lazy": true
   "proxies":
-  - "TG01 · 德国 · SS · DM"
-  - "TG02 · 德国 · HTTP · PS"
-  - "TG03 · 德国 · HTTP · ZH"
-  - "TG04 · 德国 · VMESS · KO"
-  - "TG05 · 丹麦 · HTTP · PS"
-  - "TG06 · 丹麦 · HTTP · YY"
-  - "TG07 · 丹麦 · HTTP · EM"
-  - "TG08 · 德国 · VLESS · YY"
-  - "TG09+DL05 · 德国 · SS · YY"
-  - "TG10 · 德国 · SS · LO"
-  - "DL01 · 英国 · VMESS · YY"
-  - "DL02 · 台湾 · HTTP · YY"
-  - "DL03 · 美国 · VLESS · LO"
-  - "DL04 · 墨西哥 · VMESS · DM"
-  - "DL06 · 美国 · HTTP · DM"
-  - "DL07 · 阿联酋 · SS · LO"
-  - "DL08 · 巴西 · VLESS · LO"
-  - "DL09 · 尼日利亚 · SS · YY"
-  - "DL10 · 阿联酋 · SS · LO"
-  "tolerance": 80
+  - "TG07+DL01 · LO｜\U0001F1EC\U0001F1E7 GB-Vless-1843"
+  - "TG01+DL02 · LO｜\U0001F1E9\U0001F1EA DE-Vmess-718"
+  - "TG04+DL03 · YY｜[NoMoreWalls#292] \U0001F1E9\U0001F1EA 德国 | DEU #9"
+  - "DL04 · YY｜[NoMoreWalls#247] \U0001F1EC\U0001F1E7 英国 | GBR #1"
+  - "DL05 · YY｜[freeSub#029] D\U0001F534\U0001F1FA\U0001F1F8hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_488acb25"
+  - "DL06 · LO｜Vless-1920"
+  - "DL07 · WZ｜[641ms] 加拿大_Quebec_01"
+  - "DL08 · YY｜[freeSub#119] C\U0001F7E0\U0001F1EB\U0001F1F7hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_99929907"
+  - "DL09 · YY｜[NoMoreWalls#269] \U0001F1EB\U0001F1F7FR_1|1.0MB/s"
+  - "DL10 · YY｜[freeSub#027] D\U0001F534\U0001F1FA\U0001F1F8hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_a0228fd5"
+- "name": "\U0001F3AF 手动选择"
+  "type": "select"
+  "proxies":
+  - "TG01+DL02 · LO｜\U0001F1E9\U0001F1EA DE-Vmess-718"
+  - "TG02 · SN｜\U0001F1E9\U0001F1EA 德国 | DEU 11"
+  - "TG03 · SN｜\U0001F1E9\U0001F1EA 德国 | DEU 5"
+  - "TG04+DL03 · YY｜[NoMoreWalls#292] \U0001F1E9\U0001F1EA 德国 | DEU #9"
+  - "TG05 · YY｜[zhuhaiuk#007] DE - zhuhai.uk 02"
+  - "TG06 · YY｜[NoMoreWalls#291] \U0001F1E9\U0001F1EA 德国 | DEU #8"
+  - "TG07+DL01 · LO｜\U0001F1EC\U0001F1E7 GB-Vless-1843"
+  - "TG08 · XY｜\U0001F1F3\U0001F1F1NL - udptoos.com #7"
+  - "TG09 · YY｜[NoMoreWalls#301] \U0001F1EE\U0001F1F9 意大利 | ITA #2"
+  - "TG10 · YY｜[freeSub#167] U⚪\U0001F1F3\U0001F1F1ukn[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_53aa4a87"
+  - "DL04 · YY｜[NoMoreWalls#247] \U0001F1EC\U0001F1E7 英国 | GBR #1"
+  - "DL05 · YY｜[freeSub#029] D\U0001F534\U0001F1FA\U0001F1F8hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_488acb25"
+  - "DL06 · LO｜Vless-1920"
+  - "DL07 · WZ｜[641ms] 加拿大_Quebec_01"
+  - "DL08 · YY｜[freeSub#119] C\U0001F7E0\U0001F1EB\U0001F1F7hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_99929907"
+  - "DL09 · YY｜[NoMoreWalls#269] \U0001F1EB\U0001F1F7FR_1|1.0MB/s"
+  - "DL10 · YY｜[freeSub#027] D\U0001F534\U0001F1FA\U0001F1F8hos[\U0001F916\U0001F4AC\U0001F52E\U0001F9E9]_dokng.com_a0228fd5"
 "rules":
 - "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
 - "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
 - "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve"
 - "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve"
 - "IP-CIDR,100.64.0.0/10,DIRECT,no-resolve"
+- "IP-CIDR,169.254.0.0/16,DIRECT,no-resolve"
 - "IP-CIDR6,::1/128,DIRECT,no-resolve"
 - "IP-CIDR6,fc00::/7,DIRECT,no-resolve"
 - "IP-CIDR6,fe80::/10,DIRECT,no-resolve"
 - "DOMAIN-SUFFIX,local,DIRECT"
+- "GEOSITE,telegram,\U0001F4F2 Telegram 最快"
 - "DOMAIN-SUFFIX,telegram.org,\U0001F4F2 Telegram 最快"
 - "DOMAIN-SUFFIX,telegram.me,\U0001F4F2 Telegram 最快"
+- "DOMAIN-SUFFIX,telegram.com,\U0001F4F2 Telegram 最快"
 - "DOMAIN-SUFFIX,t.me,\U0001F4F2 Telegram 最快"
 - "DOMAIN-SUFFIX,telegram.dog,\U0001F4F2 Telegram 最快"
+- "DOMAIN-SUFFIX,telegram.space,\U0001F4F2 Telegram 最快"
 - "DOMAIN-SUFFIX,telegram-cdn.org,\U0001F4F2 Telegram 最快"
 - "DOMAIN-SUFFIX,cdn-telegram.org,\U0001F4F2 Telegram 最快"
 - "DOMAIN-SUFFIX,tdesktop.com,\U0001F4F2 Telegram 最快"
+- "DOMAIN-SUFFIX,tdesktop.org,\U0001F4F2 Telegram 最快"
 - "DOMAIN-SUFFIX,telesco.pe,\U0001F4F2 Telegram 最快"
 - "DOMAIN-SUFFIX,telegra.ph,\U0001F4F2 Telegram 最快"
+- "DOMAIN-SUFFIX,graph.org,\U0001F4F2 Telegram 最快"
+- "DOMAIN-SUFFIX,tg.dev,\U0001F4F2 Telegram 最快"
 - "IP-CIDR,91.108.56.0/22,\U0001F4F2 Telegram 最快,no-resolve"
 - "IP-CIDR,91.108.4.0/22,\U0001F4F2 Telegram 最快,no-resolve"
 - "IP-CIDR,91.108.8.0/22,\U0001F4F2 Telegram 最快,no-resolve"
@@ -328,8 +335,70 @@
 - "IP-CIDR6,2001:67c:4e8::/48,\U0001F4F2 Telegram 最快,no-resolve"
 - "IP-CIDR6,2001:b28:f23c::/48,\U0001F4F2 Telegram 最快,no-resolve"
 - "IP-CIDR6,2a0a:f280::/32,\U0001F4F2 Telegram 最快,no-resolve"
+- "DOMAIN-SUFFIX,github.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,githubusercontent.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,githubassets.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,speed.cloudflare.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,cachefly.net,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,fastly.net,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,akamaized.net,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,cloudfront.net,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,apple.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,icloud.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,mzstatic.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,cdn-apple.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,aaplimg.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,microsoft.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,windowsupdate.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,windows.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,windows.net,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,office.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,office.net,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,gvt1.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,gvt2.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,dl.google.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,play.googleapis.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,android.clients.google.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,adobe.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,adobe-downloads.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,steampowered.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,steamcontent.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,steamstatic.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,epicgames.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,unrealengine.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,nvidia.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,amd.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,intel.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,ubuntu.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,debian.org,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,archlinux.org,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,kernel.org,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,fedoraproject.org,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,jetbrains.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,python.org,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,nodejs.org,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,docker.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,docker.io,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,registry-1.docker.io,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,sourceforge.net,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,f-droid.org,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,apkpure.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,apkmirror.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,huggingface.co,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,archive.org,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,cdn.jsdelivr.net,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,unpkg.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,cdnjs.cloudflare.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,mega.nz,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,mediafire.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,dropbox.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,dropboxusercontent.com,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,1drv.ms,⬇️ 下载最快"
+- "DOMAIN-SUFFIX,onedrive.live.com,⬇️ 下载最快"
+- "DOMAIN-KEYWORD,download,⬇️ 下载最快"
+- "DOMAIN-KEYWORD,update,⬇️ 下载最快"
+- "GEOSITE,cn,DIRECT"
+- "DOMAIN-SUFFIX,cn,DIRECT"
 - "GEOIP,CN,DIRECT"
-- "MATCH,\U0001F680 轻量选择"
-"profile":
-  "store-selected": true
-  "store-fake-ip": true
+- "MATCH,\U0001F680 节点选择"

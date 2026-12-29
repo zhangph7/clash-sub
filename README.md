@@ -1,134 +1,73 @@
 # Clash 免费订阅镜像（自动更新）
 
-这个仓库会自动从多个公开的 GitHub Clash / Mihomo 订阅源抓取节点，做基础检查后镜像到 `configs/`，并把优先来源去重合并成 `clash.yaml`。每 6 小时自动更新一次。
+这个仓库自动从多个公开的 GitHub Clash / Mihomo 订阅源抓取节点，做访问、YAML 和结构校验后镜像到 `configs/`，并把通过检查的来源去重合并成 `clash.yaml`。
 
 > [!WARNING]
 > 免费节点由第三方提供，**不保证可用、安全或隐私**。节点运营者可能看到你的连接目标。请只用于学习测试，不要用它登录重要账号、付款或传输敏感数据，并遵守你所在地区的法律法规。本仓库不运营任何节点，只是公开订阅的镜像和聚合。
 
-## 我的订阅地址
+## 固定订阅地址
 
-### 测速轻量版（2026-12-27 23:25–23:31，北京时间）
+### 综合轻量版 `clash-fast.yaml`
 
-使用 Clash Verge Rev 时，复制下面的订阅地址，在「订阅」里新建远程配置。日常使用推荐综合版，Telegram 榜取 10 个节点，下载榜取 10 个节点，合并后共 **19 个节点**。
+```text
+https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-fast.yaml
+```
 
-| 订阅地址 | 节点数 | 使用方式 |
-|---|---:|---|
-| [clash-fast.yaml](https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-fast.yaml) | 19 | Telegram 域名和官方 IP 网段优先走低延迟组，其他代理流量默认走下载组 |
-| [clash-telegram.yaml](https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-telegram.yaml) | 10 | 代理流量优先走 Telegram 官网延迟最低的可用节点 |
-| [clash-download.yaml](https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-download.yaml) | 10 | 代理流量优先走 Cloudflare 文件下载速度最高的可用节点 |
+最新一次实测为 **2026-12-29 19:26–19:37（北京时间）**：Telegram 延迟 Top 10 与 Cloudflare 下载 Top 10 合并去重后共 **17 个节点**（3 个节点同时上榜，17 个节点来自不同服务器）。
 
-三份配置均保留局域网和中国大陆 IP 直连。策略组按排名自动切换可用节点，也可以在「🚀 轻量选择」中手动选择。综合版的 Telegram 专用规则优先于手动选择。
+这是一份实时测速快照，不会自动重新测速；节点有效性和速度会随时间变化。完整 Top 10、测试方法和统计见 [speedtest.md](speedtest.md) / [speedtest.json](speedtest.json)。
 
-本次 Telegram 官网响应最低为 **673 ms**，最高下载速度为 **13.48 Mbps**，均为两轮平均值。查看 [完整排名及原 17 个节点的复测结果](speedtest.md) 或 [JSON 数据](speedtest.json)。
-
-轻量版只更新连通状态，节点名单固定到下一次测速。部分公开节点跳过代理服务器证书验证，请避免传输敏感信息。需要定期获取新节点时可使用下方主订阅。
-
-### 主订阅：`clash.yaml`（优先源去重聚合）
+### 完整订阅 `clash.yaml`
 
 ```text
 https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash.yaml
 ```
 
-国内网络如果打不开 raw.githubusercontent.com，可以改用：
+主订阅由 **16 个并入来源**去重合并，当前共 **11,840 个节点**。最新来源状态见 [status.md](status.md) / [status.json](status.json)。
 
 ```text
 https://cdn.jsdelivr.net/gh/zhangph7/clash-sub@main/clash.yaml
 https://gh-proxy.com/raw.githubusercontent.com/zhangph7/clash-sub/main/clash.yaml
 ```
 
-主订阅从下方列出的 10 个候选来源合并节点。打开「🚀 节点选择」可切换「♻️ 自动选择」、按来源分组或「🧪 实测精选」。每次更新都会重新匹配实测快照，仅保留连接配置仍与上游一致的节点。没有匹配时会隐藏精选组。
+## 综合轻量版怎么用
 
-### 实测精选（2026-12-27 18:34 北京时间，17 个节点）
+`clash-fast.yaml` 在同一个配置里提供以下策略组：
 
-```text
-https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-tested.yaml
-```
+| 策略组 | 类型 | 成员 | 作用 |
+|---|---|---:|---|
+| `🚀 节点选择` | select | 5 | 默认 `⚡ 综合自动选择`；可切到 Telegram / 下载 / 手动 / DIRECT |
+| `⚡ 综合自动选择` | url-test | 17 | 包含全部精选节点，每 300 秒按低延迟自动选择 |
+| `📲 Telegram 最快` | fallback | 10 | 按两轮平均延迟排序，自动故障切换 |
+| `⬇️ 下载最快` | fallback | 10 | 按两轮 5 MiB 均速排序，自动故障切换 |
+| `🎯 手动选择` | select | 17 | 可手动选任意精选节点 |
 
-[下载本次快照](clash-tested.yaml)。这 17 个节点均通过了 Google 和 Cloudflare 两个 HTTPS 204 测试，按服务器 IP 去重，并按两站平均延迟从低到高排列。轻量版会自动测延迟，节点名单固定。主订阅会随上游变化调整精选组成员。
+分流顺序：
 
-本次抽测包括不同订阅中的同一服务器。连通性结果仅代表测试时的本机网络，Telegram 和下载速度排名见下方独立测速版。
+1. 局域网、本机、保留地址直接 `DIRECT`。
+2. Telegram 官方域名、相关域名及 `core.telegram.org` 官方 CIDR 网段继续走 `📲 Telegram 最快`（不随主策略组切换）。
+3. 常见文件下载、软件更新和大型资源下载域名（如 GitHub、Apple/Microsoft 更新、Steam、Ubuntu、Docker、Cloudflare 测速、软件下载站等）走 `⬇️ 下载最快`。
+4. 常见中国大陆网站和 CN IP 走 `DIRECT`（`GEOSITE,cn` + `GEOIP,CN`）。
+5. 其他流量走 `🚀 节点选择`，默认选择 `⚡ 综合自动选择`；需要 Telegram 或下载专用线路时可在该组手动切换。
 
-### 单源镜像
+配置保留了 `fake-ip` DNS、`allow-lan: false`，不含 `external-controller` / `secret`。节点来自公开订阅，测速时刻的延迟和速度不代表长期可用性。
 
-需要按地区选择节点时，可以使用 `yy1588133/proxy-pool` 的单源镜像。
+## 数据源
 
-```text
-https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/yy1588133.yaml
-```
+当前共登记 **24 个 GitHub 来源**，其中 **19 个通过检查**；16 个并入主订阅，其余作为单源镜像。2026-12-29 新增 6 个来源：
 
-其余通过检查的来源也会自动生成在 `configs/<slug>.yaml`，例如：
+| 新增来源 | 标签 | 文件 |
+|---|---|---|
+| `chengaopan/AutoMergePublicNodes` | CP | `snippets/nodes.yml` |
+| `snakem982/proxypool` | SN | `source/clash-meta-2.yaml` |
+| `xyfqzy/free-nodes` | XY | `docs/subscriptions/clash.yaml` |
+| `lemonnova/free-clash-nodes` | LM | `clash.yaml` |
+| `sunmiao4458/free-proxy-airport` | SM | `output/clash.yaml` |
+| `awesome-vpn/awesome-vpn` | AV | `clash.yaml` |
 
-```text
-https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/danmaifu.yaml
-https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/looomix.yaml
-https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/ruk1ng001.yaml
-https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/passionsu.yaml
-https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/haiwanai.yaml
-https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/zhuhaiuk.yaml
-https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/kooker.yaml
-https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/shaoyouvip.yaml
-https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/wzmwayne.yaml
-```
+### 来源与标签
 
-`zhuhaiuk` 单源版的「选择出口」默认直连，导入后需手动选择节点。`kooker` 和 `shaoyouvip` 单源版需要下载外部规则集。
-
-当前哪些来源通过检查、每个源有多少节点、最近一次上游提交时间，请看 [status.md](status.md)；机器可读结果在 [status.json](status.json)。
-
-## 怎么导入
-
-1. 用支持 **Mihomo / Clash Meta 内核**的客户端，例如 Clash Verge Rev、FlClash、Clash Meta for Android。
-2. 在「订阅 / Profiles」里新建订阅，粘贴上面的 URL，保存后点「更新」。
-3. 日常使用可选 `clash-fast.yaml`。想在更多节点中挑选时，导入 `clash.yaml` 并在「🚀 节点选择」中切换来源或打开「🧪 实测精选」。
-4. 使用过程中如果节点大面积失效，点一下「更新订阅」即可；免费节点的存活时间通常很短。
-
-说明：
-
-- `clash.yaml` 是给 Mihomo 用的：里面包含 `vless`、`hysteria2`、`anytls` 等协议，老版 Clash 内核可能不认识。
-- 镜像统一设置 `allow-lan: false` 并移除外部控制接口和密钥。脚本过滤 `wzmwayne` 指向本机的说明条目，主订阅另行生成策略组。
-- jsDelivr 会缓存分支文件（可能延迟数小时）；gh-proxy 等属于第三方镜像，可能缓存、失效或被篡改。最可靠的是 raw.githubusercontent.com 原链接。
-- 仓库是 public 的，匿名 raw 链接才能直接访问；改成 private 后客户端需要带 GitHub Token 才能拉取。
-
-## 自动更新是怎么做的
-
-`.github/workflows/update.yml` 每 6 小时运行一次（`17 */6 * * *`，UTC），也可以在 Actions 页面点击 **Update subscriptions → Run workflow** 手动触发。
-
-`scripts/update.py` 做这些事：
-
-1. 依次从 `raw.githubusercontent.com` 和 jsDelivr 下载源文件；`danmaifu`、`free-nodes` 这种文件名带日期的来源，会从今天起往前尝试最近 3 天的日期文件。
-2. 用 PyYAML 解析，默认要求至少 20 个有效节点。小型源 `shaoyouvip` 的下限为 5 个。全部使用 RFC 5737 测试地址的占位源会被跳过。
-3. 将通过检查的来源写入 `configs/<slug>.yaml`，优先源合并到 `clash.yaml`。除节点名外配置完全相同的条目只保留首个，并按相同规则匹配实测快照。
-4. 生成 `status.md`、`status.json`，由 Actions 用内置 `GITHUB_TOKEN` 提交回仓库。
-
-自动任务检查订阅文件和配置结构。查看 [最近一次来源检查结果](status.md) 了解各来源的提交时间、状态和实际并入数量。自动任务不会复测连通性或改写实测快照和测速榜。
-
-## 更换成自己的仓库名
-
-这个仓库已经建在 `zhangph7/clash-sub` 下。如果你以后改名，或者想复制到自己另一个账号：
-
-1. 用本仓库的 **Use this template** 新建一个 **public** 仓库，或直接 Fork。Fork 后要在 Actions 页面手动启用 workflows（GitHub 默认会禁用 Fork 的 Actions）。
-2. 进入 **Settings → Actions → General → Workflow permissions**，选择 **Read and write permissions**。
-3. 打开 **Actions → Update subscriptions → Run workflow**，等它跑完。
-4. 你的新订阅链接就是把下面地址里的 `zhangph7/clash-sub` 换掉：
-
-   ```text
-   https://raw.githubusercontent.com/<你的用户名>/<你的仓库>/main/clash.yaml
-   ```
-
-无论用哪种方式，`scripts/update.py` 都会直接去抓原始上游，不依赖 `zhangph7/clash-sub` 本身，所以新仓库也能自己更新。
-
-## 本地运行
-
-```bash
-python3 -m pip install pyyaml
-python3 scripts/update.py
-
-# 本机访问 raw.githubusercontent.com 慢时，优先走 jsDelivr
-CDN_FIRST=1 python3 scripts/update.py
-```
-
-## 来源与标签
-
-| 标签 | 来源 | 在主订阅中的处理 |
+| 标签 | 来源 | 主订阅处理 |
 |---|---|---|
 | DM | danmaifu/mianfeijiedian | 并入 |
 | YY | yy1588133/proxy-pool | 并入 |
@@ -140,25 +79,75 @@ CDN_FIRST=1 python3 scripts/update.py
 | KO | kooker/FreeSubsCheck | 并入 |
 | SY | shaoyouvip/free | 并入 |
 | WZ | wzmwayne/proxy-node | 并入 |
-| MF | mfuu/FreeProxies | 仅检查/镜像 |
-| FN | free-nodes/clashfree | 仅检查/镜像 |
-| CV | clashv2ray-hub/clashfree | 仅检查/镜像 |
+| CP | chengaopan/AutoMergePublicNodes | 并入 |
+| SN | snakem982/proxypool | 并入 |
+| XY | xyfqzy/free-nodes | 并入 |
+| LM | lemonnova/free-clash-nodes | 并入 |
+| SM | sunmiao4458/free-proxy-airport | 并入 |
+| AV | awesome-vpn/awesome-vpn | 并入 |
 | BA | Barabama/FreeNodes | 仅检查/镜像 |
-| F18 | free18/v2ray | 仅检查/镜像 |
 | EM | ermaozi/get_subscribe | 仅检查/镜像 |
 | AN | anaer/Sub | 仅检查/镜像 |
-| NF | nodesfree/nodesfree.github.io | 仅检查/镜像 |
+| MF | mfuu/FreeProxies | 跳过（YAML 无效） |
+| FN | free-nodes/clashfree | 跳过（占位节点） |
+| CV | clashv2ray-hub/clashfree | 跳过（空文件） |
+| F18 | free18/v2ray | 跳过（节点过少） |
+| NF | nodesfree/nodesfree.github.io | 跳过（空文件） |
+
+单源镜像示例：
+
+```text
+https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/yy1588133.yaml
+https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/danmaifu.yaml
+https://raw.githubusercontent.com/zhangph7/clash-sub/main/configs/ruk1ng001.yaml
+```
+
+完整单源列表以 `configs/` 和 [status.md](status.md) 为准。
+
+## 数据清洗
+
+`scripts/update.py` 在生成主订阅前会剔除：
+
+- 缺少名称、协议、服务器、端口的无效节点；
+- 回环、私网、链路本地、文档保留地址等非公网节点；
+- RFC 5737 测试地址的占位节点；
+- 完全相同配置的重复节点（忽略显示名称）。
+
+本轮结构检查累计剔除：无效 1、占位 2、非公网 51、重复 180 条。输出前会关闭单源配置的 `allow-lan` 并移除 `external-controller` / `secret`。
+
+## 自动更新
+
+`.github/workflows/update.yml` 每 6 小时运行一次（`17 */6 * * *`，UTC），也可以在 Actions 页面手动触发 **Update subscriptions → Run workflow**。
+
+`scripts/update.py` 会：
+
+1. 从 `raw.githubusercontent.com` 或 jsDelivr 下载 24 个来源；带日期的来源会尝试今天及前两天的日期文件。
+2. 用 PyYAML 解析，检查节点字段、端口、公网地址、占位和重复项，并要求有效节点数达到来源阈值。
+3. 写入通过检查的 `configs/<slug>.yaml`，把 16 个合并来源去重后写入 `clash.yaml`。
+4. 生成 `status.md` 和 `status.json`，由 Actions 用内置 `GITHUB_TOKEN` 提交。
+
+自动任务只更新来源检查、单源镜像和主订阅，**不会重新测速**，也不会改写 `clash-fast.yaml`、`speedtest.md`、`speedtest.json`。
+
+本地运行：
+
+```bash
+python3 -m pip install pyyaml
+python3 scripts/update.py
+python3 -m unittest discover -s tests
+```
+
+## 更换成自己的仓库名
+
+这个仓库已经建在 `zhangph7/clash-sub` 下。如需复制到其他账号，使用 **Use this template** 或 Fork 后，在 **Settings → Actions → General → Workflow permissions** 选择 **Read and write permissions**，再在 Actions 页面运行 **Update subscriptions**。新订阅链接只需把 URL 中的 `zhangph7/clash-sub` 换成你的仓库即可。
 
 ## 文件说明
 
 | 文件 | 作用 |
 |---|---|
-| `clash.yaml` | 主订阅，优先源去重聚合 |
-| `clash-tested.yaml` | 2026-12-27 18:34 实测连通快照（17 个节点），用于匹配主订阅的精选组 |
-| `clash-fast.yaml` | Telegram 和下载综合轻量版 |
-| `clash-telegram.yaml` / `clash-download.yaml` | 两个单项榜单各最多 10 个节点，固定快照 |
-| `configs/*.yaml` | 通过检查的单源镜像 |
-| `speedtest.md` / `speedtest.json` | 测速方法、Top 10 排名和机器可读结果 |
-| `status.md` / `status.json` | 最近一次检查结果 |
-| `scripts/update.py` | 下载、校验、聚合、写状态 |
+| `clash.yaml` | 主订阅：16 个并入来源去重聚合（当前 11,840 节点） |
+| `clash-fast.yaml` | 唯一的综合轻量版：17 节点实测筛选快照 |
+| `configs/*.yaml` | 19 个通过检查的单源镜像 |
+| `status.md` / `status.json` | 最近一次来源检查结果 |
+| `speedtest.md` / `speedtest.json` | 最新一轮 Telegram 延迟和下载速度排行 |
+| `scripts/update.py` | 抓取、过滤、聚合、写状态 |
 | `.github/workflows/update.yml` | 每 6 小时自动运行并提交 |

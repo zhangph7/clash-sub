@@ -1,429 +1,281 @@
 {
-  "generated_at": "2026-12-27T23:31:41+08:00",
+  "generated_at": "2026-12-29T19:40:04+08:00",
   "repo": "zhangph7/clash-sub",
-  "test_period_cst": "2026-12-27 23:25–23:31",
-  "screening_period_cst": "2026-12-27 18:44–18:53",
+  "test_period_cst": "2026-12-29 19:26–19:37",
+  "source_snapshot": "2026-12-29T19:24:06+08:00",
   "subscription": "https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-fast.yaml",
-  "subscriptions": {
-    "combined": "https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-fast.yaml",
-    "telegram": "https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-telegram.yaml",
-    "download": "https://raw.githubusercontent.com/zhangph7/clash-sub/main/clash-download.yaml"
-  },
-  "source_snapshot": "2026-12-27T18:36:01+08:00",
   "counts": {
-    "candidates": 13846,
-    "tested": 7451,
-    "excluded": {
-      "same_endpoint_protocol": 6277,
-      "non_public": 11,
-      "invalid_port": 1,
-      "unresolved_or_non_public": 106
-    },
-    "telegram_round1_ok": 272,
-    "telegram_round2_ok": 208,
-    "telegram_final_targets": 43,
-    "telegram_final_both_ok": 34,
-    "download_1mib_tested": 264,
-    "download_1mib_ok": 56,
-    "download_3mib_targets": 53,
-    "download_3mib_ok": 35,
-    "download_5mib_targets": 24,
-    "download_5mib_both_ok": 13,
-    "unique_selected": 19,
+    "sources_total": 24,
+    "sources_ok": 19,
+    "sources_merged": 16,
+    "main_proxies_after_filters": 11840,
+    "filtered_invalid": 1,
+    "filtered_placeholder": 2,
+    "filtered_non_public": 51,
+    "filtered_duplicate": 180,
+    "candidates": 15417,
+    "tested": 8483,
+    "excluded_same_endpoint_protocol": 6894,
+    "excluded_unresolved_or_nonpublic": 40,
+    "telegram_round1_ok": 222,
+    "telegram_round2_ok": 182,
+    "telegram_final_targets": 30,
+    "telegram_final_round1_ok": 30,
+    "telegram_final_round2_ok": 29,
+    "telegram_final_both_ok": 29,
+    "download_1mib_tested": 217,
+    "download_1mib_ok": 39,
+    "download_3mib_tested": 44,
+    "download_3mib_ok": 27,
+    "download_5mib_tested": 16,
+    "download_5mib_round1_ok": 16,
+    "download_5mib_round2_ok": 14,
+    "download_5mib_both_ok": 14,
     "telegram_selected": 10,
     "download_selected": 10,
-    "overlap_selected": 1
+    "overlap_selected": 3,
+    "unique_selected": 17,
+    "unique_selected_hosts": 17
   },
   "method": {
     "core": "Mihomo v1.19.35",
     "telegram_probe_url": "https://telegram.org/",
-    "telegram_method": "HTTPS HEAD 200, 3000 ms, two screening rounds, mean of two low-concurrency finals",
+    "telegram_method": "Mihomo delay API (HTTPS HEAD), 3000 ms timeout, expected HTTP 200; broad two-pass screening, followed by low-concurrency confirmation in both orders; mean of the two confirmation results used for ranking.",
     "download_probe_url": "https://speed.cloudflare.com/__down?bytes=...",
-    "download_method": "Telegram-reachable candidates, 1 MiB, 3 MiB, two sequential 5 MiB rounds in reverse order. Only complete HTTP 200 transfers counted."
+    "download_method": "Telegram-reachable distinct servers; 1 MiB screen, 3 MiB retest, then two sequential 5 MiB rounds (one worker, reverse order). Ranking uses mean of two complete 5 MiB transfers."
   },
   "telegram_top10": [
     {
-      "name": "TG01 · 德国 · SS · DM",
-      "type": "ss",
-      "original_name": "DM｜🇩🇪DE_114|562KB/s|K001-260618 [9e8b044799a4]",
-      "server": "82.153.62.145",
-      "port": 19999,
       "rank": 1,
-      "delays_ms": [
-        605,
-        741
-      ],
-      "delay_ms_avg": 673
-    },
-    {
-      "name": "TG02 · 德国 · HTTP · PS",
-      "type": "http",
-      "original_name": "PS｜[ermaozi] DE_speednode_0003 | 923ms",
-      "server": "159.69.94.125",
-      "port": 443,
-      "rank": 2,
-      "delays_ms": [
-        819,
-        847
-      ],
-      "delay_ms_avg": 833
-    },
-    {
-      "name": "TG03 · 德国 · HTTP · ZH",
-      "type": "http",
-      "original_name": "ZH｜DE - zhuhai.uk 02",
-      "server": "158.173.154.2",
-      "port": 9002,
-      "rank": 3,
-      "delays_ms": [
-        888,
-        893
-      ],
-      "delay_ms_avg": 890.5
-    },
-    {
-      "name": "TG04 · 德国 · VMESS · KO",
+      "name": "TG01+DL02 · LO｜🇩🇪 DE-Vmess-718",
+      "original_name": "LO｜🇩🇪 DE-Vmess-718",
       "type": "vmess",
-      "original_name": "KO｜🇩🇪DE_3|1.0MB/s",
-      "server": "82.153.62.44",
-      "port": 1270,
+      "server": "188.40.20.154",
+      "port": 443,
+      "delay_ms_round1": 776,
+      "delay_ms_round2": 484,
+      "delay_ms_avg": 630.0
+    },
+    {
+      "rank": 2,
+      "name": "TG02 · SN｜🇩🇪 德国 | DEU 11",
+      "original_name": "SN｜🇩🇪 德国 | DEU 11",
+      "type": "ss",
+      "server": "8.209.118.36",
+      "port": 443,
+      "delay_ms_round1": 681,
+      "delay_ms_round2": 626,
+      "delay_ms_avg": 653.5
+    },
+    {
+      "rank": 3,
+      "name": "TG03 · SN｜🇩🇪 德国 | DEU 5",
+      "original_name": "SN｜🇩🇪 德国 | DEU 5",
+      "type": "ss",
+      "server": "8.211.53.194",
+      "port": 443,
+      "delay_ms_round1": 696,
+      "delay_ms_round2": 743,
+      "delay_ms_avg": 719.5
+    },
+    {
       "rank": 4,
-      "delays_ms": [
-        900,
-        888
-      ],
-      "delay_ms_avg": 894
-    },
-    {
-      "name": "TG05 · 丹麦 · HTTP · PS",
-      "type": "http",
-      "original_name": "PS｜[ermaozi] DK_speednode_0013 | 806ms",
-      "server": "158.173.154.5",
-      "port": 9002,
-      "rank": 5,
-      "delays_ms": [
-        948,
-        928
-      ],
-      "delay_ms_avg": 938
-    },
-    {
-      "name": "TG06 · 丹麦 · HTTP · YY",
-      "type": "http",
-      "original_name": "YY｜[NoMoreWalls#265] DK_speednode_0010",
-      "server": "158.173.154.3",
-      "port": 9002,
-      "rank": 6,
-      "delays_ms": [
-        899,
-        988
-      ],
-      "delay_ms_avg": 943.5
-    },
-    {
-      "name": "TG07 · 丹麦 · HTTP · EM",
-      "type": "http",
-      "original_name": "EM｜DK_speednode_0011",
-      "server": "158.173.154.1",
-      "port": 9002,
-      "rank": 7,
-      "delays_ms": [
-        1002,
-        911
-      ],
-      "delay_ms_avg": 956.5
-    },
-    {
-      "name": "TG08 · 德国 · VLESS · YY",
+      "name": "TG04+DL03 · YY｜[NoMoreWalls#292] 🇩🇪 德国 | DEU #9",
+      "original_name": "YY｜[NoMoreWalls#292] 🇩🇪 德国 | DEU #9",
       "type": "vless",
-      "original_name": "YY｜[zhuhaiuk#011] DE - zhuhai.uk 06",
-      "server": "82.153.62.97",
-      "port": 52014,
+      "server": "grs2.camellora1.ir",
+      "port": 80,
+      "delay_ms_round1": 696,
+      "delay_ms_round2": 803,
+      "delay_ms_avg": 749.5
+    },
+    {
+      "rank": 5,
+      "name": "TG05 · YY｜[zhuhaiuk#007] DE - zhuhai.uk 02",
+      "original_name": "YY｜[zhuhaiuk#007] DE - zhuhai.uk 02",
+      "type": "http",
+      "server": "213.109.163.119",
+      "port": 443,
+      "delay_ms_round1": 795,
+      "delay_ms_round2": 751,
+      "delay_ms_avg": 773.0
+    },
+    {
+      "rank": 6,
+      "name": "TG06 · YY｜[NoMoreWalls#291] 🇩🇪 德国 | DEU #8",
+      "original_name": "YY｜[NoMoreWalls#291] 🇩🇪 德国 | DEU #8",
+      "type": "ss",
+      "server": "47.87.178.171",
+      "port": 443,
+      "delay_ms_round1": 706,
+      "delay_ms_round2": 1013,
+      "delay_ms_avg": 859.5
+    },
+    {
+      "rank": 7,
+      "name": "TG07+DL01 · LO｜🇬🇧 GB-Vless-1843",
+      "original_name": "LO｜🇬🇧 GB-Vless-1843",
+      "type": "vless",
+      "server": "5.178.85.33",
+      "port": 443,
+      "delay_ms_round1": 1035,
+      "delay_ms_round2": 760,
+      "delay_ms_avg": 897.5
+    },
+    {
       "rank": 8,
-      "delays_ms": [
-        900,
-        1016
-      ],
-      "delay_ms_avg": 958
+      "name": "TG08 · XY｜🇳🇱NL - udptoos.com #7",
+      "original_name": "XY｜🇳🇱NL - udptoos.com #7",
+      "type": "http",
+      "server": "103.97.88.154",
+      "port": 443,
+      "delay_ms_round1": 813,
+      "delay_ms_round2": 1014,
+      "delay_ms_avg": 913.5
     },
     {
-      "name": "TG09+DL05 · 德国 · SS · YY",
-      "type": "ss",
-      "original_name": "YY｜[NoMoreWalls#076] 🇩🇪DE_3|2.6MB/s",
-      "server": "64.204.147.90",
-      "port": 19999,
       "rank": 9,
-      "delays_ms": [
-        959,
-        1001
-      ],
-      "delay_ms_avg": 980
+      "name": "TG09 · YY｜[NoMoreWalls#301] 🇮🇹 意大利 | ITA #2",
+      "original_name": "YY｜[NoMoreWalls#301] 🇮🇹 意大利 | ITA #2",
+      "type": "ss",
+      "server": "202.50.253.83",
+      "port": 19999,
+      "delay_ms_round1": 918,
+      "delay_ms_round2": 1054,
+      "delay_ms_avg": 986.0
     },
     {
-      "name": "TG10 · 德国 · SS · LO",
-      "type": "ss",
-      "original_name": "LO｜SS-999",
-      "server": "64.204.147.216",
-      "port": 19999,
       "rank": 10,
-      "delays_ms": [
-        996,
-        984
-      ],
-      "delay_ms_avg": 990
+      "name": "TG10 · YY｜[freeSub#167] U⚪🇳🇱ukn[🤖💬🔮🧩]_dokng.com_53aa4a87",
+      "original_name": "YY｜[freeSub#167] U⚪🇳🇱ukn[🤖💬🔮🧩]_dokng.com_53aa4a87",
+      "type": "http",
+      "server": "nl207.freeconnect.link",
+      "port": 9251,
+      "delay_ms_round1": 1025,
+      "delay_ms_round2": 962,
+      "delay_ms_avg": 993.5
     }
   ],
   "download_top10": [
     {
-      "name": "DL01 · 英国 · VMESS · YY",
-      "type": "vmess",
-      "original_name": "YY｜[NoMoreWalls#256] 🇬🇧 英国 | GBR 3",
-      "server": "176.126.192.15",
-      "port": 11371,
       "rank": 1,
-      "speeds_mbps": [
-        13.555,
-        13.412
-      ],
-      "speed_mbps_avg": 13.483
-    },
-    {
-      "name": "DL02 · 台湾 · HTTP · YY",
-      "type": "http",
-      "original_name": "YY｜[zhuhaiuk#003] TW - zhuhai.uk",
-      "server": "tw4-cdn-route.couldflare-cdn.com",
-      "port": 443,
-      "rank": 2,
-      "speeds_mbps": [
-        13.993,
-        12.389
-      ],
-      "speed_mbps_avg": 13.191
-    },
-    {
-      "name": "DL03 · 美国 · VLESS · LO",
+      "name": "TG07+DL01 · LO｜🇬🇧 GB-Vless-1843",
+      "original_name": "LO｜🇬🇧 GB-Vless-1843",
       "type": "vless",
-      "original_name": "LO｜🇺🇸 US-Vless-1209",
-      "server": "185.116.173.7",
-      "port": 52014,
-      "rank": 3,
-      "speeds_mbps": [
-        11.77,
-        12.438
-      ],
-      "speed_mbps_avg": 12.104
+      "server": "5.178.85.33",
+      "port": 443,
+      "speed_mbps_round1": 16.831,
+      "speed_mbps_round2": 16.444,
+      "speed_mbps_avg": 16.638,
+      "speed_mbps_to_mb_s": 2.08
     },
     {
-      "name": "DL04 · 墨西哥 · VMESS · DM",
+      "rank": 2,
+      "name": "TG01+DL02 · LO｜🇩🇪 DE-Vmess-718",
+      "original_name": "LO｜🇩🇪 DE-Vmess-718",
       "type": "vmess",
-      "original_name": "DM｜🇲🇽MX_32|1.0MB/s|Z001-260618 [70fe18b7b709]",
-      "server": "151.242.20.26",
-      "port": 1270,
+      "server": "188.40.20.154",
+      "port": 443,
+      "speed_mbps_round1": 15.751,
+      "speed_mbps_round2": 16.999,
+      "speed_mbps_avg": 16.375,
+      "speed_mbps_to_mb_s": 2.047
+    },
+    {
+      "rank": 3,
+      "name": "TG04+DL03 · YY｜[NoMoreWalls#292] 🇩🇪 德国 | DEU #9",
+      "original_name": "YY｜[NoMoreWalls#292] 🇩🇪 德国 | DEU #9",
+      "type": "vless",
+      "server": "grs2.camellora1.ir",
+      "port": 80,
+      "speed_mbps_round1": 12.408,
+      "speed_mbps_round2": 17.53,
+      "speed_mbps_avg": 14.969,
+      "speed_mbps_to_mb_s": 1.871
+    },
+    {
       "rank": 4,
-      "speeds_mbps": [
-        9.516,
-        9.295
-      ],
-      "speed_mbps_avg": 9.406
+      "name": "DL04 · YY｜[NoMoreWalls#247] 🇬🇧 英国 | GBR #1",
+      "original_name": "YY｜[NoMoreWalls#247] 🇬🇧 英国 | GBR #1",
+      "type": "vless",
+      "server": "179.253.95.188",
+      "port": 2053,
+      "speed_mbps_round1": 13.842,
+      "speed_mbps_round2": 10.704,
+      "speed_mbps_avg": 12.273,
+      "speed_mbps_to_mb_s": 1.534
     },
     {
-      "name": "TG09+DL05 · 德国 · SS · YY",
-      "type": "ss",
-      "original_name": "YY｜[NoMoreWalls#076] 🇩🇪DE_3|2.6MB/s",
-      "server": "64.204.147.90",
-      "port": 19999,
       "rank": 5,
-      "speeds_mbps": [
-        6.983,
-        7.127
-      ],
-      "speed_mbps_avg": 7.055
-    },
-    {
-      "name": "DL06 · 美国 · HTTP · DM",
+      "name": "DL05 · YY｜[freeSub#029] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25",
+      "original_name": "YY｜[freeSub#029] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25",
       "type": "http",
-      "original_name": "DM｜🇺🇸US_213|6.7MB/s|K001-260618 [b2de528b4ce5]",
       "server": "172.64.68.89",
       "port": 443,
+      "speed_mbps_round1": 11.607,
+      "speed_mbps_round2": 12.067,
+      "speed_mbps_avg": 11.837,
+      "speed_mbps_to_mb_s": 1.48
+    },
+    {
       "rank": 6,
-      "speeds_mbps": [
-        5.287,
-        8.625
-      ],
-      "speed_mbps_avg": 6.956
-    },
-    {
-      "name": "DL07 · 阿联酋 · SS · LO",
-      "type": "ss",
-      "original_name": "LO｜🇦🇪 AE-SS-173",
-      "server": "151.244.213.18",
-      "port": 19999,
-      "rank": 7,
-      "speeds_mbps": [
-        7.426,
-        6.483
-      ],
-      "speed_mbps_avg": 6.955
-    },
-    {
-      "name": "DL08 · 巴西 · VLESS · LO",
+      "name": "DL06 · LO｜Vless-1920",
+      "original_name": "LO｜Vless-1920",
       "type": "vless",
-      "original_name": "LO｜🇧🇷 BR-Vless-488",
-      "server": "151.244.213.16",
-      "port": 52014,
+      "server": "52.84.150.167",
+      "port": 443,
+      "speed_mbps_round1": 11.993,
+      "speed_mbps_round2": 11.27,
+      "speed_mbps_avg": 11.632,
+      "speed_mbps_to_mb_s": 1.454
+    },
+    {
+      "rank": 7,
+      "name": "DL07 · WZ｜[641ms] 加拿大_Quebec_01",
+      "original_name": "WZ｜[641ms] 加拿大_Quebec_01",
+      "type": "hysteria2",
+      "server": "66.70.179.198",
+      "port": 8444,
+      "speed_mbps_round1": 11.74,
+      "speed_mbps_round2": 8.705,
+      "speed_mbps_avg": 10.223,
+      "speed_mbps_to_mb_s": 1.278
+    },
+    {
       "rank": 8,
-      "speeds_mbps": [
-        6.64,
-        7.162
-      ],
-      "speed_mbps_avg": 6.901
+      "name": "DL08 · YY｜[freeSub#119] C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_99929907",
+      "original_name": "YY｜[freeSub#119] C🟠🇫🇷hos[🤖💬🔮🧩]_dokng.com_99929907",
+      "type": "hysteria",
+      "server": "195.154.44.227",
+      "port": 55668,
+      "speed_mbps_round1": 10.005,
+      "speed_mbps_round2": 10.077,
+      "speed_mbps_avg": 10.041,
+      "speed_mbps_to_mb_s": 1.255
     },
     {
-      "name": "DL09 · 尼日利亚 · SS · YY",
-      "type": "ss",
-      "original_name": "YY｜[NoMoreWalls#239] 🇳🇬NG_1|1.9MB/s",
-      "server": "31.57.98.9",
-      "port": 19999,
       "rank": 9,
-      "speeds_mbps": [
-        7.3,
-        6.261
-      ],
-      "speed_mbps_avg": 6.78
+      "name": "DL09 · YY｜[NoMoreWalls#269] 🇫🇷FR_1|1.0MB/s",
+      "original_name": "YY｜[NoMoreWalls#269] 🇫🇷FR_1|1.0MB/s",
+      "type": "hysteria",
+      "server": "163.172.117.163",
+      "port": 36699,
+      "speed_mbps_round1": 9.798,
+      "speed_mbps_round2": 10.08,
+      "speed_mbps_avg": 9.939,
+      "speed_mbps_to_mb_s": 1.242
     },
     {
-      "name": "DL10 · 阿联酋 · SS · LO",
-      "type": "ss",
-      "original_name": "LO｜🇦🇪 AE-SS-178",
-      "server": "151.244.213.63",
-      "port": 19999,
       "rank": 10,
-      "speeds_mbps": [
-        5.895,
-        7.026
-      ],
-      "speed_mbps_avg": 6.46
-    }
-  ],
-  "previous_snapshot": [
-    {
-      "name": "01｜德国 · SS · kooker",
-      "selected_as": "TG01 · 德国 · SS · DM",
-      "delay_ms_avg": 673,
-      "download_3mib_mbps": null,
-      "download_http_status": 403
-    },
-    {
-      "name": "02｜德国 · VLESS · shaoyouvip",
-      "selected_as": null,
-      "delay_ms_avg": null,
-      "download_3mib_mbps": null,
-      "download_http_status": 200
-    },
-    {
-      "name": "03｜德国 · VMESS · kooker",
-      "selected_as": "TG04 · 德国 · VMESS · KO",
-      "delay_ms_avg": 894,
-      "download_3mib_mbps": 4.138,
-      "download_http_status": 200
-    },
-    {
-      "name": "04｜香港 · VLESS · haiwanai",
-      "selected_as": null,
-      "delay_ms_avg": null,
-      "download_3mib_mbps": null,
-      "download_http_status": 200
-    },
-    {
-      "name": "05｜德国 · VLESS · zhuhaiuk",
-      "selected_as": "TG08 · 德国 · VLESS · YY",
-      "delay_ms_avg": 958,
-      "download_3mib_mbps": null,
-      "download_http_status": 403
-    },
-    {
-      "name": "06｜爱沙尼亚 · VLESS · kooker",
-      "selected_as": null,
-      "delay_ms_avg": null,
-      "download_3mib_mbps": 8.87,
-      "download_http_status": 200
-    },
-    {
-      "name": "07｜巴西 · SS · kooker",
-      "selected_as": null,
-      "delay_ms_avg": null,
-      "download_3mib_mbps": 4.663,
-      "download_http_status": 200
-    },
-    {
-      "name": "08｜巴西 · SS · haiwanai",
-      "selected_as": null,
-      "delay_ms_avg": null,
-      "download_3mib_mbps": 4.81,
-      "download_http_status": 200
-    },
-    {
-      "name": "09｜墨西哥 · VMESS · kooker",
-      "selected_as": "DL04 · 墨西哥 · VMESS · DM",
-      "delay_ms_avg": 1488,
-      "download_3mib_mbps": 7.898,
-      "download_http_status": 200
-    },
-    {
-      "name": "10｜德国 · SS · shaoyouvip",
-      "selected_as": "TG10 · 德国 · SS · LO",
-      "delay_ms_avg": 990,
-      "download_3mib_mbps": null,
-      "download_http_status": 403
-    },
-    {
-      "name": "11｜巴西 · SS · haiwanai",
-      "selected_as": null,
-      "delay_ms_avg": 1676,
-      "download_3mib_mbps": null,
-      "download_http_status": 200
-    },
-    {
-      "name": "12｜法国 · VLESS · zhuhaiuk",
-      "selected_as": null,
-      "delay_ms_avg": 1441.5,
-      "download_3mib_mbps": null,
-      "download_http_status": 403
-    },
-    {
-      "name": "13｜巴西 · VMESS · kooker",
-      "selected_as": null,
-      "delay_ms_avg": 2012.5,
-      "download_3mib_mbps": 4.303,
-      "download_http_status": 200
-    },
-    {
-      "name": "14｜巴西 · VMESS · kooker",
-      "selected_as": null,
-      "delay_ms_avg": 2114,
-      "download_3mib_mbps": null,
-      "download_http_status": 200
-    },
-    {
-      "name": "15｜巴西 · VMESS · zhuhaiuk",
-      "selected_as": null,
-      "delay_ms_avg": 2300,
-      "download_3mib_mbps": 4.77,
-      "download_http_status": 200
-    },
-    {
-      "name": "16｜巴西 · VLESS · zhuhaiuk",
-      "selected_as": null,
-      "delay_ms_avg": 2039,
-      "download_3mib_mbps": 5.069,
-      "download_http_status": 200
-    },
-    {
-      "name": "17｜尼日利亚 · SS · kooker",
-      "selected_as": "DL09 · 尼日利亚 · SS · YY",
-      "delay_ms_avg": 1411.5,
-      "download_3mib_mbps": 9.201,
-      "download_http_status": 200
+      "name": "DL10 · YY｜[freeSub#027] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5",
+      "original_name": "YY｜[freeSub#027] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5",
+      "type": "http",
+      "server": "172.64.69.89",
+      "port": 443,
+      "speed_mbps_round1": 7.389,
+      "speed_mbps_round2": 11.481,
+      "speed_mbps_avg": 9.435,
+      "speed_mbps_to_mb_s": 1.179
     }
   ]
 }
