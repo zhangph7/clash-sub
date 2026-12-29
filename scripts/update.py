@@ -16,8 +16,10 @@ from __future__ import annotations
 
 import copy
 import hashlib
+import ipaddress
 import json
 import os
+import re
 import socket
 import sys
 import urllib.error
@@ -33,8 +35,6 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG_DIR = ROOT / "configs"
 MERGED_PATH = ROOT / "clash.yaml"
-TESTED_PATH = ROOT / "clash-tested.yaml"
-TESTED_GROUP = "🧪 实测精选"
 STATUS_MD = ROOT / "status.md"
 STATUS_JSON = ROOT / "status.json"
 
@@ -44,6 +44,7 @@ REQUEST_TIMEOUT = 25
 MIN_PROXIES = 20
 CDN_FIRST = os.environ.get("CDN_FIRST") == "1"
 USER_AGENT = "clash-sub-updater/1.0 (+https://github.com/zhangph7/clash-sub)"
+SELF_REPO = os.environ.get("GITHUB_REPOSITORY", "zhangph7/clash-sub").lower()
 
 # merge=True 的来源会去重后并入 clash.yaml；其余通过检查的来源只会
 # 保存到 configs/<slug>.yaml，作为单独的订阅链接使用。
@@ -180,6 +181,66 @@ SOURCES: list[dict[str, Any]] = [
         "note": "多源聚合，排除本机回环地址的说明条目",
     },
     {
+        "slug": "chengaopan",
+        "tag": "CP",
+        "repo": "chengaopan/AutoMergePublicNodes",
+        "branch": "master",
+        "path": "snippets/nodes.yml",
+        "tier": "priority",
+        "merge": True,
+        "note": "每日自动合并公开节点",
+    },
+    {
+        "slug": "snakem982",
+        "tag": "SN",
+        "repo": "snakem982/proxypool",
+        "branch": "main",
+        "path": "source/clash-meta-2.yaml",
+        "tier": "priority",
+        "merge": True,
+        "note": "每 3 小时更新；Mihomo 配置",
+    },
+    {
+        "slug": "xyfqzy",
+        "tag": "XY",
+        "repo": "xyfqzy/free-nodes",
+        "branch": "main",
+        "path": "docs/subscriptions/clash.yaml",
+        "tier": "priority",
+        "merge": True,
+        "note": "每 2 小时更新；Clash YAML",
+    },
+    {
+        "slug": "lemonnova",
+        "tag": "LM",
+        "repo": "lemonnova/free-clash-nodes",
+        "branch": "main",
+        "path": "clash.yaml",
+        "tier": "priority",
+        "merge": True,
+        "note": "每日实测；亚洲优先",
+    },
+    {
+        "slug": "sunmiao4458",
+        "tag": "SM",
+        "repo": "sunmiao4458/free-proxy-airport",
+        "branch": "main",
+        "path": "output/clash.yaml",
+        "tier": "priority",
+        "merge": True,
+        "note": "自动更新；Clash 订阅",
+    },
+    {
+        "slug": "awesomevpn",
+        "tag": "AV",
+        "repo": "awesome-vpn/awesome-vpn",
+        "branch": "master",
+        "path": "clash.yaml",
+        "tier": "priority",
+        "merge": True,
+        "note": "每日聚合",
+    },
+    {
         "slug": "barabama",
         "tag": "BA",
         "repo": "Barabama/FreeNodes",
@@ -232,6 +293,17 @@ SOURCES: list[dict[str, Any]] = [
         "no_meta": True,
     },
 ]
+
+
+def assert_no_self_reference() -> None:
+    """Never let the subscription repository consume its own output as a feed."""
+    for src in SOURCES:
+        repo = str(src.get("repo", "")).lower()
+        url = str(src.get("url", "")).lower()
+        if repo == SELF_REPO or SELF_REPO in url:
+            raise RuntimeError(
+                f"source {src.get('slug')} points at this repository: {repo or url}"
+            )
 
 
 class QuotedStrDumper(yaml.SafeDumper):
@@ -390,8 +462,38 @@ def is_placeholder(proxy: dict[str, Any]) -> bool:
     return server.startswith(("192.0.2.", "198.51.100.", "203.0.113."))
 
 
+def is_public_server(server: Any) -> bool:
+    """Reject loopback/private/documentation IPs and obviously local names."""
+    if not isinstance(server, str):
+        return False
+    host = server.strip()
+    if host.startswith("[") and host.endswith("]"):
+        host = host[1:-1]
+    if (
+        not host
+        or "%" in host
+        or any(char.isspace() for char in host)
+        or "/" in host
+        or "\\" in host
+    ):
+        return False
+    try:
+        return ipaddress.ip_address(host).is_global
+    except ValueError:
+        host = host.rstrip(".").lower()
+        if "." not in host or len(host) > 253:
+            return False
+        if host == "localhost" or host.endswith(
+            (".local", ".localhost", ".lan", ".internal", ".invalid", ".home.arpa")
+        ):
+            return False
+        return re.fullmatch(r"[a-z0-9_.-]+", host) is not None
+
+
 def classify(
-    body: bytes, min_proxies: int = MIN_PROXIES,
+    body: bytes,
+    min_proxies: int = MIN_PROXIES,
+    stats: dict[str, int] | None = None,
 ) -> tuple[dict[str, Any] | None, list[dict[str, Any]] | None, str | None, str | None]:
     """Return (config, valid_proxies, status, reason).
 
@@ -413,43 +515,95 @@ def classify(
     if not isinstance(proxies, list) or not proxies:
         return None, None, "no_proxies", "没有 proxies 节点列表"
 
-    # wzmwayne encodes its changelog as loopback proxies in a separate group.
-    info = {
-        p["name"] for p in proxies
-        if isinstance(p, dict) and p.get("server") == "127.0.0.1"
-        and str(p.get("name", "")).startswith("说明-")
-    }
-    if info:
-        proxies = cfg["proxies"] = [
-            p for p in proxies if not isinstance(p, dict) or p.get("name") not in info
-        ]
-        groups = cfg.get("proxy-groups") or []
-        if not isinstance(groups, list) or not all(isinstance(g, dict) for g in groups):
-            return None, None, "invalid_config", "代理组格式错误"
-        for group in groups:
-            if isinstance(group.get("proxies"), list):
-                group["proxies"] = [name for name in group["proxies"] if name not in info]
-        cfg["proxy-groups"] = [
-            g for g in groups if g.get("name") != "说明" or g.get("proxies")
-        ]
+    groups = cfg.get("proxy-groups") or []
+    if not isinstance(groups, list) or not all(isinstance(g, dict) for g in groups):
+        return None, None, "invalid_config", "代理组格式错误"
 
-    valid = [
-        p
-        for p in proxies
-        if isinstance(p, dict)
-        and p.get("name") not in (None, "")
-        and p.get("type") not in (None, "")
-        and p.get("server") not in (None, "")
-        and p.get("port") not in (None, "")
-    ]
+    counts = {"invalid": 0, "non_public": 0, "placeholder": 0, "duplicate": 0}
+    rejected: set[str] = set()
+    seen_signatures: set[str] = set()
+    valid: list[dict[str, Any]] = []
+
+    for proxy in proxies:
+        if not isinstance(proxy, dict):
+            counts["invalid"] += 1
+            continue
+
+        name = proxy.get("name")
+        if (
+            name in (None, "")
+            or proxy.get("type") in (None, "")
+            or proxy.get("server") in (None, "")
+            or proxy.get("port") in (None, "")
+        ):
+            counts["invalid"] += 1
+            if isinstance(name, str):
+                rejected.add(name)
+            continue
+
+        try:
+            port = int(proxy["port"])
+        except (TypeError, ValueError):
+            counts["invalid"] += 1
+            rejected.add(str(name))
+            continue
+        if not 1 <= port <= 65535:
+            counts["invalid"] += 1
+            rejected.add(str(name))
+            continue
+
+        if is_placeholder(proxy):
+            counts["placeholder"] += 1
+            rejected.add(str(name))
+            continue
+        if not is_public_server(proxy.get("server")):
+            counts["non_public"] += 1
+            rejected.add(str(name))
+            continue
+
+        signature = proxy_signature(proxy)
+        if signature in seen_signatures:
+            counts["duplicate"] += 1
+            rejected.add(str(name))
+            continue
+        seen_signatures.add(signature)
+        valid.append(proxy)
+
+    if stats is not None:
+        for key, value in counts.items():
+            stats[key] = stats.get(key, 0) + value
+
     if not valid:
-        return None, None, "no_proxies", "没有通过基础字段检查的节点"
-
-    if all(is_placeholder(p) for p in valid):
-        return None, None, "placeholder", f"占位节点（{len(valid)} 个，RFC 5737 测试地址）"
+        if counts["placeholder"]:
+            return None, None, "placeholder", f"只有占位节点（{counts['placeholder']} 个，RFC 5737 测试地址）"
+        return None, None, "no_proxies", "过滤无效、非公网和重复节点后没有可用节点"
 
     if len(valid) < min_proxies:
         return None, None, "too_few", f"有效节点仅 {len(valid)} 个（少于阈值 {min_proxies}）"
+
+    cfg["proxies"] = valid
+    for group in groups:
+        names = group.get("proxies")
+        if not isinstance(names, list):
+            continue
+        filtered_names = [name for name in names if name not in rejected]
+        if (
+            group.get("name") != "说明"
+            and
+            names
+            and not filtered_names
+            and not group.get("use")
+            and not group.get("include-all")
+            and not group.get("include-all-proxies")
+            and not group.get("include-all-providers")
+        ):
+            filtered_names = ["DIRECT"]
+        group["proxies"] = filtered_names
+    cfg["proxy-groups"] = [
+        group
+        for group in groups
+        if group.get("name") != "说明" or group.get("proxies")
+    ]
 
     return cfg, valid, "ok", None
 
@@ -470,6 +624,7 @@ def process_source(src: dict[str, Any]) -> tuple[dict[str, Any], dict[str, Any] 
         "upstream_commit": None,
         "fetched_from": None,
         "sha256": None,
+        "filtered": {},
     }
 
     fetched = fetch_source(src)
@@ -497,7 +652,11 @@ def process_source(src: dict[str, Any]) -> tuple[dict[str, Any], dict[str, Any] 
         result["upstream_updated_at"] = meta.get("date")
         result["upstream_commit"] = meta.get("sha")
 
-    cfg, valid, status, reason = classify(body, src.get("min_proxies", MIN_PROXIES))
+    filtered: dict[str, int] = {}
+    cfg, valid, status, reason = classify(
+        body, src.get("min_proxies", MIN_PROXIES), stats=filtered
+    )
+    result["filtered"] = filtered
     if status != "ok" or cfg is None or valid is None:
         result["status"] = status or "invalid_config"
         result["reason"] = reason or "配置不可用"
@@ -591,17 +750,6 @@ def build_merged(
         "proxies": [p["name"] for p in merged_proxies],
     }
     groups: list[dict[str, Any]] = [main_group, auto_group]
-    # Match the last connectivity snapshot by configuration, not by display
-    # name. Never reintroduce endpoints that disappeared from the live feeds.
-    if TESTED_PATH.is_file():
-        snapshot = yaml.safe_load(TESTED_PATH.read_bytes())
-        matched = [
-            names_by_signature[sig] for p in snapshot["proxies"]
-            if (sig := proxy_signature(p)) in names_by_signature
-        ]
-        if matched:
-            main_group["proxies"].insert(1, TESTED_GROUP)
-            groups.append({"name": TESTED_GROUP, "type": "select", "proxies": matched})
     for slug, group_name in source_group_pairs:
         groups.append(
             {
@@ -724,6 +872,10 @@ def write_status(results: list[dict[str, Any]], merged: dict[str, Any]) -> None:
     ordered = {src["slug"]: src for src in SOURCES}
     ok_count = sum(1 for r in results if r["status"] == "ok")
     used_count = sum(1 for r in results if r["used_in_merge"])
+    filtered = {}
+    for result in results:
+        for key, value in (result.get("filtered") or {}).items():
+            filtered[key] = filtered.get(key, 0) + value
 
     lines: list[str] = []
     lines.append("# 数据源检查状态")
@@ -734,6 +886,14 @@ def write_status(results: list[dict[str, Any]], merged: dict[str, Any]) -> None:
         f"结果：共 {len(results)} 个来源，{ok_count} 个通过检查，"
         f"{len(results) - ok_count} 个跳过。主订阅并入 {used_count} 个来源，"
         f"去重后共 **{merged['proxies']}** 个节点。"
+    )
+    lines.append("")
+    lines.append(
+        "结构检查时剔除："
+        f"无效 {filtered.get('invalid', 0)}、"
+        f"占位 {filtered.get('placeholder', 0)}、"
+        f"非公网 {filtered.get('non_public', 0)}、"
+        f"重复 {filtered.get('duplicate', 0)} 条。"
     )
     lines.append("")
     lines.append(
@@ -802,12 +962,8 @@ def write_status(results: list[dict[str, Any]], merged: dict[str, Any]) -> None:
     lines.append("")
     lines.append("- 主订阅：`clash.yaml`（上方标为“并入主订阅”的来源去重合并）。")
     lines.append("- 单源镜像：`configs/<slug>.yaml`，例如 `configs/yy1588133.yaml`。")
-    lines.append("- 镜像已关闭局域网访问并移除控制接口。回环地址上的说明条目不计入节点。")
-    if merged["tested_matches"]:
-        lines.append(
-            f"- 主订阅的「{TESTED_GROUP}」保留了 [实测快照](clash-tested.yaml) 中"
-            f"仍与上游配置匹配的 {merged['tested_matches']} 个节点。自动更新不会重新测速。"
-        )
+    lines.append("- 镜像已关闭局域网访问并移除控制接口；回环、私网、占位和重复节点已剔除。")
+    lines.append("- 综合轻量版 `clash-fast.yaml` 与测速榜为人工测速快照，自动任务不会改写。")
     lines.append("- 字段含义和导入方法见 [README.md](README.md)。")
     lines.append("")
     lines.append(
@@ -832,6 +988,7 @@ def write_status(results: list[dict[str, Any]], merged: dict[str, Any]) -> None:
 
 def main() -> int:
     CONFIG_DIR.mkdir(parents=True, exist_ok=True)
+    assert_no_self_reference()
     log(f"Checking {len(SOURCES)} sources at {NOW.isoformat(timespec='seconds')} ...")
 
     results: list[dict[str, Any]] = []
@@ -887,9 +1044,10 @@ def main() -> int:
     skipped = [r for r in results if r["status"] != "ok"]
     merged_info = {
         "proxies": len(merged["proxies"]),
-        "tested_matches": sum(
-            len(group["proxies"]) for group in merged["proxy-groups"] if group["name"] == TESTED_GROUP
-        ),
+        "filtered": {
+            key: sum((r.get("filtered") or {}).get(key, 0) for r in results)
+            for key in ("invalid", "placeholder", "non_public", "duplicate")
+        },
         "bytes": len(text.encode("utf-8")),
         "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
     }

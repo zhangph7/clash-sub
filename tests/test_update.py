@@ -1,6 +1,5 @@
 import json
 import unittest
-from unittest.mock import patch
 
 from scripts import update
 
@@ -31,20 +30,49 @@ class SubscriptionTests(unittest.TestCase):
         self.assertEqual(config["proxies"], valid)
         self.assertEqual(config["proxy-groups"], [{"name": "选择", "proxies": ["A"]}])
 
-    @patch.object(update, "TESTED_PATH")
-    def test_snapshot_matches_only_live_configs_after_deduplication(self, snapshot):
-        snapshot.is_file.return_value = True
-        snapshot.read_bytes.return_value = json.dumps({"proxies": [node("old", 443)]}).encode()
-        feeds = {"haiwanai": {"valid": [node("new", 443), node("duplicate", 443)]}}
-        merged = update.build_merged(feeds, {"haiwanai": {}})
-        groups = {g["name"]: g["proxies"] for g in merged["proxy-groups"]}
-        self.assertEqual(groups[update.TESTED_GROUP], ["HW｜new"])
-        self.assertEqual(len(merged["proxies"]), 1)
+    def test_invalid_placeholder_non_public_and_duplicate_are_removed(self):
+        body = json.dumps({
+            "proxies": [
+                node("keep", 443),
+                node("duplicate", 443),
+                dict(node("loop", 443), server="127.0.0.53"),
+                dict(node("doc", 443), server="192.0.2.1"),
+                dict(node("bad-port", 443), port=0),
+                dict(node("bad-host", 443), server="使用前记得更新订阅"),
+                node("keep2", 8443),
+            ],
+            "proxy-groups": [
+                {"name": "选择", "proxies": ["keep", "duplicate", "loop", "doc", "bad-port", "bad-host", "keep2"]},
+            ],
+        }).encode()
+        stats = {}
+        cfg, valid, status, _ = update.classify(body, 2, stats=stats)
+        self.assertEqual(status, "ok")
+        self.assertEqual([p["name"] for p in valid], ["keep", "keep2"])
+        self.assertEqual(cfg["proxy-groups"][0]["proxies"], ["keep", "keep2"])
+        self.assertEqual(
+            stats,
+            {"invalid": 1, "non_public": 2, "placeholder": 1, "duplicate": 1},
+        )
 
-        feeds["haiwanai"]["valid"] = [node("old", 8443)]
-        changed = update.build_merged(feeds, {"haiwanai": {}})
-        self.assertNotIn(update.TESTED_GROUP, [g["name"] for g in changed["proxy-groups"]])
-        self.assertEqual([p["port"] for p in changed["proxies"]], [8443])
+    def test_merge_deduplicates_same_config_across_sources(self):
+        feeds = {
+            "haiwanai": {"valid": [node("same", 443), node("new", 8443)]},
+            "wzmwayne": {"valid": [node("duplicate", 443), node("extra", 9443)]},
+        }
+        results = {"haiwanai": {}, "wzmwayne": {}}
+        merged = update.build_merged(feeds, results)
+        self.assertEqual(
+            [p["name"] for p in merged["proxies"]],
+            ["HW｜same", "HW｜new", "WZ｜extra"],
+        )
+        self.assertNotIn("🧪 实测精选", [g["name"] for g in merged["proxy-groups"]])
+
+    def test_sources_do_not_point_back_at_this_repository(self):
+        self.assertFalse(
+            any(src["repo"].lower() == update.SELF_REPO for src in update.SOURCES)
+        )
+        update.assert_no_self_reference()
 
 
 if __name__ == "__main__":
