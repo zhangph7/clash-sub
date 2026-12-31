@@ -9,25 +9,6 @@
 "profile":
   "store-selected": true
 "proxies":
-- "server": "154.26.138.241"
-  "port": 443
-  "type": "http"
-  "tls": true
-  "skip-cert-verify": true
-  "name": "新加坡 1-3MB/s 2881ac"
-- "port": 443
-  "server": "154.26.138.78"
-  "skip-cert-verify": true
-  "sni": "154.26.138.78"
-  "tls": true
-  "type": "http"
-  "name": "新加坡 1-3MB/s 53164c"
-- "port": 443
-  "server": "154.26.139.14"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "name": "新加坡 1-3MB/s 99af79"
 - "port": 443
   "server": "154.26.139.24"
   "skip-cert-verify": true
@@ -53,6 +34,12 @@
   "skip-cert-verify": true
   "name": "新加坡 1-3MB/s 331a11"
 - "port": 443
+  "server": "154.26.138.240"
+  "skip-cert-verify": true
+  "tls": true
+  "type": "http"
+  "name": "新加坡 <1MB/s c1acf5"
+- "port": 443
   "server": "154.26.138.233"
   "skip-cert-verify": true
   "sni": "154.26.138.233"
@@ -65,36 +52,49 @@
   "tls": true
   "type": "http"
   "name": "新加坡 1-3MB/s ee4f34"
+- "server": "154.26.138.241"
+  "port": 443
+  "type": "http"
+  "tls": true
+  "skip-cert-verify": true
+  "name": "新加坡 1-3MB/s 2881ac"
 - "port": 443
   "server": "185.250.38.135"
   "skip-cert-verify": true
   "tls": true
   "type": "http"
   "name": "新加坡 1-3MB/s 9bba17"
+- "port": 443
+  "server": "154.26.139.14"
+  "skip-cert-verify": true
+  "tls": true
+  "type": "http"
+  "name": "新加坡 1-3MB/s 99af79"
 - "server": "154.26.138.246"
   "port": 443
   "type": "http"
   "tls": true
   "skip-cert-verify": true
   "name": "新加坡 1-3MB/s 4694af"
-- "port": 443
-  "server": "154.26.138.240"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "name": "新加坡 <1MB/s c1acf5"
-- "port": 443
-  "server": "154.26.139.27"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "name": "新加坡 <1MB/s 0dd74f"
 - "server": "154.26.138.244"
   "port": 443
   "type": "http"
   "tls": true
   "skip-cert-verify": true
   "name": "新加坡 <1MB/s 0e702e"
+- "port": 443
+  "server": "154.26.138.78"
+  "skip-cert-verify": true
+  "sni": "154.26.138.78"
+  "tls": true
+  "type": "http"
+  "name": "新加坡 1-3MB/s 53164c"
+- "port": 443
+  "server": "154.26.139.27"
+  "skip-cert-verify": true
+  "tls": true
+  "type": "http"
+  "name": "新加坡 <1MB/s 0dd74f"
 - "port": 8443
   "server": "66.42.49.247"
   "skip-cert-verify": true
@@ -120,21 +120,12 @@
   "tls": true
   "type": "http"
   "name": "新加坡 <1MB/s 23de07"
-- "type": "vless"
-  "server": "178.214.109.32"
-  "port": 443
-  "uuid": "76e47424-5ecc-49ec-a257-b9ded7d6b214"
-  "udp": true
-  "network": "tcp"
-  "tls": true
-  "flow": "xtls-rprx-vision"
-  "servername": "s4z21lap4a.mail.ru"
+- "port": 443
+  "server": "213.109.163.119"
   "skip-cert-verify": true
-  "client-fingerprint": "firefox"
-  "reality-opts":
-    "public-key": "B-JchlqvX3kQ-08nQYXIaoeWogVWeKY_QGKFkigChBA"
-    "short-id": "0ed870f4132c246b"
-  "name": "德国 1-3MB/s d4f108"
+  "tls": true
+  "type": "http"
+  "name": "德国 1-3MB/s b60256"
 - "password": "null"
   "port": 9002
   "server": "158.173.154.3"
@@ -143,12 +134,6 @@
   "type": "http"
   "username": "null"
   "name": "德国 1-3MB/s 8e9781"
-- "port": 443
-  "server": "213.109.163.119"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "name": "德国 1-3MB/s b60256"
 - "port": 443
   "server": "176.94.74.21"
   "skip-cert-verify": true
@@ -171,22 +156,6 @@
     "mode": "packet-up"
   "udp": true
   "name": "爱沙尼亚 1-3MB/s 541566"
-- "server": "31.77.30.236"
-  "port": 8443
-  "type": "vless"
-  "uuid": "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
-  "tls": true
-  "alpn":
-  - "h2"
-  - "http/1.1"
-  "servername": "ee3.relayhub.icu"
-  "client-fingerprint": "chrome"
-  "network": "xhttp"
-  "xhttp-opts":
-    "path": "/connect"
-    "mode": "packet-up"
-  "udp": true
-  "name": "爱沙尼亚 1-3MB/s c5292e"
 - "server": "31.77.248.237"
   "port": 8443
   "type": "vless"
@@ -213,6 +182,12 @@
   "tls": true
   "type": "http"
   "name": "法国 <1MB/s 13a3cb"
+- "server": "77.221.136.60"
+  "port": 8443
+  "type": "http"
+  "tls": true
+  "skip-cert-verify": true
+  "name": "英国 1-3MB/s eea57d"
 - "password": "freeuser1"
   "port": 9251
   "server": "ma1-gb.freeconnect.link"
@@ -220,12 +195,6 @@
   "type": "http"
   "username": "freeuser1"
   "name": "英国 1-3MB/s 641d95"
-- "server": "77.221.136.60"
-  "port": 8443
-  "type": "http"
-  "tls": true
-  "skip-cert-verify": true
-  "name": "英国 1-3MB/s eea57d"
 - "server": "85.190.233.247"
   "port": 443
   "type": "vless"
@@ -250,19 +219,6 @@
   "tls": true
   "type": "http"
   "name": "以色列 1-3MB/s b92f39"
-- "alterId": 0
-  "cipher": "auto"
-  "network": "tcp"
-  "port": 11371
-  "server": "185.164.175.33"
-  "servername": "xmfhlpy.com"
-  "skip-cert-verify": false
-  "tls": true
-  "type": "vmess"
-  "udp": true
-  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-  "xudp": true
-  "name": "意大利 1-3MB/s ce70e5"
 - "cipher": "chacha20-ietf-poly1305"
   "password": "gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo"
   "port": 443
@@ -276,6 +232,13 @@
   "tls": true
   "type": "http"
   "name": "荷兰 1-3MB/s 85367d"
+- "password": "freeuser1"
+  "port": 9251
+  "server": "nl201.freeconnect.link"
+  "tls": true
+  "type": "http"
+  "username": "freeuser1"
+  "name": "荷兰 1-3MB/s f3dd62"
 - "port": 9002
   "server": "84.17.47.126"
   "skip-cert-verify": true
@@ -296,35 +259,6 @@
   "name": "荷兰 1-3MB/s 117e7e"
 - "password": "freeuser1"
   "port": 9251
-  "server": "nl199.freeconnect.link"
-  "tls": true
-  "type": "http"
-  "username": "freeuser1"
-  "name": "荷兰 1-3MB/s 30ba5a"
-- "password": "freeuser1"
-  "port": 9251
-  "server": "nl205.freeconnect.link"
-  "sni": "nl205.freeconnect.link"
-  "tls": true
-  "type": "http"
-  "username": "freeuser1"
-  "name": "荷兰 1-3MB/s 3930a7"
-- "password": "freeuser1"
-  "port": 9251
-  "server": "nl206.freeconnect.link"
-  "tls": true
-  "type": "http"
-  "username": "freeuser1"
-  "name": "荷兰 <1MB/s e23b21"
-- "password": "freeuser1"
-  "port": 9251
-  "server": "nl201.freeconnect.link"
-  "tls": true
-  "type": "http"
-  "username": "freeuser1"
-  "name": "荷兰 1-3MB/s f3dd62"
-- "password": "freeuser1"
-  "port": 9251
   "server": "nl202.freeconnect.link"
   "tls": true
   "type": "http"
@@ -339,23 +273,39 @@
   "name": "荷兰 1-3MB/s baf84e"
 - "password": "freeuser1"
   "port": 9251
+  "server": "nl199.freeconnect.link"
+  "tls": true
+  "type": "http"
+  "username": "freeuser1"
+  "name": "荷兰 1-3MB/s 30ba5a"
+- "password": "freeuser1"
+  "port": 9251
   "server": "nl207.freeconnect.link"
   "tls": true
   "type": "http"
   "username": "freeuser1"
   "name": "荷兰 1-3MB/s 9521c2"
+- "password": "freeuser1"
+  "port": 9251
+  "server": "nl206.freeconnect.link"
+  "tls": true
+  "type": "http"
+  "username": "freeuser1"
+  "name": "荷兰 <1MB/s e23b21"
+- "password": "freeuser1"
+  "port": 9251
+  "server": "nl205.freeconnect.link"
+  "sni": "nl205.freeconnect.link"
+  "tls": true
+  "type": "http"
+  "username": "freeuser1"
+  "name": "荷兰 1-3MB/s 3930a7"
 - "port": 9002
   "server": "84.17.47.124"
   "skip-cert-verify": true
   "tls": true
   "type": "http"
   "name": "荷兰 1-3MB/s 3653ec"
-- "port": 443
-  "server": "51.158.243.91"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "name": "荷兰 <1MB/s 0b85c0"
 - "password": "freeuser1"
   "port": 9251
   "server": "nl209.freeconnect.link"
@@ -363,6 +313,12 @@
   "type": "http"
   "username": "freeuser1"
   "name": "荷兰 1-3MB/s 24fc3c"
+- "port": 443
+  "server": "51.158.243.91"
+  "skip-cert-verify": true
+  "tls": true
+  "type": "http"
+  "name": "荷兰 <1MB/s 0b85c0"
 - "password": "null"
   "port": 443
   "server": "151.115.54.133"
@@ -377,13 +333,6 @@
   "tls": true
   "skip-cert-verify": true
   "name": "罗马尼亚 1-3MB/s 046224"
-- "password": "None"
-  "port": 9002
-  "server": "193.176.84.21"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "name": "罗马尼亚 <1MB/s 880ce6"
 - "password": "null"
   "port": 9002
   "server": "193.176.84.35"
@@ -395,25 +344,18 @@
   "name": "罗马尼亚 <1MB/s 2dabf2"
 - "password": "None"
   "port": 9002
+  "server": "193.176.84.21"
+  "skip-cert-verify": true
+  "tls": true
+  "type": "http"
+  "name": "罗马尼亚 <1MB/s 880ce6"
+- "password": "None"
+  "port": 9002
   "server": "193.176.84.20"
   "skip-cert-verify": true
   "tls": true
   "type": "http"
   "name": "罗马尼亚 <1MB/s 076c6e"
-- "server": "82.41.162.192"
-  "port": 443
-  "type": "vless"
-  "uuid": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
-  "tls": true
-  "flow": "xtls-rprx-vision"
-  "reality-opts":
-    "public-key": "9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM"
-    "short-id": "72970fffa25bc747"
-  "servername": "ad3b88t.se5.h1clayd.shop"
-  "client-fingerprint": "firefox"
-  "network": "tcp"
-  "udp": true
-  "name": "瑞典 1-3MB/s fcb4e4"
 - "port": 9002
   "server": "138.199.35.203"
   "skip-cert-verify": true
@@ -471,21 +413,20 @@
   "alpn":
   - "h3"
   "name": "美国 1-3MB/s 5315ec"
-- "server": "91.92.49.181"
+- "type": "vless"
+  "server": "178.214.127.50"
   "port": 443
-  "type": "vless"
-  "uuid": "a4256f93-bffe-43e0-81ee-58139264e67f"
+  "uuid": "4e20435d-755d-49b5-894c-5e068b21389a"
+  "network": "tcp"
+  "flow": "xtls-rprx-vision"
+  "servername": "s4z21lap4a.mail.ru"
+  "client-fingerprint": "firefox"
   "udp": true
   "tls": true
-  "flow": "xtls-rprx-vision"
-  "servername": "pola.amanservice.online"
   "reality-opts":
-    "public-key": "wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0"
-    "short-id": ""
-    "support-x25519mlkem768": true
-  "client-fingerprint": "chrome"
-  "network": "tcp"
-  "name": "\U0001F1F5\U0001F1F1 波兰 1-3MB/s 920038"
+    "public-key": "nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg"
+    "short-id": "208fcaa5883d97bb"
+  "name": "\U0001F1FA\U0001F1F8 美国 1-3MB/s 5c8385"
 "proxy-groups":
 - "name": "手动选择"
   "type": "select"
@@ -497,9 +438,7 @@
   - "法国"
   - "荷兰"
   - "波兰"
-  - "瑞典"
   - "芬兰"
-  - "意大利"
   - "罗马尼亚"
   - "以色列"
   - "爱沙尼亚"
@@ -511,12 +450,12 @@
   "type": "select"
   "proxies":
   - "\U0001F504 Gemini 故障切换"
-  - "\U0001F1F5\U0001F1F1 波兰 1-3MB/s 920038"
+  - "\U0001F1FA\U0001F1F8 美国 1-3MB/s 5c8385"
   - "手动选择"
 - "name": "\U0001F504 Gemini 故障切换"
   "type": "url-test"
   "proxies":
-  - "\U0001F1F5\U0001F1F1 波兰 1-3MB/s 920038"
+  - "\U0001F1FA\U0001F1F8 美国 1-3MB/s 5c8385"
   "hidden": true
   "url": "https://gemini.google.com/app"
   "expected-status": "200/204"
@@ -529,20 +468,20 @@
   "type": "select"
   "proxies":
   - "自动切换 · 新加坡"
-  - "新加坡 1-3MB/s 2881ac"
-  - "新加坡 1-3MB/s 53164c"
-  - "新加坡 1-3MB/s 99af79"
   - "新加坡 <1MB/s 4d3ae2"
   - "新加坡 1-3MB/s cfbd92"
   - "新加坡 1-3MB/s 2d12c7"
   - "新加坡 1-3MB/s 331a11"
+  - "新加坡 <1MB/s c1acf5"
   - "新加坡 1-3MB/s 0b994a"
   - "新加坡 1-3MB/s ee4f34"
+  - "新加坡 1-3MB/s 2881ac"
   - "新加坡 1-3MB/s 9bba17"
+  - "新加坡 1-3MB/s 99af79"
   - "新加坡 1-3MB/s 4694af"
-  - "新加坡 <1MB/s c1acf5"
-  - "新加坡 <1MB/s 0dd74f"
   - "新加坡 <1MB/s 0e702e"
+  - "新加坡 1-3MB/s 53164c"
+  - "新加坡 <1MB/s 0dd74f"
   - "新加坡 <1MB/s df9b4b"
   - "新加坡 <1MB/s 28ff68"
   - "新加坡 <1MB/s e25a1b"
@@ -561,16 +500,15 @@
   "type": "select"
   "proxies":
   - "自动切换 · 英国"
-  - "英国 1-3MB/s 641d95"
   - "英国 1-3MB/s eea57d"
+  - "英国 1-3MB/s 641d95"
   - "英国 1-3MB/s 078f17"
 - "name": "德国"
   "type": "select"
   "proxies":
   - "自动切换 · 德国"
-  - "德国 1-3MB/s d4f108"
-  - "德国 1-3MB/s 8e9781"
   - "德国 1-3MB/s b60256"
+  - "德国 1-3MB/s 8e9781"
   - "德国 1-3MB/s c962fb"
 - "name": "法国"
   "type": "select"
@@ -584,46 +522,36 @@
   - "自动切换 · 荷兰"
   - "荷兰 1-3MB/s bccdd2"
   - "荷兰 1-3MB/s 85367d"
+  - "荷兰 1-3MB/s f3dd62"
   - "荷兰 1-3MB/s a1920f"
   - "荷兰 1-3MB/s 71cff6"
   - "荷兰 1-3MB/s 117e7e"
-  - "荷兰 1-3MB/s 30ba5a"
-  - "荷兰 1-3MB/s 3930a7"
-  - "荷兰 <1MB/s e23b21"
-  - "荷兰 1-3MB/s f3dd62"
   - "荷兰 1-3MB/s f1c97a"
   - "荷兰 1-3MB/s baf84e"
+  - "荷兰 1-3MB/s 30ba5a"
   - "荷兰 1-3MB/s 9521c2"
+  - "荷兰 <1MB/s e23b21"
+  - "荷兰 1-3MB/s 3930a7"
   - "荷兰 1-3MB/s 3653ec"
-  - "荷兰 <1MB/s 0b85c0"
   - "荷兰 1-3MB/s 24fc3c"
+  - "荷兰 <1MB/s 0b85c0"
 - "name": "波兰"
   "type": "select"
   "proxies":
   - "自动切换 · 波兰"
   - "波兰 1-3MB/s 681896"
-- "name": "瑞典"
-  "type": "select"
-  "proxies":
-  - "自动切换 · 瑞典"
-  - "瑞典 1-3MB/s fcb4e4"
 - "name": "芬兰"
   "type": "select"
   "proxies":
   - "自动切换 · 芬兰"
   - "芬兰 1-3MB/s e1df5a"
-- "name": "意大利"
-  "type": "select"
-  "proxies":
-  - "自动切换 · 意大利"
-  - "意大利 1-3MB/s ce70e5"
 - "name": "罗马尼亚"
   "type": "select"
   "proxies":
   - "自动切换 · 罗马尼亚"
   - "罗马尼亚 1-3MB/s 046224"
-  - "罗马尼亚 <1MB/s 880ce6"
   - "罗马尼亚 <1MB/s 2dabf2"
+  - "罗马尼亚 <1MB/s 880ce6"
   - "罗马尼亚 <1MB/s 076c6e"
 - "name": "以色列"
   "type": "select"
@@ -635,7 +563,6 @@
   "proxies":
   - "自动切换 · 爱沙尼亚"
   - "爱沙尼亚 1-3MB/s 541566"
-  - "爱沙尼亚 1-3MB/s c5292e"
 - "name": "网页优先"
   "type": "select"
   "proxies":
@@ -645,8 +572,6 @@
   "proxies":
   - "荷兰 1-3MB/s 85367d"
   - "荷兰 1-3MB/s bccdd2"
-  - "德国 1-3MB/s d4f108"
-  - "意大利 1-3MB/s ce70e5"
 - "name": "美国优选"
   "type": "select"
   "proxies":
@@ -656,20 +581,20 @@
 - "name": "自动切换 · 新加坡"
   "type": "fallback"
   "proxies":
-  - "新加坡 1-3MB/s 2881ac"
-  - "新加坡 1-3MB/s 53164c"
-  - "新加坡 1-3MB/s 99af79"
   - "新加坡 <1MB/s 4d3ae2"
   - "新加坡 1-3MB/s cfbd92"
   - "新加坡 1-3MB/s 2d12c7"
   - "新加坡 1-3MB/s 331a11"
+  - "新加坡 <1MB/s c1acf5"
   - "新加坡 1-3MB/s 0b994a"
   - "新加坡 1-3MB/s ee4f34"
+  - "新加坡 1-3MB/s 2881ac"
   - "新加坡 1-3MB/s 9bba17"
+  - "新加坡 1-3MB/s 99af79"
   - "新加坡 1-3MB/s 4694af"
-  - "新加坡 <1MB/s c1acf5"
-  - "新加坡 <1MB/s 0dd74f"
   - "新加坡 <1MB/s 0e702e"
+  - "新加坡 1-3MB/s 53164c"
+  - "新加坡 <1MB/s 0dd74f"
   - "新加坡 <1MB/s df9b4b"
   - "新加坡 <1MB/s 28ff68"
   - "新加坡 <1MB/s e25a1b"
@@ -700,8 +625,8 @@
 - "name": "自动切换 · 英国"
   "type": "fallback"
   "proxies":
-  - "英国 1-3MB/s 641d95"
   - "英国 1-3MB/s eea57d"
+  - "英国 1-3MB/s 641d95"
   - "英国 1-3MB/s 078f17"
   "url": "https://www.google.com/generate_204"
   "expected-status": "204"
@@ -713,9 +638,8 @@
 - "name": "自动切换 · 德国"
   "type": "fallback"
   "proxies":
-  - "德国 1-3MB/s d4f108"
-  - "德国 1-3MB/s 8e9781"
   - "德国 1-3MB/s b60256"
+  - "德国 1-3MB/s 8e9781"
   - "德国 1-3MB/s c962fb"
   "url": "https://www.google.com/generate_204"
   "expected-status": "204"
@@ -741,19 +665,19 @@
   "proxies":
   - "荷兰 1-3MB/s bccdd2"
   - "荷兰 1-3MB/s 85367d"
+  - "荷兰 1-3MB/s f3dd62"
   - "荷兰 1-3MB/s a1920f"
   - "荷兰 1-3MB/s 71cff6"
   - "荷兰 1-3MB/s 117e7e"
-  - "荷兰 1-3MB/s 30ba5a"
-  - "荷兰 1-3MB/s 3930a7"
-  - "荷兰 <1MB/s e23b21"
-  - "荷兰 1-3MB/s f3dd62"
   - "荷兰 1-3MB/s f1c97a"
   - "荷兰 1-3MB/s baf84e"
+  - "荷兰 1-3MB/s 30ba5a"
   - "荷兰 1-3MB/s 9521c2"
+  - "荷兰 <1MB/s e23b21"
+  - "荷兰 1-3MB/s 3930a7"
   - "荷兰 1-3MB/s 3653ec"
-  - "荷兰 <1MB/s 0b85c0"
   - "荷兰 1-3MB/s 24fc3c"
+  - "荷兰 <1MB/s 0b85c0"
   "url": "https://www.google.com/generate_204"
   "expected-status": "204"
   "interval": 120
@@ -772,17 +696,6 @@
   "lazy": true
   "max-failed-times": 2
   "hidden": true
-- "name": "自动切换 · 瑞典"
-  "type": "fallback"
-  "proxies":
-  - "瑞典 1-3MB/s fcb4e4"
-  "url": "https://www.google.com/generate_204"
-  "expected-status": "204"
-  "interval": 120
-  "timeout": 5000
-  "lazy": true
-  "max-failed-times": 2
-  "hidden": true
 - "name": "自动切换 · 芬兰"
   "type": "fallback"
   "proxies":
@@ -794,23 +707,12 @@
   "lazy": true
   "max-failed-times": 2
   "hidden": true
-- "name": "自动切换 · 意大利"
-  "type": "fallback"
-  "proxies":
-  - "意大利 1-3MB/s ce70e5"
-  "url": "https://www.google.com/generate_204"
-  "expected-status": "204"
-  "interval": 120
-  "timeout": 5000
-  "lazy": true
-  "max-failed-times": 2
-  "hidden": true
 - "name": "自动切换 · 罗马尼亚"
   "type": "fallback"
   "proxies":
   - "罗马尼亚 1-3MB/s 046224"
-  - "罗马尼亚 <1MB/s 880ce6"
   - "罗马尼亚 <1MB/s 2dabf2"
+  - "罗马尼亚 <1MB/s 880ce6"
   - "罗马尼亚 <1MB/s 076c6e"
   "url": "https://www.google.com/generate_204"
   "expected-status": "204"
@@ -834,7 +736,6 @@
   "type": "fallback"
   "proxies":
   - "爱沙尼亚 1-3MB/s 541566"
-  - "爱沙尼亚 1-3MB/s c5292e"
   "url": "https://www.google.com/generate_204"
   "expected-status": "204"
   "interval": 120
@@ -5249,13 +5150,13 @@
   "source": "https://github.com/lemonnova/free-clash-nodes/blob/main/rules/SOURCES.md"
   "license_file": "https://github.com/lemonnova/free-clash-nodes/blob/main/rules/LICENSE"
   "modification": "Added service policies, CN domains, local and GeoIP routing and UDP fallback guards. GPL-2.0, without warranty."
-  "modified_at": "2026-12-30T20:38:08.175717+00:00"
+  "modified_at": "2026-12-31T04:35:47.135684+00:00"
 "x-dsh-gemini":
   "version": 2
-  "stamp": "20261231-040501"
+  "stamp": "20261231-120501"
   "api":
-  - "\U0001F1F5\U0001F1F1 波兰 1-3MB/s 920038"
+  - "\U0001F1FA\U0001F1F8 美国 1-3MB/s 5c8385"
   "backup": []
   "added":
-  - "\U0001F1F5\U0001F1F1 波兰 1-3MB/s 920038"
-  "main_count": 59
+  - "\U0001F1FA\U0001F1F8 美国 1-3MB/s 5c8385"
+  "main_count": 55

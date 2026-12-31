@@ -1,0 +1,352 @@
+# Mirrored from https://github.com/awesome-vpn/awesome-vpn (branch master, path clash.yaml)
+# Sanitized by scripts/update.py: allow-lan=false, no external-controller.
+# Node definitions and proxy-groups are kept from the source.
+"port": 7890
+"socks-port": 7891
+"allow-lan": false
+"mode": "Rule"
+"log-level": "info"
+"proxies":
+- "name": "\U0001F1FA\U0001F1F8 United States [GH:SoliSpirit/v2ray-configs]"
+  "type": "vless"
+  "server": "47.253.226.114"
+  "port": 443
+  "uuid": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
+  "udp": true
+  "flow": "xtls-rprx-vision"
+  "tls": true
+  "servername": "www.cloudflare.com"
+  "reality-opts":
+    "public-key": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
+  "client-fingerprint": "chrome"
+- "name": "\U0001F1EC\U0001F1E7 United Kingdom [TG]"
+  "type": "vless"
+  "server": "82.148.230.250"
+  "port": 443
+  "uuid": "bc912911-ebd1-4df7-85aa-8173ff03637c"
+  "udp": true
+  "flow": "xtls-rprx-vision"
+  "tls": true
+  "servername": "www.apple.com"
+  "reality-opts":
+    "public-key": "sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg"
+    "short-id": "34d522eb873ccc55"
+  "client-fingerprint": "chrome"
+- "name": "\U0001F1FA\U0001F1F8 United States/Chicago [GH:SoliSpirit/v2ray-configs]"
+  "type": "vless"
+  "server": "195.211.98.43"
+  "port": 443
+  "uuid": "1b4b11d5-4c2d-4533-9a55-636757cdee94"
+  "udp": true
+  "flow": "xtls-rprx-vision"
+  "tls": true
+  "servername": "www.cloudflare.com"
+  "reality-opts":
+    "public-key": "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA"
+    "short-id": "9c56fddf237e8eaf"
+  "client-fingerprint": "chrome"
+- "name": "\U0001F1FA\U0001F1F8 United States/Los Angeles [GH:ripaojiedian/freenode]"
+  "type": "vless"
+  "server": "172.235.58.87"
+  "port": 443
+  "uuid": "6df7893d-5ea1-4f88-80ef-d95c7e19f319"
+  "udp": true
+  "tls": true
+  "servername": "itunes.apple.com"
+  "reality-opts":
+    "public-key": "sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg"
+    "short-id": "d9624900"
+  "client-fingerprint": "chrome"
+  "network": "ws"
+  "ws-opts":
+    "path": "/ws"
+    "headers":
+      "Host": "itunes.apple.com"
+- "name": "\U0001F1EB\U0001F1F7 France/Paris [TG]"
+  "type": "vless"
+  "server": "178.92.58.34"
+  "port": 52014
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "udp": true
+  "flow": "xtls-rprx-vision"
+  "tls": true
+  "servername": "cloudflare.com"
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+  "client-fingerprint": "firefox"
+- "name": "\U0001F1EB\U0001F1F7 France/Paris [TG] #2"
+  "type": "vless"
+  "server": "79.127.169.139"
+  "port": 52014
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "udp": true
+  "flow": "xtls-rprx-vision"
+  "tls": true
+  "servername": "cloudflare.com"
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+  "client-fingerprint": "chrome"
+- "name": "\U0001F1FA\U0001F1F8 United States/Los Angeles [GH:ripaojiedian/freenode] #2"
+  "type": "vless"
+  "server": "172.233.137.94"
+  "port": 443
+  "uuid": "12977668-4261-42cb-b781-46cfa7f91689"
+  "udp": true
+  "tls": true
+  "servername": "itunes.apple.com"
+  "reality-opts":
+    "public-key": "iAXj0LmuJ05ItYqh_TMhR8Neydo9yb1gP2LyPds1EBU"
+    "short-id": "9ff1b261"
+  "client-fingerprint": "chrome"
+  "network": "ws"
+  "ws-opts":
+    "path": "/ws"
+    "headers":
+      "Host": "itunes.apple.com"
+- "name": "\U0001F1FA\U0001F1F8 United States/San Francisco [TG]"
+  "type": "vless"
+  "server": "176.116.34.7"
+  "port": 52014
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "udp": true
+  "flow": "xtls-rprx-vision"
+  "tls": true
+  "servername": "cloudflare.com"
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+  "client-fingerprint": "firefox"
+- "name": "\U0001F1FA\U0001F1F8 United States/Washington [GH:MatinGhanbari/v2ray-conf]"
+  "type": "vless"
+  "server": "38.86.135.143"
+  "port": 52014
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "udp": true
+  "flow": "xtls-rprx-vision"
+  "tls": true
+  "servername": "cloudflare.com"
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+  "client-fingerprint": "random"
+- "name": "\U0001F1E9\U0001F1EA Germany/Frankfurt am Main [TG]"
+  "type": "vless"
+  "server": "64.204.147.52"
+  "port": 52014
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "udp": true
+  "flow": "xtls-rprx-vision"
+  "tls": true
+  "servername": "cloudflare.com"
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+  "client-fingerprint": "random"
+- "name": "\U0001F1E8\U0001F1E6 Canada/Montreal [TG]"
+  "type": "vless"
+  "server": "aws21-d83b.ir-learn.com"
+  "port": 443
+  "uuid": "f08dd7d5-13d4-4bfa-9796-248feb4d1796"
+  "udp": true
+  "tls": true
+  "servername": "aws21-d83b.ir-learn.com"
+  "network": "ws"
+  "ws-opts":
+    "path": "/Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2"
+    "headers":
+      "Host": "aws21-d83b.ir-learn.com"
+- "name": "\U0001F1FA\U0001F1F8 United States/Newark [TG]"
+  "type": "vless"
+  "server": "142.202.48.79"
+  "port": 52014
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "udp": true
+  "flow": "xtls-rprx-vision"
+  "tls": true
+  "servername": "cloudflare.com"
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+  "client-fingerprint": "random"
+- "name": "\U0001F1FA\U0001F1F8 United States/San Francisco [GH:ripaojiedian/freenode]"
+  "type": "vless"
+  "server": "104.17.182.135"
+  "port": 443
+  "uuid": "3ff2178b-ac5f-481c-b579-4552afc79399"
+  "udp": true
+  "tls": true
+  "servername": "firefly04.pages.dev"
+  "skip-cert-verify": true
+  "network": "ws"
+  "ws-opts":
+    "path": "/FireflyIsTrue"
+    "headers":
+      "Host": "firefly04.pages.dev"
+- "name": "\U0001F1FA\U0001F1F8 United States [GH:Surfboardv2ray/TGParse]"
+  "type": "hysteria2"
+  "server": "51.81.87.73"
+  "port": 2443
+  "password": "b652305a-0c63-4527-8cb3-0ea582076124"
+  "udp": true
+  "sni": "rs6.freeguard.org"
+- "name": "\U0001F1FA\U0001F1F8 United States/Staten Island [TG]"
+  "type": "ss"
+  "server": "198.98.53.130"
+  "port": 443
+  "password": "eDfN7SODQceIOmIAbtJJtK"
+  "cipher": "chacha20-ietf-poly1305"
+  "udp": true
+- "name": "\U0001F1F3\U0001F1F1 The Netherlands/Rozendaal [GH:SoliSpirit/v2ray-configs]"
+  "type": "ss"
+  "server": "109.201.152.181"
+  "port": 443
+  "password": "shadowsocks"
+  "cipher": "aes-128-cfb"
+  "udp": true
+- "name": "\U0001F1FA\U0001F1F8 United States/Phoenix [GH:MatinGhanbari/v2ray-conf]"
+  "type": "ss"
+  "server": "173.244.56.6"
+  "port": 443
+  "password": "shadowsocks"
+  "cipher": "aes-128-gcm"
+  "udp": true
+- "name": "\U0001F1F3\U0001F1F1 The Netherlands/Amsterdam [GH:ermaozi/get_subscribe]"
+  "type": "hysteria2"
+  "server": "172.235.164.147"
+  "port": 47751
+  "password": "kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU"
+  "udp": true
+  "sni": "api.push.apple.com"
+  "skip-cert-verify": true
+- "name": "\U0001F1F3\U0001F1F1 The Netherlands/Amsterdam [GH:ermaozi/get_subscribe] #2"
+  "type": "hysteria2"
+  "server": "172.233.38.94"
+  "port": 47751
+  "password": "kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU"
+  "udp": true
+  "sni": "api.push.apple.com"
+  "skip-cert-verify": true
+- "name": "\U0001F1EE\U0001F1EA Ireland/Dublin [TG]"
+  "type": "ss"
+  "server": "3.252.250.91"
+  "port": 443
+  "password": "baBXuW0Z8T38K2Hk7a8LV5kVNX2Shpgqo5mUFJ3bFa4="
+  "cipher": "2022-blake3-chacha20-poly1305"
+  "udp": true
+- "name": "\U0001F1EE\U0001F1EA Ireland/Dublin [GH:SoliSpirit/v2ray-configs]"
+  "type": "ss"
+  "server": "34.241.106.94"
+  "port": 443
+  "password": "X3BKGcxUgHYKThDsyocjD2kSDROVnl2/RH69/uzLH58="
+  "cipher": "2022-blake3-chacha20-poly1305"
+  "udp": true
+- "name": "\U0001F1EE\U0001F1EA Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #2"
+  "type": "ss"
+  "server": "54.76.32.111"
+  "port": 443
+  "password": "KtRD2LIwyIZlklcLECcDOoyyI7fD5yhjMfwjyBa7WRo="
+  "cipher": "2022-blake3-chacha20-poly1305"
+  "udp": true
+- "name": "\U0001F1EB\U0001F1F7 France/Paris [GH:SoliSpirit/v2ray-configs]"
+  "type": "ss"
+  "server": "51.44.165.15"
+  "port": 443
+  "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+  "cipher": "2022-blake3-chacha20-poly1305"
+  "udp": true
+- "name": "\U0001F1EE\U0001F1EA Ireland/Dublin [TG] #2"
+  "type": "ss"
+  "server": "34.245.63.105"
+  "port": 443
+  "password": "pdcY5xUeRbF7hKHtjqZFLrSrT6gNauY3th5y2xL2jIo="
+  "cipher": "2022-blake3-chacha20-poly1305"
+  "udp": true
+- "name": "\U0001F1E9\U0001F1EA Germany/Frankfurt am Main [GH:SoliSpirit/v2ray-configs]"
+  "type": "ss"
+  "server": "47.87.184.48"
+  "port": 443
+  "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+  "cipher": "2022-blake3-chacha20-poly1305"
+  "udp": true
+- "name": "\U0001F1EB\U0001F1F7 France/Paris [GH:SoliSpirit/v2ray-configs] #2"
+  "type": "ss"
+  "server": "15.237.50.148"
+  "port": 443
+  "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+  "cipher": "2022-blake3-chacha20-poly1305"
+  "udp": true
+"proxy-groups":
+- "name": "PROXY"
+  "type": "select"
+  "proxies":
+  - "Auto"
+  - "DIRECT"
+  - "\U0001F1FA\U0001F1F8 United States [GH:SoliSpirit/v2ray-configs]"
+  - "\U0001F1EC\U0001F1E7 United Kingdom [TG]"
+  - "\U0001F1FA\U0001F1F8 United States/Chicago [GH:SoliSpirit/v2ray-configs]"
+  - "\U0001F1FA\U0001F1F8 United States/Los Angeles [GH:ripaojiedian/freenode]"
+  - "\U0001F1EB\U0001F1F7 France/Paris [TG]"
+  - "\U0001F1EB\U0001F1F7 France/Paris [TG] #2"
+  - "\U0001F1FA\U0001F1F8 United States/Los Angeles [GH:ripaojiedian/freenode] #2"
+  - "\U0001F1FA\U0001F1F8 United States/San Francisco [TG]"
+  - "\U0001F1FA\U0001F1F8 United States/Washington [GH:MatinGhanbari/v2ray-conf]"
+  - "\U0001F1E9\U0001F1EA Germany/Frankfurt am Main [TG]"
+  - "\U0001F1E8\U0001F1E6 Canada/Montreal [TG]"
+  - "\U0001F1FA\U0001F1F8 United States/Newark [TG]"
+  - "\U0001F1FA\U0001F1F8 United States/San Francisco [GH:ripaojiedian/freenode]"
+  - "\U0001F1FA\U0001F1F8 United States [GH:Surfboardv2ray/TGParse]"
+  - "\U0001F1FA\U0001F1F8 United States/Staten Island [TG]"
+  - "\U0001F1F3\U0001F1F1 The Netherlands/Rozendaal [GH:SoliSpirit/v2ray-configs]"
+  - "\U0001F1FA\U0001F1F8 United States/Phoenix [GH:MatinGhanbari/v2ray-conf]"
+  - "\U0001F1F3\U0001F1F1 The Netherlands/Amsterdam [GH:ermaozi/get_subscribe]"
+  - "\U0001F1F3\U0001F1F1 The Netherlands/Amsterdam [GH:ermaozi/get_subscribe] #2"
+  - "\U0001F1EE\U0001F1EA Ireland/Dublin [TG]"
+  - "\U0001F1EE\U0001F1EA Ireland/Dublin [GH:SoliSpirit/v2ray-configs]"
+  - "\U0001F1EE\U0001F1EA Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #2"
+  - "\U0001F1EB\U0001F1F7 France/Paris [GH:SoliSpirit/v2ray-configs]"
+  - "\U0001F1EE\U0001F1EA Ireland/Dublin [TG] #2"
+  - "\U0001F1E9\U0001F1EA Germany/Frankfurt am Main [GH:SoliSpirit/v2ray-configs]"
+  - "\U0001F1EB\U0001F1F7 France/Paris [GH:SoliSpirit/v2ray-configs] #2"
+- "name": "Auto"
+  "type": "url-test"
+  "proxies":
+  - "\U0001F1FA\U0001F1F8 United States [GH:SoliSpirit/v2ray-configs]"
+  - "\U0001F1EC\U0001F1E7 United Kingdom [TG]"
+  - "\U0001F1FA\U0001F1F8 United States/Chicago [GH:SoliSpirit/v2ray-configs]"
+  - "\U0001F1FA\U0001F1F8 United States/Los Angeles [GH:ripaojiedian/freenode]"
+  - "\U0001F1EB\U0001F1F7 France/Paris [TG]"
+  - "\U0001F1EB\U0001F1F7 France/Paris [TG] #2"
+  - "\U0001F1FA\U0001F1F8 United States/Los Angeles [GH:ripaojiedian/freenode] #2"
+  - "\U0001F1FA\U0001F1F8 United States/San Francisco [TG]"
+  - "\U0001F1FA\U0001F1F8 United States/Washington [GH:MatinGhanbari/v2ray-conf]"
+  - "\U0001F1E9\U0001F1EA Germany/Frankfurt am Main [TG]"
+  - "\U0001F1E8\U0001F1E6 Canada/Montreal [TG]"
+  - "\U0001F1FA\U0001F1F8 United States/Newark [TG]"
+  - "\U0001F1FA\U0001F1F8 United States/San Francisco [GH:ripaojiedian/freenode]"
+  - "\U0001F1FA\U0001F1F8 United States [GH:Surfboardv2ray/TGParse]"
+  - "\U0001F1FA\U0001F1F8 United States/Staten Island [TG]"
+  - "\U0001F1F3\U0001F1F1 The Netherlands/Rozendaal [GH:SoliSpirit/v2ray-configs]"
+  - "\U0001F1FA\U0001F1F8 United States/Phoenix [GH:MatinGhanbari/v2ray-conf]"
+  - "\U0001F1F3\U0001F1F1 The Netherlands/Amsterdam [GH:ermaozi/get_subscribe]"
+  - "\U0001F1F3\U0001F1F1 The Netherlands/Amsterdam [GH:ermaozi/get_subscribe] #2"
+  - "\U0001F1EE\U0001F1EA Ireland/Dublin [TG]"
+  - "\U0001F1EE\U0001F1EA Ireland/Dublin [GH:SoliSpirit/v2ray-configs]"
+  - "\U0001F1EE\U0001F1EA Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #2"
+  - "\U0001F1EB\U0001F1F7 France/Paris [GH:SoliSpirit/v2ray-configs]"
+  - "\U0001F1EE\U0001F1EA Ireland/Dublin [TG] #2"
+  - "\U0001F1E9\U0001F1EA Germany/Frankfurt am Main [GH:SoliSpirit/v2ray-configs]"
+  - "\U0001F1EB\U0001F1F7 France/Paris [GH:SoliSpirit/v2ray-configs] #2"
+  "url": "https://www.google.com/generate_204"
+  "interval": 300
+  "tolerance": 50
+"rules":
+- "DOMAIN-SUFFIX,local,DIRECT"
+- "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve"
+- "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve"
+- "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve"
+- "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve"
+- "IP-CIDR,100.64.0.0/10,DIRECT,no-resolve"
+- "GEOIP,LAN,DIRECT,no-resolve"
+- "MATCH,PROXY"
