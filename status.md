@@ -1,10 +1,10 @@
 # 数据源检查状态
 
-最近检查时间为 **2026-12-31 22:31:53（北京时间）**。
+最近检查时间为 **2027-01-01 07:32:58（北京时间）**。
 
-结果：共 24 个来源，17 个通过检查，7 个跳过。主订阅并入 14 个来源，去重后共 **14606** 个节点。
+结果：共 24 个来源，18 个通过检查，6 个跳过。主订阅并入 15 个来源，去重后共 **11924** 个节点。
 
-结构检查时剔除：无效 1、占位 2、非公网 51、重复 251 条。
+结构检查时剔除：无效 1、占位 2、非公网 51、重复 273 条。
 
 > 这里只检查订阅能否下载、YAML 是否有效、节点数量是否合理，**没有做真实连通性测试，也不代表节点安全或可用**。
 
@@ -12,25 +12,25 @@
 
 | 来源 | 状态 | 节点数 | 并入主订阅 | 源最近提交（北京时间） | 说明 |
 |---|---:|---:|---:|---|---|
-| [danmaifu/mianfeijiedian](https://github.com/danmaifu/mianfeijiedian) | ✅ 有效 | 2923 | ✅ 2923 | 2026-12-31 17:08 | 每日更新；文件名带日期 |
-| [yy1588133/proxy-pool](https://github.com/yy1588133/proxy-pool) | ✅ 有效 | 794 | ✅ 790 | 2026-12-31 14:45 | 每 6 小时更新；自带策略组 |
-| [mfuu/FreeProxies](https://github.com/mfuu/FreeProxies) | ⏭️ YAML 无效 | — | — | 2026-12-31 20:48 | YAML 解析失败：expected ',' or '}', but got '<scalar>'（第 85 行，第 17 列） |
-| [looomix/Node-Configs](https://github.com/looomix/Node-Configs) | ✅ 有效 | 8991 | ✅ 8981 | 2026-12-31 13:58 | 每 12 小时更新；Mihomo 配置 |
+| [danmaifu/mianfeijiedian](https://github.com/danmaifu/mianfeijiedian) | ✅ 有效 | 3108 | ✅ 3108 | 2027-01-01 02:40 | 每日更新；文件名带日期 |
+| [yy1588133/proxy-pool](https://github.com/yy1588133/proxy-pool) | ✅ 有效 | 764 | ✅ 761 | 2027-01-01 03:58 | 每 6 小时更新；自带策略组 |
+| [mfuu/FreeProxies](https://github.com/mfuu/FreeProxies) | ⏭️ YAML 无效 | — | — | 2027-01-01 04:19 | YAML 解析失败：expected ',' or '}', but got '<scalar>'（第 85 行，第 17 列） |
+| [looomix/Node-Configs](https://github.com/looomix/Node-Configs) | ✅ 有效 | 6292 | ✅ 6278 | 2027-01-01 03:44 | 每 12 小时更新；Mihomo 配置 |
 | [Ruk1ng001/freeSub](https://github.com/Ruk1ng001/freeSub) | ✅ 有效 | 436 | ✅ 140 | 2026-12-31 12:05 | 作者称实测筛选；更新频繁 |
-| [free-nodes/clashfree](https://github.com/free-nodes/clashfree) | ⏭️ 占位节点 | — | — | 2026-12-31 00:31 | 只有占位节点（1 个，RFC 5737 测试地址） |
-| [passionsu-su/free-nodes](https://github.com/passionsu-su/free-nodes) | ✅ 有效 | 507 | ✅ 102 | 2026-12-31 14:10 | 带测速结果的聚合节点 |
+| [free-nodes/clashfree](https://github.com/free-nodes/clashfree) | ⏭️ 占位节点 | — | — | 2027-01-01 00:45 | 只有占位节点（1 个，RFC 5737 测试地址） |
+| [passionsu-su/free-nodes](https://github.com/passionsu-su/free-nodes) | ✅ 有效 | 501 | ✅ 79 | 2027-01-01 00:23 | 带测速结果的聚合节点 |
 | [clashv2ray-hub/clashfree](https://github.com/clashv2ray-hub/clashfree) | ⏭️ 空文件 | — | — | 2026-06-03 12:27 | 源文件为空（0 字节） |
-| [haiwanai/free-nodes](https://github.com/haiwanai/free-nodes) | ✅ 有效 | 115 | ✅ 7 | 2026-12-31 17:30 | 轻量订阅，带自动选择 |
-| [zhuhaiuk/free-nodes](https://github.com/zhuhaiuk/free-nodes) | ✅ 有效 | 32 | ✅ 25 | 2026-12-31 18:38 | 单源版默认直连，需手动选择出口 |
-| [kooker/FreeSubsCheck](https://github.com/kooker/FreeSubsCheck) | ⏭️ 节点过少 | — | — | 2026-12-31 22:01 | 有效节点仅 11 个（少于阈值 20） |
-| [shaoyouvip/free](https://github.com/shaoyouvip/free) | ✅ 有效 | 6 | ✅ 4 | 2026-12-31 20:21 | 小型订阅，至少 5 个节点，单源版依赖外部规则集 |
-| [wzmwayne/proxy-node](https://github.com/wzmwayne/proxy-node) | ✅ 有效 | 4389 | ✅ 1544 | 2026-12-31 13:27 | 多源聚合，排除本机回环地址的说明条目 |
-| [chengaopan/AutoMergePublicNodes](https://github.com/chengaopan/AutoMergePublicNodes) | ✅ 有效 | 149 | ✅ 5 | 2026-12-31 14:46 | 每日自动合并公开节点 |
-| [snakem982/proxypool](https://github.com/snakem982/proxypool) | ✅ 有效 | 63 | ✅ 13 | 2026-12-30 22:15 | 每 3 小时更新；Mihomo 配置 |
-| [xyfqzy/free-nodes](https://github.com/xyfqzy/free-nodes) | ⏭️ 节点过少 | — | — | 2026-12-31 09:03 | 有效节点仅 3 个（少于阈值 20） |
-| [lemonnova/free-clash-nodes](https://github.com/lemonnova/free-clash-nodes) | ✅ 有效 | 71 | ✅ 52 | 2026-12-31 21:43 | 每日实测；亚洲优先 |
-| [sunmiao4458/free-proxy-airport](https://github.com/sunmiao4458/free-proxy-airport) | ✅ 有效 | 58 | ✅ 5 | 2026-12-31 15:02 | 自动更新；Clash 订阅 |
-| [awesome-vpn/awesome-vpn](https://github.com/awesome-vpn/awesome-vpn) | ✅ 有效 | 26 | ✅ 15 | 2026-12-31 12:31 | 每日聚合 |
+| [haiwanai/free-nodes](https://github.com/haiwanai/free-nodes) | ✅ 有效 | 122 | ✅ 10 | 2027-01-01 00:05 | 轻量订阅，带自动选择 |
+| [zhuhaiuk/free-nodes](https://github.com/zhuhaiuk/free-nodes) | ✅ 有效 | 29 | ✅ 7 | 2027-01-01 02:37 | 单源版默认直连，需手动选择出口 |
+| [kooker/FreeSubsCheck](https://github.com/kooker/FreeSubsCheck) | ✅ 有效 | 95 | ✅ 74 | 2027-01-01 06:00 | Mihomo 配置，单源版依赖外部规则集 |
+| [shaoyouvip/free](https://github.com/shaoyouvip/free) | ✅ 有效 | 101 | ✅ 54 | 2027-01-01 06:22 | 小型订阅，至少 5 个节点，单源版依赖外部规则集 |
+| [wzmwayne/proxy-node](https://github.com/wzmwayne/proxy-node) | ✅ 有效 | 4345 | ✅ 1330 | 2027-01-01 00:11 | 多源聚合，排除本机回环地址的说明条目 |
+| [chengaopan/AutoMergePublicNodes](https://github.com/chengaopan/AutoMergePublicNodes) | ✅ 有效 | 152 | ✅ 5 | 2027-01-01 01:19 | 每日自动合并公开节点 |
+| [snakem982/proxypool](https://github.com/snakem982/proxypool) | ✅ 有效 | 63 | ✅ 5 | 2026-12-30 22:15 | 每 3 小时更新；Mihomo 配置 |
+| [xyfqzy/free-nodes](https://github.com/xyfqzy/free-nodes) | ⏭️ 节点过少 | — | — | 2027-01-01 01:54 | 有效节点仅 11 个（少于阈值 20） |
+| [lemonnova/free-clash-nodes](https://github.com/lemonnova/free-clash-nodes) | ✅ 有效 | 72 | ✅ 53 | 2027-01-01 04:50 | 每日实测；亚洲优先 |
+| [sunmiao4458/free-proxy-airport](https://github.com/sunmiao4458/free-proxy-airport) | ✅ 有效 | 56 | ✅ 3 | 2027-01-01 05:43 | 自动更新；Clash 订阅 |
+| [awesome-vpn/awesome-vpn](https://github.com/awesome-vpn/awesome-vpn) | ✅ 有效 | 26 | ✅ 17 | 2026-12-31 12:31 | 每日聚合 |
 
 ## 其他 GitHub 来源
 
@@ -39,7 +39,7 @@
 | [Barabama/FreeNodes](https://github.com/Barabama/FreeNodes) | ✅ 有效 | 5411 | 2026-12-31 19:53 | 多源爬虫聚合 |
 | [free18/v2ray](https://github.com/free18/v2ray) | ⏭️ 节点过少 | — | 2026-12-21 01:21 | 有效节点仅 4 个（少于阈值 20） |
 | [ermaozi/get_subscribe](https://github.com/ermaozi/get_subscribe) | ✅ 有效 | 515 | 2026-12-31 20:12 | 每日更新 |
-| [anaer/Sub](https://github.com/anaer/Sub) | ✅ 有效 | 1890 | 2026-12-31 01:28 | Clash 订阅 |
+| [anaer/Sub](https://github.com/anaer/Sub) | ✅ 有效 | 1858 | 2027-01-01 01:44 | Clash 订阅 |
 | [nodesfree/nodesfree.github.io](https://github.com/nodesfree/nodesfree.github.io) | ⏭️ 空文件 | — | — | 源文件为空（0 字节） |
 
 ## 如何使用这些文件
