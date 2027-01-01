@@ -2,781 +2,182 @@
 # Sanitized by scripts/update.py: allow-lan=false, no external-controller.
 # Node definitions and proxy-groups are kept from the source.
 "proxies":
-- "client-fingerprint": "chrome"
-  "name": "\U0001F1E9\U0001F1EADE_1|3.8MB/s"
-  "network": "xhttp"
-  "port": 8443
-  "server": "84.21.189.167"
-  "tls": true
-  "type": "vless"
-  "udp": true
-  "uuid": "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
-  "xhttp-opts":
-    "mode": "packet-up"
-    "path": "/connect"
-  "servername": "de3.relaysurf.icu"
-- "encryption": "mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM"
-  "http-opts":
-    "headers":
-      "Host":
-      - "tgju.org"
-    "method": "GET"
-    "path":
-    - "/api/v1/stream"
-  "name": "\U0001F1E9\U0001F1EADE_2|1.9MB/s"
-  "network": "http"
-  "port": 80
-  "server": "grs2.camellora1.ir"
-  "tls": false
-  "type": "vless"
-  "udp": true
-  "uuid": "f45a9021-3ce4-419b-9c43-c1f1703ee168"
-- "encryption": "mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM"
-  "http-opts":
-    "headers":
-      "Host":
-      - "tgju.org"
-    "method": "GET"
-    "path":
-    - "/api/v1/stream"
-  "name": "\U0001F1E9\U0001F1EADE_3|2.1MB/s"
-  "network": "http"
-  "port": 80
-  "server": "grs3.camellora1.ir"
-  "tls": false
-  "type": "vless"
-  "udp": true
-  "uuid": "f45a9021-3ce4-419b-9c43-c1f1703ee168"
-- "client-fingerprint": "chrome"
-  "name": "\U0001F1F3\U0001F1F1NL_1|1.1MB/s"
+- "alpn":
+  - "h3"
+  "client-fingerprint": "chrome"
+  "name": "\U0001F1EC\U0001F1E7GB_1|1.6MB/s"
   "network": "xhttp"
   "port": 443
-  "reality-opts":
-    "public-key": "7eBcYafWQgihIs2N94IwsLESV3GKZvS-ODPduBx5mAM"
-    "short-id": "b89bbfb5ea84da89"
-  "server": "50.7.41.78"
+  "server": "18.239.83.65"
   "tls": true
   "type": "vless"
   "udp": true
-  "uuid": "b8268b48-dc57-44b7-9c27-c1baa65329af"
+  "uuid": "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
   "xhttp-opts":
-    "host": "cloudflarestatus.com"
-    "path": "/account/verify"
-  "servername": "cloudflarestatus.com"
-- "alpn":
-  - "h3"
-  "auth-str": "dongtaiwang.com"
-  "auth_str": "dongtaiwang.com"
-  "down": 20
-  "name": "\U0001F1FA\U0001F1F8US_1|1.2MB/s"
-  "port": 35678
-  "protocol": "udp"
-  "server": "204.202.24.21"
+    "host": "uk.marzex-special.sbs"
+    "mode": "packet-up"
+    "path": "/"
+  "servername": "uk.marzex-special.sbs"
+- "auth": "9180a5d0c6d210deafd3"
+  "name": "\U0001F1FA\U0001F1F8US_1|2.8MB/s"
+  "obfs": "salamander"
+  "obfs-password": "f8ceea3b22c936043d4e"
+  "password": "9180a5d0c6d210deafd3"
+  "port": 8444
+  "server": "198.44.19.125"
   "skip-cert-verify": true
-  "type": "hysteria"
+  "sni": "198-44-19-125.sslip.io"
+  "type": "hysteria2"
   "udp": true
-  "up": 20
-- "alpn":
-  - "h3"
-  "auth-str": "dongtaiwang.com"
-  "auth_str": "dongtaiwang.com"
-  "down": 55
-  "name": "\U0001F1FA\U0001F1F8US_2|1.1MB/s"
-  "port": 25672
-  "protocol": "udp"
-  "server": "137.175.82.41"
-  "skip-cert-verify": true
-  "type": "hysteria"
-  "udp": true
-  "up": 11
 - "client-fingerprint": "chrome"
   "encryption": "none"
   "flow": "xtls-rprx-vision"
-  "name": "\U0001F1F5\U0001F1F1PL_1|1.4MB/s"
+  "name": "\U0001F1F3\U0001F1F4NO_1|1.9MB/s"
   "network": "tcp"
-  "port": 443
+  "port": 52014
   "reality-opts":
-    "public-key": "HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM"
-    "short-id": "db6c5ea1b87e1f59"
-  "server": "plcdn-a2.msemse.ru"
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+  "server": "84.75.165.25"
   "tls": true
   "type": "vless"
   "udp": true
-  "uuid": "06285b43-b428-4512-9e49-715154406d4a"
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
   "xudp": true
   "packet-encoding": "xudp"
-  "servername": "usher.ttvnw.net"
-- "alpn":
-  - "h3"
-  "auth-str": "dongtaiwang.com"
-  "down": "55 Mbps"
-  "name": "\U0001F1EB\U0001F1F7FR_1|1.4MB/s"
-  "port": 33221
-  "protocol": "udp"
-  "server": "62.210.70.191"
-  "skip-cert-verify": true
-  "sni": "bing.com"
-  "type": "hysteria"
-  "up": "11 Mbps"
-  "udp": true
-- "encryption": "mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM"
-  "http-opts":
-    "headers":
-      "Host":
-      - "tgju.org"
-    "method": "GET"
-    "path":
-    - "/api/v1/stream"
-  "name": "\U0001F1E9\U0001F1EADE_4|1.9MB/s"
-  "network": "http"
-  "packet-encoding": "none"
-  "port": 80
-  "server": "grs2.camellora1.ir"
-  "tls": false
-  "type": "vless"
-  "udp": true
-  "uuid": "f45a9021-3ce4-419b-9c43-c1f1703ee168"
-  "servername": "grs2.camellora1.ir"
-- "name": "\U0001F1EC\U0001F1E7GB_1|1.7MB/s"
-  "port": 8443
-  "server": "77.221.136.60"
-  "skip-cert-verify": true
+  "servername": "cloudflare.com"
+- "alterId": "0"
+  "cipher": "auto"
+  "name": "\U0001F1F3\U0001F1F1NL_1|1.7MB/s"
+  "network": "tcp"
+  "port": 11371
+  "server": "82.23.165.33"
+  "skip-cert-verify": false
   "tls": true
-  "type": "http"
+  "type": "vmess"
   "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_3|2.5MB/s"
-  "password": "null"
-  "port": 9002
-  "server": "138.199.35.210"
-  "skip-cert-verify": true
+  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+  "xudp": true
+  "packet-encoding": "xudp"
+  "servername": "xmfhlpy.com"
+- "alterId": "0"
+  "cipher": "auto"
+  "name": "\U0001F1EA\U0001F1F8ES_1|1.6MB/s"
+  "network": "tcp"
+  "port": 1270
+  "server": "151.247.78.17"
+  "skip-cert-verify": false
   "tls": true
-  "type": "http"
+  "type": "vmess"
   "udp": true
-  "username": "null"
-- "name": "\U0001F1E8\U0001F1E6CA_1|1.1MB/s|P002-260618"
-  "port": 9443
-  "server": "181.215.52.6"
-  "skip-cert-verify": true
-  "sub_tag": "P002-260618"
+  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+  "xudp": true
+  "packet-encoding": "xudp"
+  "servername": "xmfhlpy.com"
+- "alterId": "0"
+  "cipher": "auto"
+  "name": "\U0001F1E7\U0001F1ECBG_1|1.1MB/s"
+  "network": "tcp"
+  "port": 1270
+  "server": "82.22.99.17"
+  "skip-cert-verify": false
   "tls": true
-  "type": "http"
+  "type": "vmess"
   "udp": true
-  "x-toolall-mihomo": true
-- "name": "\U0001F1F8\U0001F1ECSG_1|1.8MB/s"
+  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+  "xudp": true
+  "packet-encoding": "xudp"
+  "servername": "xmfhlpy.com"
+- "alterId": "0"
+  "cipher": "auto"
+  "name": "\U0001F1F3\U0001F1F1NL_2|2.2MB/s"
+  "network": "tcp"
+  "port": 11371
+  "server": "95.155.131.132"
+  "skip-cert-verify": false
+  "tls": true
+  "type": "vmess"
+  "udp": true
+  "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+  "xudp": true
+  "packet-encoding": "xudp"
+  "servername": "xmfhlpy.com"
+- "name": "\U0001F1FA\U0001F1F8US_2|1.1MB/s"
   "port": 443
-  "server": "154.26.139.14"
+  "server": "45.33.55.200"
   "skip-cert-verify": true
   "tls": true
   "type": "http"
   "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_4|1.8MB/s"
-  "password": "null"
-  "port": 9002
-  "server": "138.199.35.205"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-- "name": "\U0001F1FA\U0001F1F8US_5|2.3MB/s|R002-260618"
-  "port": 9002
-  "server": "138.199.35.198"
-  "skip-cert-verify": true
-  "sni": "138.199.35.198"
-  "sub_tag": "R002-260618"
-  "tls": true
-  "type": "http"
-  "udp": true
-  "x-toolall-mihomo": true
-- "name": "\U0001F1EC\U0001F1F7GR_1|1.0MB/s"
-  "port": 443
-  "server": "149.22.85.65"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "x-toolall-mihomo": true
-- "name": "\U0001F1E9\U0001F1EADE_5|3.6MB/s"
-  "port": 9002
-  "server": "158.173.154.2"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1E9\U0001F1EADE_6|3.5MB/s"
-  "port": 9002
-  "server": "158.173.154.3"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1E9\U0001F1EADE_7|3.5MB/s"
-  "port": 9002
-  "server": "158.173.154.4"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1E9\U0001F1EADE_8|3.7MB/s"
-  "port": 9002
-  "server": "158.173.154.5"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F3\U0001F1F1NL_2|2.8MB/s"
-  "password": "null"
-  "port": 443
-  "server": "103.97.88.154"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-- "name": "\U0001F1F3\U0001F1F1NL_3|2.8MB/s"
-  "port": 9002
-  "server": "84.17.47.124"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F3\U0001F1F1NL_4|1.5MB/s"
-  "port": 9002
-  "server": "84.17.47.123"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F3\U0001F1F1NL_5|2.5MB/s"
-  "port": 9002
-  "server": "84.17.47.125"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F3\U0001F1F1NL_6|4.1MB/s"
-  "password": "null"
-  "port": 9002
-  "server": "84.17.47.123"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-- "name": "\U0001F1F3\U0001F1F1NL_7|2.6MB/s"
-  "password": "null"
-  "port": 9002
-  "server": "84.17.47.150"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-- "name": "\U0001F1F3\U0001F1F1NL_8|4.2MB/s"
-  "port": 9002
-  "server": "84.17.47.147"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F3\U0001F1F1NL_9|3.4MB/s"
-  "port": 9002
-  "server": "84.17.47.126"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F7\U0001F1F4RO_1|1.0MB/s"
-  "password": "null"
-  "port": 9002
-  "server": "193.176.84.26"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-- "name": "\U0001F1F7\U0001F1F4RO_2|2.9MB/s"
-  "port": 9002
-  "server": "193.176.84.16"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F7\U0001F1F4RO_3|1.2MB/s"
-  "password": "null"
-  "port": 9002
-  "server": "193.176.84.27"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-- "name": "\U0001F1F7\U0001F1F4RO_4|1019KB/s"
-  "port": 9002
-  "server": "193.176.84.26"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F7\U0001F1F4RO_5|3.2MB/s"
-  "password": "None"
-  "port": 9002
-  "server": "193.176.84.31"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F7\U0001F1F4RO_6|1.1MB/s"
-  "port": 9002
-  "server": "193.176.84.30"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F7\U0001F1F4RO_7|1.2MB/s"
-  "password": "None"
-  "port": 9002
-  "server": "193.176.84.37"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F7\U0001F1F4RO_8|3.1MB/s"
-  "password": "None"
-  "port": 9002
-  "server": "193.176.84.34"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F7\U0001F1F4RO_9|2.6MB/s"
-  "password": "None"
-  "port": 9002
-  "server": "193.176.84.20"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F7\U0001F1F4RO_10|2.8MB/s"
-  "password": "None"
-  "port": 9002
-  "server": "193.176.84.22"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F7\U0001F1F4RO_11|1.2MB/s"
-  "password": "None"
-  "port": 9002
-  "server": "193.176.84.40"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F8\U0001F1ECSG_2|1.6MB/s"
-  "port": 443
-  "server": "154.26.138.241"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F8\U0001F1ECSG_3|1.6MB/s"
-  "port": 443
-  "server": "154.26.138.236"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F8\U0001F1ECSG_4|1.4MB/s"
-  "port": 443
-  "server": "154.26.138.233"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_6|2.9MB/s"
-  "password": "None"
-  "port": 9002
-  "server": "138.199.35.202"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_7|3.3MB/s"
-  "port": 9002
-  "server": "138.199.35.203"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_8|2.4MB/s"
-  "password": "null"
-  "port": 9002
-  "server": "138.199.35.211"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-- "name": "\U0001F1FA\U0001F1F8US_9|3.1MB/s"
-  "password": "None"
-  "port": 9002
-  "server": "138.199.35.207"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_10|2.1MB/s"
-  "port": 9002
-  "server": "138.199.35.205"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_11|3.5MB/s"
-  "password": "None"
-  "port": 9002
-  "server": "138.199.35.216"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-- "name": "\U0001F1FA\U0001F1F8US_12|2.1MB/s"
-  "password": "null"
-  "port": 9002
-  "server": "138.199.35.216"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-- "name": "\U0001F1FA\U0001F1F8US_13|1.9MB/s"
-  "password": "None"
-  "port": 9002
-  "server": "138.199.35.199"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_14|1.7MB/s"
-  "password": "None"
-  "port": 9002
-  "server": "138.199.35.214"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_15|3.1MB/s"
-  "port": 9002
-  "server": "138.199.35.217"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_16|1.3MB/s"
-  "port": 9002
-  "server": "138.199.35.220"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_17|1.8MB/s"
-  "port": 9002
-  "server": "138.199.35.209"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_18|1018KB/s"
-  "port": 9002
-  "server": "138.199.35.200"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_19|1.5MB/s"
-  "port": 9002
-  "server": "138.199.35.195"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_20|2.9MB/s"
-  "password": "null"
-  "port": 9002
-  "server": "138.199.35.195"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-- "name": "\U0001F1FA\U0001F1F8US_21|1.8MB/s"
-  "password": "null"
-  "port": 9002
-  "server": "138.199.35.215"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-- "name": "\U0001F1FA\U0001F1F8US_22|2.4MB/s"
-  "port": 9002
-  "server": "138.199.35.210"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-- "alpn":
-  - "h3"
-  "auth-str": "dongtaiwang.com"
-  "down": "55"
-  "name": "\U0001F1FA\U0001F1F8US_23|1.2MB/s"
-  "password": "dongtaiwang.com"
-  "port": 25673
-  "server": "137.175.82.44"
-  "servername": "bing.com"
-  "skip-cert-verify": true
-  "sni": "bing.com"
-  "type": "hysteria"
-  "up": "11"
-  "x-toolall-mihomo": true
-  "udp": true
-- "alpn":
-  - "h3"
-  "auth-str": "dongtaiwang.com"
-  "down": "55"
-  "name": "\U0001F1FA\U0001F1F8US_24|1.5MB/s"
-  "password": "dongtaiwang.com"
-  "port": 25671
-  "server": "137.175.82.42"
-  "servername": "bing.com"
-  "skip-cert-verify": true
-  "sni": "bing.com"
-  "type": "hysteria"
-  "up": "11"
-  "x-toolall-mihomo": true
-  "udp": true
-- "alpn":
-  - "h3"
-  "auth-str": "dongtaiwang.com"
-  "down": "100"
-  "name": "\U0001F1FA\U0001F1F8US_25|1.2MB/s"
-  "port": 35678
-  "protocol": "udp"
-  "server": "204.202.24.20"
-  "skip-cert-verify": true
-  "type": "hysteria"
-  "up": "100"
-  "x-toolall-mihomo": true
-  "udp": true
-- "alpn":
-  - "h3"
-  "auth-str": "dongtaiwang.com"
-  "down": "100"
-  "name": "\U0001F1FA\U0001F1F8US_26|1.1MB/s"
-  "password": "dongtaiwang.com"
-  "port": 35678
-  "server": "204.202.24.20"
-  "servername": "www.bing.com"
-  "skip-cert-verify": true
-  "sni": "www.bing.com"
-  "type": "hysteria"
-  "up": "100"
-  "x-toolall-mihomo": true
-  "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_27|3.3MB/s|R002-260618"
-  "port": 9002
-  "server": "138.199.35.201"
-  "skip-cert-verify": true
-  "sub_tag": "R002-260618"
-  "tls": true
-  "type": "http"
-  "udp": true
-  "x-toolall-mihomo": true
-- "name": "\U0001F1FA\U0001F1F8US_28|2.6MB/s|R002-260618"
-  "port": 9002
-  "server": "138.199.35.215"
-  "skip-cert-verify": true
-  "sni": "138.199.35.215"
-  "sub_tag": "R002-260618"
-  "tls": true
-  "type": "http"
-  "udp": true
-  "x-toolall-mihomo": true
-- "name": "\U0001F1FA\U0001F1F8US_29|2.3MB/s|P002-260618"
-  "password": "null"
-  "port": 9002
-  "server": "138.199.35.204"
-  "skip-cert-verify": true
-  "sub_tag": "P002-260618"
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-  "x-toolall-mihomo": true
-- "name": "\U0001F1FA\U0001F1F8US_30|2.0MB/s|R002-260618"
-  "password": "null"
-  "port": 9002
-  "server": "138.199.35.199"
-  "skip-cert-verify": true
-  "sub_tag": "R002-260618"
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-  "x-toolall-mihomo": true
-- "name": "\U0001F1FA\U0001F1F8US_31|3.6MB/s|R002-260618"
-  "password": "null"
-  "port": 9002
-  "server": "138.199.35.197"
-  "skip-cert-verify": true
-  "sni": "138.199.35.197"
-  "sub_tag": "R002-260618"
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": "null"
-  "x-toolall-mihomo": true
-- "name": "\U0001F1FA\U0001F1F8US_32|1.2MB/s|R002-260618"
-  "port": 9002
-  "server": "138.199.35.195"
-  "skip-cert-verify": true
-  "sni": "138.199.35.195"
-  "sub_tag": "R002-260618"
-  "tls": true
-  "type": "http"
-  "udp": true
-  "x-toolall-mihomo": true
-- "name": "\U0001F1F3\U0001F1F1NL_10|3.4MB/s"
-  "port": 443
-  "server": "51.15.24.45"
-  "skip-cert-verify": true
-  "sni": "51.15.24.45"
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F3\U0001F1F1NL_11|1.8MB/s"
-  "password": ""
-  "port": 443
-  "server": "149.36.51.129"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
-  "username": ""
-  "x-toolall-mihomo": true
-- "name": "\U0001F1FA\U0001F1F8US_33|1.4MB/s"
-  "password": ""
+- "name": "\U0001F1FA\U0001F1F8US_3|2.3MB/s"
   "port": 443
   "server": "149.88.21.129"
   "skip-cert-verify": true
   "tls": true
   "type": "http"
   "udp": true
-  "username": ""
   "x-toolall-mihomo": true
-- "name": "\U0001F1FA\U0001F1F8US_34|2.0MB/s"
-  "password": "75bPoRcB"
-  "port": 62000
-  "server": "216.132.114.27"
-  "type": "socks5"
-  "username": "JzufiJ62"
-  "udp": true
-- "name": "\U0001F1EA\U0001F1E8EC_1|2.2MB/s"
-  "password": ""
-  "port": 9443
-  "server": "38.165.231.71"
-  "skip-cert-verify": true
+- "name": "\U0001F1FA\U0001F1F8US_4|2.9MB/s"
+  "password": "1b609740-eec2-11ef-8543-f23c93136cb3"
+  "port": 5443
+  "server": "9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com"
+  "sni": "9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com"
   "tls": true
   "type": "http"
-  "udp": true
-  "username": ""
-  "x-toolall-mihomo": true
-- "name": "\U0001F1EF\U0001F1F5JP_1|2.4MB/s"
-  "password": "EGJDy5Kg"
-  "port": 42000
-  "server": "103.248.150.66"
-  "type": "socks5"
-  "username": "paZFN3JA"
+  "username": "1b609740-eec2-11ef-8543-f23c93136cb3"
   "udp": true
 - "alpn":
   - "h3"
-  "auth-str": "dongtaiwang.com"
-  "down": "55"
-  "name": "\U0001F1EB\U0001F1F7FR_2|1.2MB/s"
-  "port": 33221
-  "protocol": "udp"
-  "server": "62.210.70.191"
-  "skip-cert-verify": true
-  "type": "hysteria"
-  "up": "11"
-  "x-toolall-mihomo": true
+  "client-fingerprint": "chrome"
+  "name": "\U0001F1EC\U0001F1E7GB_2|1.9MB/s"
+  "network": "xhttp"
+  "port": 443
+  "server": "18.239.83.34"
+  "tls": true
+  "type": "vless"
   "udp": true
-- "name": "\U0001F1F8\U0001F1ECSG_5|2.8MB/s"
-  "password": ""
-  "port": 9443
-  "server": "149.88.99.209"
+  "uuid": "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+  "xhttp-opts":
+    "host": "uk.marzex-special.sbs"
+    "mode": "packet-up"
+    "path": "/"
+  "xudp": true
+  "packet-encoding": "xudp"
+  "servername": "uk.marzex-special.sbs"
+- "name": "\U0001F1E9\U0001F1EADE_1|1.5MB/s"
+  "port": 9002
+  "server": "158.173.154.2"
   "skip-cert-verify": true
   "tls": true
   "type": "http"
   "udp": true
-  "username": ""
-  "x-toolall-mihomo": true
-- "name": "\U0001F1EF\U0001F1F5JP_2|1.3MB/s"
+- "name": "\U0001F1F9\U0001F1FCTW_1|2.1MB/s"
+  "password": "exaxgqkKkd0TAMrCxeonWg=="
+  "port": 1443
+  "server": "twmoon1-cdn-route.couldflare-cdn.com"
+  "skip-cert-verify": false
+  "sni": "twmoon1-cdn-route.couldflare-cdn.com"
+  "tls": true
+  "type": "http"
+  "username": "mrwdfNTD8M79LCukCieldrqZWqs="
+  "udp": true
+- "name": "\U0001F1E8\U0001F1FFCZ_1|1.0MB/s"
   "password": ""
   "port": 443
-  "server": "fan.571589.xyz"
+  "server": "185.216.35.66"
   "skip-cert-verify": true
-  "sni": "fan.571589.xyz"
   "tls": true
   "type": "http"
   "udp": true
   "username": ""
   "x-toolall-mihomo": true
-- "name": "\U0001F1F9\U0001F1EDTH_1|2.0MB/s"
-  "password": "VAwyJQX0iKMJiyCw5UVK9wGH"
-  "port": 42000
-  "server": "103.14.164.30"
-  "type": "socks5"
-  "username": "route164JIa2CBPxfy"
-  "udp": true
-- "alpn":
-  - "h3"
-  "auth-str": "dongtaiwang.com"
-  "down": "55"
-  "name": "\U0001F1EB\U0001F1F7FR_3|1.1MB/s"
-  "password": "dongtaiwang.com"
-  "port": 33221
-  "server": "62.210.70.191"
-  "servername": "bing.com"
-  "skip-cert-verify": true
-  "sni": "bing.com"
-  "type": "hysteria"
-  "up": "11"
-  "x-toolall-mihomo": true
-  "udp": true
-- "name": "\U0001F1EE\U0001F1E9ID_1|1003KB/s"
-  "password": "KzL82W3E"
-  "port": 62000
-  "server": "198.87.102.86"
-  "type": "socks5"
-  "username": "Q7rN4d2S"
-  "udp": true
-- "name": "\U0001F1F9\U0001F1EDTH_2|3.2MB/s"
-  "password": "VAwyJQX0iKMJiyCw5UVK9wGH"
-  "port": 42000
-  "server": "103.14.164.202"
-  "type": "socks5"
-  "username": "route164JIa2CBPxfy"
-  "udp": true
 - "alpn":
   - "h3"
   "auth_str": "dongtaiwang.com"
   "down": "55"
-  "name": "\U0001F1FA\U0001F1F8US_35|1.4MB/s"
+  "name": "\U0001F1FA\U0001F1F8US_5|1017KB/s"
   "obfs": ""
-  "port": 25673
+  "port": 25671
   "protocol": ""
   "server": "137.175.82.41"
   "skip-cert-verify": true
@@ -787,216 +188,187 @@
   "auth-str": "dongtaiwang.com"
 - "alpn":
   - "h3"
-  "auth-str": "dongtaiwang.com"
-  "down": "55 Mbps"
-  "name": "\U0001F1FA\U0001F1F8US_36|1005KB/s"
-  "port": 11008
-  "protocol": "udp"
-  "server": "38.6.222.132"
-  "skip-cert-verify": true
-  "sni": "bing.com"
-  "type": "hysteria"
-  "up": "11 Mbps"
-  "udp": true
-- "name": "\U0001F1FA\U0001F1F8US_37|1.6MB/s"
-  "password": "1b609740-eec2-11ef-8543-f23c93136cb3"
+  "client-fingerprint": "chrome"
+  "name": "\U0001F1EC\U0001F1E7GB_3|1.2MB/s"
+  "network": "xhttp"
   "port": 443
-  "server": "9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com"
-  "sni": "9420e530-te8ao0-tfnl0i-au6.fmtdc1.sghuawei.com"
+  "server": "18.239.83.73"
   "tls": true
-  "type": "http"
-  "username": "1b609740-eec2-11ef-8543-f23c93136cb3"
+  "type": "vless"
   "udp": true
-- "name": "\U0001F1E6\U0001F1FAAU_1|2.0MB/s"
-  "port": 443
-  "server": "103.62.50.130"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "udp": true
+  "uuid": "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+  "xhttp-opts":
+    "host": "uk.marzex-special.sbs"
+    "mode": "packet-up"
+    "path": "/"
+  "xudp": true
+  "packet-encoding": "xudp"
+  "servername": "uk.marzex-special.sbs"
 - "alpn":
   - "h2"
   - "http/1.1"
   "client-fingerprint": "firefox"
   "encryption": "none"
-  "name": "\U0001F1F7\U0001F1FARU_1|1.2MB/s"
+  "name": "\U0001F1F7\U0001F1FARU_1|1.3MB/s"
   "network": "xhttp"
   "port": 8444
-  "server": "185.126.66.103"
+  "server": "193.111.204.15"
   "tls": true
   "type": "vless"
   "udp": true
   "uuid": "68e18236-7c1d-4649-b7a1-34a530e50b16"
   "xhttp-opts":
-    "host": "ru-366-72e2.tunel-to-russia.site"
+    "host": "ru-370-ebky.tunel-to-russia.site"
     "mode": "auto"
     "path": "/xh"
   "xudp": true
   "packet-encoding": "xudp"
-  "servername": "ru-366-72e2.tunel-to-russia.site"
+  "servername": "ru-370-ebky.tunel-to-russia.site"
+- "client-fingerprint": "chrome"
+  "name": "\U0001F1EC\U0001F1E7GB_4|1.2MB/s"
+  "network": "xhttp"
+  "port": 443
+  "server": "18.239.83.87"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+  "xhttp-opts":
+    "host": "uk.marzex-special.sbs"
+    "mode": "packet-up"
+    "path": "/"
+  "xudp": true
+  "packet-encoding": "xudp"
+  "servername": "uk.marzex-special.sbs"
 - "client-fingerprint": "firefox"
+  "name": "\U0001F1F7\U0001F1F4RO_1|1.4MB/s"
+  "network": "ws"
+  "port": 443
+  "server": "82.148.239.211"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322"
+  "ws-opts":
+    "headers":
+      "Host": ""
+      "User-Agent": "Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36"
+    "path": "/entry/aleque/de10"
+  "xudp": true
+  "packet-encoding": "xudp"
+  "servername": "de10-ru.node.aleque-cdn.net"
+- "client-fingerprint": "firefox"
+  "flow": "xtls-rprx-vision"
+  "name": "\U0001F1F3\U0001F1F1NL_3|1.1MB/s"
+  "network": "tcp"
+  "port": 52014
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+  "server": "95.155.131.25"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "xudp": true
+  "packet-encoding": "xudp"
+  "servername": "cloudflare.com"
+- "client-fingerprint": "chrome"
+  "name": "\U0001F1EC\U0001F1E7GB_5|1.2MB/s"
+  "network": "xhttp"
+  "port": 443
+  "server": "18.239.83.103"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
+  "xhttp-opts":
+    "host": "uk.marzex-special.sbs"
+    "mode": "packet-up"
+  "xudp": true
+  "packet-encoding": "xudp"
+  "servername": "uk.marzex-special.sbs"
+- "alpn":
+  - "h2"
+  "client-fingerprint": "chrome"
   "encryption": "none"
-  "flow": "xtls-rprx-vision"
-  "name": "\U0001F1FA\U0001F1F8US_38|3.5MB/s"
-  "network": "tcp"
-  "port": 443
-  "reality-opts":
-    "public-key": "nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg"
-    "short-id": "208fcaa5883d97bb"
-  "server": "178.214.127.50"
-  "tls": true
-  "type": "vless"
-  "udp": true
-  "uuid": "4e20435d-755d-49b5-894c-5e068b21389a"
-  "xudp": true
-  "packet-encoding": "xudp"
-  "servername": "s4z21lap4a.mail.ru"
-- "client-fingerprint": "edge"
-  "flow": "xtls-rprx-vision"
-  "name": "\U0001F1F9\U0001F1FCTW_1|2.9MB/s"
-  "network": "tcp"
-  "port": 443
-  "reality-opts":
-    "public-key": "rBFyJq1DxoyB3fpe3CKhmqxbtd6ZxXL10MwAk1_AmDk"
-    "short-id": "afefc2e3"
-  "server": "b6d31f8a209c-4175-43e9-a2c8-9f601d73be54.2745918063.top"
-  "tls": true
-  "type": "vless"
-  "udp": true
-  "uuid": "7dc278be-437f-4688-8a7b-09a487f13a54"
-  "xudp": true
-  "packet-encoding": "xudp"
-  "servername": "www.blender.org"
-- "alpn":
-  - "h3"
-  "client-fingerprint": "chrome"
-  "name": "\U0001F1EC\U0001F1E7GB_2|2.6MB/s"
+  "name": "\U0001F1F3\U0001F1F1NL_4|1.1MB/s"
   "network": "xhttp"
-  "port": 443
-  "server": "18.239.83.64"
-  "tls": true
-  "type": "vless"
-  "udp": true
-  "uuid": "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
-  "xhttp-opts":
-    "host": "uk.marzex-special.sbs"
-    "mode": "packet-up"
-    "path": "/"
-  "xudp": true
-  "packet-encoding": "xudp"
-  "servername": "uk.marzex-special.sbs"
-- "alpn":
-  - "h3"
-  "client-fingerprint": "chrome"
-  "name": "\U0001F1EC\U0001F1E7GB_3|2.2MB/s"
-  "network": "xhttp"
-  "port": 443
-  "server": "18.239.83.49"
-  "tls": true
-  "type": "vless"
-  "udp": true
-  "uuid": "3021ba56-3ed4-40b4-93a1-d5f4cee3d119"
-  "xhttp-opts":
-    "host": "uk.marzex-special.sbs"
-    "mode": "packet-up"
-    "path": "/"
-  "xudp": true
-  "packet-encoding": "xudp"
-  "servername": "uk.marzex-special.sbs"
-- "client-fingerprint": "firefox"
-  "flow": "xtls-rprx-vision"
-  "name": "\U0001F1F3\U0001F1F1NL_12|1.7MB/s"
-  "network": "tcp"
-  "port": 443
-  "reality-opts":
-    "public-key": "7hfcirs6-nnlG8lUlMjxMjAkDYYqcTQ68QtZXFy6SWI"
-    "short-id": "8a554f2a5bffb13f"
-  "server": "11a3aet.al3.kettlemoor.icu"
-  "tls": true
-  "type": "vless"
-  "udp": true
-  "uuid": "3bdb9b1b-7d0f-4ec0-a9b5-e141ea66ce2d"
-  "xudp": true
-  "packet-encoding": "xudp"
-  "servername": "11a3aet.al3.kettlemoor.icu"
-- "name": "\U0001F1E9\U0001F1EADE_9|3.2MB/s"
-  "password": ""
-  "port": 443
-  "server": "64.31.39.228"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "username": ""
-  "udp": true
-- "name": "\U0001F1E9\U0001F1EADE_10|2.3MB/s"
-  "password": "null"
-  "port": 9002
-  "server": "158.173.154.5"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "username": "null"
-  "udp": true
-- "name": "\U0001F1F7\U0001F1F4RO_12|1.5MB/s"
-  "password": ""
-  "port": 443
-  "server": "185.163.110.194"
-  "skip-cert-verify": true
-  "tls": true
-  "type": "http"
-  "username": ""
-  "udp": true
-- "name": "\U0001F1F7\U0001F1F4RO_13|3.4MB/s"
-  "port": 9002
-  "server": "193.176.84.22"
-  "skip-cert-verify": true
-  "sni": "www.bing.com"
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F7\U0001F1F4RO_14|2.1MB/s"
-  "port": 9002
-  "server": "193.176.84.21"
-  "skip-cert-verify": true
-  "sni": "www.bing.com"
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1F7\U0001F1F4RO_15|1.0MB/s"
-  "port": 9002
-  "server": "193.176.84.20"
-  "skip-cert-verify": true
-  "sni": "www.bing.com"
-  "tls": true
-  "type": "http"
-  "udp": true
-- "name": "\U0001F1EF\U0001F1F5JP_3|3.7MB/s"
-  "password": "6b7c1278-ff9d-11ee-84ca-f23c913c8d2b"
-  "port": 443
-  "server": "c5f5a67c-tdups0-tf8z9r-1pr35.jp.oshuawei.com"
-  "sni": "c5f5a67c-tdups0-tf8z9r-1pr35.jp.oshuawei.com"
-  "tls": true
-  "type": "http"
-  "username": "6b7c1278-ff9d-11ee-84ca-f23c913c8d2b"
-  "udp": true
-- "name": "\U0001F1EC\U0001F1E7GB_4|2.6MB/s"
-  "password": "6b7c1278-ff9d-11ee-84ca-f23c913c8d2b"
-  "port": 443
-  "server": "5b33bfe4-tdups0-tf8z9r-1pr35.uk.oshuawei.com"
-  "tls": true
-  "type": "http"
-  "username": "6b7c1278-ff9d-11ee-84ca-f23c913c8d2b"
-  "udp": true
-  "sni": "5b33bfe4-tdups0-tf8z9r-1pr35.uk.oshuawei.com"
-- "name": "\U0001F1ED\U0001F1F0HK_1|2.6MB/s"
-  "password": "<password>"
   "port": 8443
-  "server": "61711f60-tdups0-tf8z9r-1pr35.hkt.cdnhuawei.com"
+  "server": "gcgliii.figlimigli.ink"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "65844f14-b9b4-4c2f-9565-66bda6266ff7"
+  "xhttp-opts":
+    "mode": "stream-up"
+    "path": "/orbit/acb41978d52a339771d00d9337ae4402"
+  "xudp": true
+  "packet-encoding": "xudp"
+  "servername": "gcgliii.figlimigli.ink"
+- "alpn":
+  - "h2"
+  - "http/1.1"
+  "client-fingerprint": "chrome"
+  "encryption": "none"
+  "name": "\U0001F1E9\U0001F1EADE_2|1.7MB/s"
+  "network": "xhttp"
+  "port": 443
+  "server": "45.147.159.56"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "7ab616b5-0872-442e-9593-b9522ddf251d"
+  "xhttp-opts":
+    "host": "mama1a.baklajann.ru"
+    "mode": "auto"
+    "path": "/"
+    "reuse-settings":
+      "h-keep-alive-period": 30
+      "h-max-request-times": "600-900"
+      "h-max-reusable-secs": "1800-3000"
+      "max-connections": "4"
+    "sc-max-each-post-bytes": 524288
+  "xudp": true
+  "packet-encoding": "xudp"
+  "servername": "mama1a.baklajann.ru"
+- "name": "\U0001F1E8\U0001F1E6CA_1|2.4MB/s"
+  "password": ""
+  "port": 9443
+  "server": "181.215.52.16"
+  "skip-cert-verify": true
   "tls": true
   "type": "http"
-  "username": "6b7c1278-ff9d-11ee-84ca-f23c913c8d2b"
+  "username": ""
   "udp": true
-  "sni": "61711f60-tdups0-tf8z9r-1pr35.hkt.cdnhuawei.com"
+- "name": "\U0001F1E8\U0001F1E6CA_2|2.0MB/s"
+  "password": ""
+  "port": 443
+  "server": "206.223.183.21"
+  "skip-cert-verify": true
+  "tls": true
+  "type": "http"
+  "username": ""
+  "udp": true
+- "name": "\U0001F1FA\U0001F1F8US_6|1.8MB/s"
+  "password": "6286105c-fb6d-11ef-be96-f23c93136cb3"
+  "port": 5443
+  "server": "3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com"
+  "skip-cert-verify": true
+  "tls": true
+  "type": "http"
+  "username": "6286105c-fb6d-11ef-be96-f23c93136cb3"
+  "udp": true
+  "sni": "3a34a055-te8ao0-telzv3-4550.fmtdc1.sghuawei.com"
+- "name": "\U0001F1F9\U0001F1FCTW_2|2.4MB/s"
+  "password": "exaxgqkKkd0TAMrCxeonWg=="
+  "port": 1443
+  "server": "twmoon1-cdn-route.couldflare-cdn.com"
+  "tls": true
+  "type": "http"
+  "udp": true
+  "username": "mrwdfNTD8M79LCukCieldrqZWqs="
+  "sni": "twmoon1-cdn-route.couldflare-cdn.com"
 "proxy-groups":
 - "name": "\U0001F680 节点选择"
   "type": "select"
