@@ -1,0 +1,336 @@
+# Mirrored from https://github.com/xyfqzy/free-nodes (branch main, path docs/subscriptions/clash.yaml)
+# Sanitized by scripts/update.py: allow-lan=false, no external-controller.
+# Node definitions and proxy-groups are kept from the source.
+"proxies":
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "20"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com"
+  "obfs": ""
+  "port": "20022"
+  "protocol": "udp"
+  "server": "137.175.82.42"
+  "skip-cert-verify": true
+  "sni": ""
+  "type": "hysteria"
+  "up": "20"
+- "name": "\U0001F1F2\U0001F1FDMX - udptoos.com"
+  "password": "VvUAFi2E"
+  "port": "62000"
+  "server": "72.57.228.87"
+  "skip-cert-verify": true
+  "type": "socks5"
+  "username": "UBXich0K"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #2"
+  "obfs": ""
+  "port": "25673"
+  "protocol": ""
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": ""
+  "type": "hysteria"
+  "up": "11"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #3"
+  "obfs": ""
+  "port": "25671"
+  "protocol": ""
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": "bing.com"
+  "type": "hysteria"
+  "up": "11"
+- "client-fingerprint": "chrome"
+  "encryption": "none"
+  "flow": "xtls-rprx-vision"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #4"
+  "network": "tcp"
+  "port": "52014"
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+  "server": "68.67.199.70"
+  "servername": "cloudflare.com"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "xudp": true
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "20"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #5"
+  "obfs": ""
+  "port": "25674"
+  "protocol": ""
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": "bing.com"
+  "type": "hysteria"
+  "up": "20"
+- "name": "\U0001F1F2\U0001F1FDMX - udptoos.com #2"
+  "password": "VvUAFi2E"
+  "port": "62000"
+  "server": "72.57.228.30"
+  "skip-cert-verify": true
+  "type": "socks5"
+  "username": "UBXich0K"
+- "client-fingerprint": "chrome"
+  "flow": "xtls-rprx-vision"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #6"
+  "network": "raw"
+  "port": "52014"
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+  "server": "68.67.199.70"
+  "servername": "cloudflare.com"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "xudp": true
+- "client-fingerprint": "chrome"
+  "encryption": "none"
+  "flow": "xtls-rprx-vision"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #7"
+  "network": "tcp"
+  "port": "52014"
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+  "server": "38.91.106.78"
+  "servername": "cloudflare.com"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "xudp": true
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #8"
+  "obfs": ""
+  "port": "25672"
+  "protocol": ""
+  "server": "137.175.82.43"
+  "skip-cert-verify": true
+  "sni": "bing.com"
+  "type": "hysteria"
+  "up": "11"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "20"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #9"
+  "obfs": ""
+  "port": "25674"
+  "protocol": ""
+  "server": "38.174.184.195"
+  "skip-cert-verify": true
+  "sni": ""
+  "type": "hysteria"
+  "up": "20"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #10"
+  "obfs": ""
+  "port": "45678"
+  "protocol": ""
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": ""
+  "type": "hysteria"
+  "up": "11"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #11"
+  "obfs": ""
+  "port": "25671"
+  "protocol": "udp"
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": ""
+  "type": "hysteria"
+  "up": "11"
+- "cipher": "chacha20-ietf-poly1305"
+  "name": "\U0001F1F3\U0001F1F1NL - udptoos.com"
+  "password": "bAXUAxdMDugtgSGpm2JAzD"
+  "port": "21853"
+  "server": "213.109.147.121"
+  "type": "ss"
+  "udp": true
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #12"
+  "obfs": ""
+  "port": "45678"
+  "protocol": ""
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": "bing.com"
+  "type": "hysteria"
+  "up": "11"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #13"
+  "obfs": ""
+  "port": "25671"
+  "protocol": ""
+  "server": "137.175.82.42"
+  "skip-cert-verify": true
+  "sni": ""
+  "type": "hysteria"
+  "up": "11"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "100"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #14"
+  "obfs": ""
+  "port": "35678"
+  "protocol": ""
+  "server": "204.202.24.20"
+  "skip-cert-verify": true
+  "sni": "www.bing.com"
+  "type": "hysteria"
+  "up": "100"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #15"
+  "obfs": ""
+  "port": "25673"
+  "protocol": ""
+  "server": "137.175.82.44"
+  "skip-cert-verify": true
+  "sni": "bing.com"
+  "type": "hysteria"
+  "up": "11"
+- "name": "\U0001F1FA\U0001F1F8US - udptoos.com #16"
+  "password": "75bPoRcB"
+  "port": "62000"
+  "server": "216.132.114.27"
+  "skip-cert-verify": true
+  "type": "socks5"
+  "username": "JzufiJ62"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #17"
+  "obfs": ""
+  "port": "25673"
+  "protocol": ""
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": "bing.com"
+  "type": "hysteria"
+  "up": "11"
+- "encryption": "mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM"
+  "http-opts":
+    "headers":
+      "Host":
+      - "tgju.org"
+    "path":
+    - "/api/v1/stream"
+  "name": "\U0001F1E9\U0001F1EADE - udptoos.com"
+  "network": "http"
+  "port": "80"
+  "server": "grs2.camellora1.ir"
+  "type": "vless"
+  "udp": true
+  "uuid": "f45a9021-3ce4-419b-9c43-c1f1703ee168"
+  "xudp": true
+- "alpn":
+  - "h2"
+  - "http/1.1"
+  "client-fingerprint": "chrome"
+  "encryption": "none"
+  "name": "\U0001F1EA\U0001F1EAEE - udptoos.com"
+  "network": "xhttp"
+  "port": "8443"
+  "server": "132.243.65.220"
+  "servername": "ee3.relayhub.icu"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+  "xhttp-opts":
+    "mode": "packet-up"
+    "path": "/connect"
+  "xudp": true
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "20"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #18"
+  "obfs": ""
+  "port": "35678"
+  "protocol": ""
+  "server": "204.202.24.21"
+  "skip-cert-verify": true
+  "sni": "www.bing.com"
+  "type": "hysteria"
+  "up": "20"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "20"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #19"
+  "obfs": ""
+  "port": "35678"
+  "protocol": ""
+  "server": "204.202.24.21"
+  "skip-cert-verify": true
+  "sni": ""
+  "type": "hysteria"
+  "up": "20"
+- "cipher": "aes-256-gcm"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #20"
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  "port": "19999"
+  "server": "169.197.141.149"
+  "type": "ss"
+  "udp": true
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US - udptoos.com #21"
+  "obfs": ""
+  "port": "25672"
+  "protocol": ""
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": "bing.com"
+  "type": "hysteria"
+  "up": "11"
+- "name": "\U0001F1EF\U0001F1F5JP - udptoos.com"
+  "password": "EGJDy5Kg"
+  "port": "42000"
+  "server": "103.248.150.50"
+  "skip-cert-verify": true
+  "type": "socks5"
+  "username": "paZFN3JA"
+"proxy-groups": []
+"allow-lan": false

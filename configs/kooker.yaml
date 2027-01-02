@@ -1,0 +1,869 @@
+# Mirrored from https://github.com/kooker/FreeSubsCheck (branch main, path mihomo.yaml)
+# Sanitized by scripts/update.py: allow-lan=false, no external-controller.
+# Node definitions and proxy-groups are kept from the source.
+"proxies":
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "20"
+  "name": "\U0001F1FA\U0001F1F8US_1|862KB/s"
+  "obfs": ""
+  "port": 20022
+  "protocol": "udp"
+  "server": "137.175.82.42"
+  "skip-cert-verify": true
+  "sni": ""
+  "type": "hysteria"
+  "up": "20"
+  "disable-sni": true
+  "auth-str": "dongtaiwang.com"
+- "name": "\U0001F1F2\U0001F1FDMX_1|2.2MB/s"
+  "password": "VvUAFi2E"
+  "port": 62000
+  "server": "72.57.228.87"
+  "skip-cert-verify": true
+  "type": "socks5"
+  "username": "UBXich0K"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US_2|688KB/s"
+  "obfs": ""
+  "port": 25673
+  "protocol": ""
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": ""
+  "type": "hysteria"
+  "up": "11"
+  "disable-sni": true
+  "auth-str": "dongtaiwang.com"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US_3|894KB/s"
+  "obfs": ""
+  "port": 25671
+  "protocol": ""
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": "bing.com"
+  "type": "hysteria"
+  "up": "11"
+  "auth-str": "dongtaiwang.com"
+- "client-fingerprint": "chrome"
+  "encryption": "none"
+  "flow": "xtls-rprx-vision"
+  "name": "\U0001F1FA\U0001F1F8US_4|1.7MB/s"
+  "network": "tcp"
+  "port": 52014
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+  "server": "68.67.199.70"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "xudp": true
+  "servername": "cloudflare.com"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "20"
+  "name": "\U0001F1FA\U0001F1F8US_5|1.1MB/s"
+  "obfs": ""
+  "port": 25674
+  "protocol": ""
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": "bing.com"
+  "type": "hysteria"
+  "up": "20"
+  "auth-str": "dongtaiwang.com"
+- "name": "\U0001F1F2\U0001F1FDMX_2|1.4MB/s"
+  "password": "VvUAFi2E"
+  "port": 62000
+  "server": "72.57.228.30"
+  "skip-cert-verify": true
+  "type": "socks5"
+  "username": "UBXich0K"
+- "client-fingerprint": "chrome"
+  "flow": "xtls-rprx-vision"
+  "name": "\U0001F1FA\U0001F1F8US_6|1.4MB/s"
+  "network": "raw"
+  "port": 52014
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+  "server": "68.67.199.70"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "xudp": true
+  "servername": "cloudflare.com"
+- "client-fingerprint": "chrome"
+  "encryption": "none"
+  "flow": "xtls-rprx-vision"
+  "name": "\U0001F1FA\U0001F1F8US_7|620KB/s"
+  "network": "tcp"
+  "port": 52014
+  "reality-opts":
+    "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+    "short-id": "d4b7e8c1a9f2b3e5"
+  "server": "38.91.106.78"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  "xudp": true
+  "servername": "cloudflare.com"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US_8|728KB/s"
+  "obfs": ""
+  "port": 25672
+  "protocol": ""
+  "server": "137.175.82.43"
+  "skip-cert-verify": true
+  "sni": "bing.com"
+  "type": "hysteria"
+  "up": "11"
+  "auth-str": "dongtaiwang.com"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "20"
+  "name": "\U0001F1FA\U0001F1F8US_9|523KB/s"
+  "obfs": ""
+  "port": 25674
+  "protocol": ""
+  "server": "38.174.184.195"
+  "skip-cert-verify": true
+  "sni": ""
+  "type": "hysteria"
+  "up": "20"
+  "disable-sni": true
+  "auth-str": "dongtaiwang.com"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US_10|717KB/s"
+  "obfs": ""
+  "port": 45678
+  "protocol": ""
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": ""
+  "type": "hysteria"
+  "up": "11"
+  "disable-sni": true
+  "auth-str": "dongtaiwang.com"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US_11|930KB/s"
+  "obfs": ""
+  "port": 25671
+  "protocol": "udp"
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": ""
+  "type": "hysteria"
+  "up": "11"
+  "disable-sni": true
+  "auth-str": "dongtaiwang.com"
+- "cipher": "chacha20-ietf-poly1305"
+  "name": "❓Other_1|1.5MB/s"
+  "password": "bAXUAxdMDugtgSGpm2JAzD"
+  "port": 21853
+  "server": "213.109.147.121"
+  "type": "ss"
+  "udp": true
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US_12|1.6MB/s"
+  "obfs": ""
+  "port": 45678
+  "protocol": ""
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": "bing.com"
+  "type": "hysteria"
+  "up": "11"
+  "auth-str": "dongtaiwang.com"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US_13|906KB/s"
+  "obfs": ""
+  "port": 25671
+  "protocol": ""
+  "server": "137.175.82.42"
+  "skip-cert-verify": true
+  "sni": ""
+  "type": "hysteria"
+  "up": "11"
+  "disable-sni": true
+  "auth-str": "dongtaiwang.com"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "100"
+  "name": "\U0001F1FA\U0001F1F8US_14|1.4MB/s"
+  "obfs": ""
+  "port": 35678
+  "protocol": ""
+  "server": "204.202.24.20"
+  "skip-cert-verify": true
+  "sni": "www.bing.com"
+  "type": "hysteria"
+  "up": "100"
+  "auth-str": "dongtaiwang.com"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US_15|1.0MB/s"
+  "obfs": ""
+  "port": 25673
+  "protocol": ""
+  "server": "137.175.82.44"
+  "skip-cert-verify": true
+  "sni": "bing.com"
+  "type": "hysteria"
+  "up": "11"
+  "auth-str": "dongtaiwang.com"
+- "name": "\U0001F1FA\U0001F1F8US_16|1.3MB/s"
+  "password": "75bPoRcB"
+  "port": 62000
+  "server": "216.132.114.27"
+  "skip-cert-verify": true
+  "type": "socks5"
+  "username": "JzufiJ62"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US_17|1.2MB/s"
+  "obfs": ""
+  "port": 25673
+  "protocol": ""
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": "bing.com"
+  "type": "hysteria"
+  "up": "11"
+  "auth-str": "dongtaiwang.com"
+- "encryption": "mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM"
+  "http-opts":
+    "headers":
+      "Host":
+      - "tgju.org"
+    "path":
+    - "/api/v1/stream"
+  "name": "\U0001F1E9\U0001F1EADE_1|882KB/s"
+  "network": "http"
+  "port": 80
+  "server": "grs2.camellora1.ir"
+  "type": "vless"
+  "udp": true
+  "uuid": "f45a9021-3ce4-419b-9c43-c1f1703ee168"
+  "xudp": true
+- "alpn":
+  - "h2"
+  - "http/1.1"
+  "client-fingerprint": "chrome"
+  "encryption": "none"
+  "name": "\U0001F1EA\U0001F1EAEE_1|1.4MB/s"
+  "network": "xhttp"
+  "port": 8443
+  "server": "132.243.65.220"
+  "tls": true
+  "type": "vless"
+  "udp": true
+  "uuid": "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+  "xhttp-opts":
+    "mode": "packet-up"
+    "path": "/connect"
+  "xudp": true
+  "servername": "ee3.relayhub.icu"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "20"
+  "name": "\U0001F1FA\U0001F1F8US_18|1.2MB/s"
+  "obfs": ""
+  "port": 35678
+  "protocol": ""
+  "server": "204.202.24.21"
+  "skip-cert-verify": true
+  "sni": "www.bing.com"
+  "type": "hysteria"
+  "up": "20"
+  "auth-str": "dongtaiwang.com"
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "20"
+  "name": "\U0001F1FA\U0001F1F8US_19|895KB/s"
+  "obfs": ""
+  "port": 35678
+  "protocol": ""
+  "server": "204.202.24.21"
+  "skip-cert-verify": true
+  "sni": ""
+  "type": "hysteria"
+  "up": "20"
+  "disable-sni": true
+  "auth-str": "dongtaiwang.com"
+- "cipher": "aes-256-gcm"
+  "name": "\U0001F1FA\U0001F1F8US_20|1.0MB/s"
+  "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  "port": 19999
+  "server": "169.197.141.149"
+  "type": "ss"
+  "udp": true
+- "alpn":
+  - "h3"
+  "auth_str": "dongtaiwang.com"
+  "down": "55"
+  "name": "\U0001F1FA\U0001F1F8US_21|1.3MB/s"
+  "obfs": ""
+  "port": 25672
+  "protocol": ""
+  "server": "137.175.82.41"
+  "skip-cert-verify": true
+  "sni": "bing.com"
+  "type": "hysteria"
+  "up": "11"
+  "auth-str": "dongtaiwang.com"
+- "name": "\U0001F1EF\U0001F1F5JP_1|1.3MB/s"
+  "password": "EGJDy5Kg"
+  "port": 42000
+  "server": "103.248.150.50"
+  "skip-cert-verify": true
+  "type": "socks5"
+  "username": "paZFN3JA"
+"proxy-groups":
+- "name": "\U0001F680 节点选择"
+  "type": "select"
+  "proxies":
+  - "♻️ 自动选择"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1F8\U0001F1EC 狮城节点"
+  - "\U0001F1EF\U0001F1F5 日本节点"
+  - "\U0001F1FA\U0001F1F2 美国节点"
+  - "\U0001F1F0\U0001F1F7 韩国节点"
+  - "\U0001F680 手动切换"
+  - "DIRECT"
+- "name": "\U0001F680 手动切换"
+  "include-all": true
+  "type": "select"
+- "name": "♻️ 自动选择"
+  "type": "url-test"
+  "include-all": true
+  "interval": 300
+  "tolerance": 50
+- "name": "\U0001F4F2 电报消息"
+  "type": "select"
+  "proxies":
+  - "\U0001F680 节点选择"
+  - "♻️ 自动选择"
+  - "\U0001F1F8\U0001F1EC 狮城节点"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1EF\U0001F1F5 日本节点"
+  - "\U0001F1FA\U0001F1F2 美国节点"
+  - "\U0001F1F0\U0001F1F7 韩国节点"
+  - "\U0001F680 手动切换"
+  - "DIRECT"
+- "name": "\U0001F4AC Ai平台"
+  "type": "select"
+  "proxies":
+  - "\U0001F680 节点选择"
+  - "♻️ 自动选择"
+  - "\U0001F1F8\U0001F1EC 狮城节点"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1EF\U0001F1F5 日本节点"
+  - "\U0001F1FA\U0001F1F2 美国节点"
+  - "\U0001F1F0\U0001F1F7 韩国节点"
+  - "\U0001F680 手动切换"
+  - "DIRECT"
+- "name": "\U0001F4F9 油管视频"
+  "type": "select"
+  "proxies":
+  - "\U0001F680 节点选择"
+  - "♻️ 自动选择"
+  - "\U0001F1F8\U0001F1EC 狮城节点"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1EF\U0001F1F5 日本节点"
+  - "\U0001F1FA\U0001F1F2 美国节点"
+  - "\U0001F1F0\U0001F1F7 韩国节点"
+  - "\U0001F680 手动切换"
+  - "DIRECT"
+- "name": "\U0001F3A5 奈飞视频"
+  "type": "select"
+  "proxies":
+  - "\U0001F680 节点选择"
+  - "♻️ 自动选择"
+  - "\U0001F3A5 奈飞节点"
+  - "\U0001F1F8\U0001F1EC 狮城节点"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1EF\U0001F1F5 日本节点"
+  - "\U0001F1FA\U0001F1F2 美国节点"
+  - "\U0001F1F0\U0001F1F7 韩国节点"
+  - "\U0001F680 手动切换"
+  - "DIRECT"
+- "name": "\U0001F4FA 巴哈姆特"
+  "type": "select"
+  "proxies":
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F680 节点选择"
+  - "\U0001F680 手动切换"
+  - "DIRECT"
+- "name": "\U0001F4FA 哔哩哔哩"
+  "type": "select"
+  "proxies":
+  - "\U0001F3AF 全球直连"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+- "name": "\U0001F30D 国外媒体"
+  "type": "select"
+  "proxies":
+  - "\U0001F680 节点选择"
+  - "♻️ 自动选择"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1F8\U0001F1EC 狮城节点"
+  - "\U0001F1EF\U0001F1F5 日本节点"
+  - "\U0001F1FA\U0001F1F2 美国节点"
+  - "\U0001F1F0\U0001F1F7 韩国节点"
+  - "\U0001F680 手动切换"
+  - "DIRECT"
+- "name": "\U0001F30F 国内媒体"
+  "type": "select"
+  "proxies":
+  - "DIRECT"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1F8\U0001F1EC 狮城节点"
+  - "\U0001F1EF\U0001F1F5 日本节点"
+  - "\U0001F680 手动切换"
+- "name": "\U0001F4E2 谷歌FCM"
+  "type": "select"
+  "proxies":
+  - "DIRECT"
+  - "\U0001F680 节点选择"
+  - "\U0001F1FA\U0001F1F2 美国节点"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1F8\U0001F1EC 狮城节点"
+  - "\U0001F1EF\U0001F1F5 日本节点"
+  - "\U0001F1F0\U0001F1F7 韩国节点"
+  - "\U0001F680 手动切换"
+- "name": "Ⓜ️ 微软Bing"
+  "type": "select"
+  "proxies":
+  - "DIRECT"
+  - "\U0001F680 节点选择"
+  - "\U0001F1FA\U0001F1F2 美国节点"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1F8\U0001F1EC 狮城节点"
+  - "\U0001F1EF\U0001F1F5 日本节点"
+  - "\U0001F1F0\U0001F1F7 韩国节点"
+  - "\U0001F680 手动切换"
+- "name": "Ⓜ️ 微软云盘"
+  "type": "select"
+  "proxies":
+  - "DIRECT"
+  - "\U0001F680 节点选择"
+  - "\U0001F1FA\U0001F1F2 美国节点"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1F8\U0001F1EC 狮城节点"
+  - "\U0001F1EF\U0001F1F5 日本节点"
+  - "\U0001F1F0\U0001F1F7 韩国节点"
+  - "\U0001F680 手动切换"
+- "name": "Ⓜ️ 微软服务"
+  "type": "select"
+  "proxies":
+  - "\U0001F680 节点选择"
+  - "DIRECT"
+  - "\U0001F1FA\U0001F1F2 美国节点"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1F8\U0001F1EC 狮城节点"
+  - "\U0001F1EF\U0001F1F5 日本节点"
+  - "\U0001F1F0\U0001F1F7 韩国节点"
+  - "\U0001F680 手动切换"
+- "name": "\U0001F34E 苹果服务"
+  "type": "select"
+  "proxies":
+  - "DIRECT"
+  - "\U0001F680 节点选择"
+  - "\U0001F1FA\U0001F1F2 美国节点"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1F8\U0001F1EC 狮城节点"
+  - "\U0001F1EF\U0001F1F5 日本节点"
+  - "\U0001F1F0\U0001F1F7 韩国节点"
+  - "\U0001F680 手动切换"
+- "name": "\U0001F3AE 游戏平台"
+  "type": "select"
+  "proxies":
+  - "DIRECT"
+  - "\U0001F680 节点选择"
+  - "\U0001F1FA\U0001F1F2 美国节点"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1F8\U0001F1EC 狮城节点"
+  - "\U0001F1EF\U0001F1F5 日本节点"
+  - "\U0001F1F0\U0001F1F7 韩国节点"
+  - "\U0001F680 手动切换"
+- "name": "\U0001F3B6 网易音乐"
+  "type": "select"
+  "include-all": true
+  "filter": "(?i)网易|音乐|NetEase|Music"
+  "proxies":
+  - "DIRECT"
+  - "\U0001F680 节点选择"
+  - "♻️ 自动选择"
+- "name": "\U0001F3AF 全球直连"
+  "type": "select"
+  "proxies":
+  - "DIRECT"
+  - "\U0001F680 节点选择"
+  - "♻️ 自动选择"
+- "name": "\U0001F6D1 广告拦截"
+  "type": "select"
+  "proxies":
+  - "REJECT"
+  - "DIRECT"
+- "name": "\U0001F343 应用净化"
+  "type": "select"
+  "proxies":
+  - "REJECT"
+  - "DIRECT"
+- "name": "\U0001F41F 漏网之鱼"
+  "type": "select"
+  "proxies":
+  - "\U0001F680 节点选择"
+  - "♻️ 自动选择"
+  - "DIRECT"
+  - "\U0001F1ED\U0001F1F0 香港节点"
+  - "\U0001F1E8\U0001F1F3 台湾节点"
+  - "\U0001F1F8\U0001F1EC 狮城节点"
+  - "\U0001F1EF\U0001F1F5 日本节点"
+  - "\U0001F1FA\U0001F1F2 美国节点"
+  - "\U0001F1F0\U0001F1F7 韩国节点"
+  - "\U0001F680 手动切换"
+- "name": "\U0001F1ED\U0001F1F0 香港节点"
+  "include-all": true
+  "filter": "(?i)港|HK|hk|Hong Kong|HongKong|hongkong"
+  "type": "url-test"
+  "interval": 300
+  "tolerance": 50
+- "name": "\U0001F1EF\U0001F1F5 日本节点"
+  "include-all": true
+  "filter": "(?i)日本|川日|东京|大阪|泉日|埼玉|沪日|深日|JP|Japan"
+  "type": "url-test"
+  "interval": 300
+  "tolerance": 50
+- "name": "\U0001F1FA\U0001F1F2 美国节点"
+  "include-all": true
+  "filter": "(?i)美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States"
+  "type": "url-test"
+  "interval": 300
+  "tolerance": 50
+- "name": "\U0001F1E8\U0001F1F3 台湾节点"
+  "include-all": true
+  "filter": "(?i)台|新北|彰化|TW|Taiwan"
+  "type": "url-test"
+  "interval": 300
+  "tolerance": 50
+- "name": "\U0001F1F8\U0001F1EC 狮城节点"
+  "include-all": true
+  "filter": "(?i)新加坡|坡|狮城|SG|Singapore"
+  "type": "url-test"
+  "interval": 300
+  "tolerance": 50
+- "name": "\U0001F1F0\U0001F1F7 韩国节点"
+  "include-all": true
+  "filter": "(?i)KR|Korea|KOR|首尔|韩|韓"
+  "type": "url-test"
+  "interval": 300
+  "tolerance": 50
+- "name": "\U0001F3A5 奈飞节点"
+  "include-all": true
+  "filter": "(?i)NF|奈飞|解锁|Netflix|NETFLIX|Media"
+  "type": "select"
+"rule-providers":
+  "LocalAreaNetwork":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/LocalAreaNetwork.list"
+    "path": "./ruleset/LocalAreaNetwork.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "UnBan":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/UnBan.list"
+    "path": "./ruleset/UnBan.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "BanAD":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/BanAD.list"
+    "path": "./ruleset/BanAD.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "BanProgramAD":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/BanProgramAD.list"
+    "path": "./ruleset/BanProgramAD.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "GoogleFCM":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/GoogleFCM.list"
+    "path": "./ruleset/GoogleFCM.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "GoogleCN":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/GoogleCN.list"
+    "path": "./ruleset/GoogleCN.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "SteamCN":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/SteamCN.list"
+    "path": "./ruleset/SteamCN.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "Bing":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Bing.list"
+    "path": "./ruleset/Bing.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "OneDrive":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/OneDrive.list"
+    "path": "./ruleset/OneDrive.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "Microsoft":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Microsoft.list"
+    "path": "./ruleset/Microsoft.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "Apple":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Apple.list"
+    "path": "./ruleset/Apple.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "Telegram":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Telegram.list"
+    "path": "./ruleset/Telegram.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "AI":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/AI.list"
+    "path": "./ruleset/AI.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "OpenAi":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/OpenAi.list"
+    "path": "./ruleset/OpenAi.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "NetEaseMusic":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/NetEaseMusic.list"
+    "path": "./ruleset/NetEaseMusic.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "Epic":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Epic.list"
+    "path": "./ruleset/Epic.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "Origin":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Origin.list"
+    "path": "./ruleset/Origin.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "Sony":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Sony.list"
+    "path": "./ruleset/Sony.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "Steam":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Steam.list"
+    "path": "./ruleset/Steam.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "Nintendo":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Nintendo.list"
+    "path": "./ruleset/Nintendo.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "YouTube":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/YouTube.list"
+    "path": "./ruleset/YouTube.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "Netflix":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Netflix.list"
+    "path": "./ruleset/Netflix.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "Bahamut":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Bahamut.list"
+    "path": "./ruleset/Bahamut.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "BilibiliHMT":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/BilibiliHMT.list"
+    "path": "./ruleset/BilibiliHMT.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "Bilibili":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Ruleset/Bilibili.list"
+    "path": "./ruleset/Bilibili.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "ChinaMedia":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ChinaMedia.list"
+    "path": "./ruleset/ChinaMedia.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "ProxyMedia":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ProxyMedia.list"
+    "path": "./ruleset/ProxyMedia.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "ProxyGFWlist":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ProxyGFWlist.list"
+    "path": "./ruleset/ProxyGFWlist.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "ChinaDomain":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ChinaDomain.list"
+    "path": "./ruleset/ChinaDomain.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "ChinaCompanyIp":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ChinaCompanyIp.list"
+    "path": "./ruleset/ChinaCompanyIp.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+  "Download":
+    "url": "https://testingcf.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Download.list"
+    "path": "./ruleset/Download.list"
+    "behavior": "classical"
+    "interval": 86400
+    "format": "text"
+    "type": "http"
+"rules":
+- "PROCESS-NAME,subs-check.exe,\U0001F3AF 全球直连"
+- "PROCESS-NAME,subs-check,\U0001F3AF 全球直连"
+- "RULE-SET,LocalAreaNetwork,\U0001F3AF 全球直连"
+- "RULE-SET,UnBan,\U0001F3AF 全球直连"
+- "RULE-SET,BanAD,\U0001F6D1 广告拦截"
+- "RULE-SET,BanProgramAD,\U0001F343 应用净化"
+- "RULE-SET,GoogleFCM,\U0001F4E2 谷歌FCM"
+- "RULE-SET,GoogleCN,\U0001F3AF 全球直连"
+- "RULE-SET,SteamCN,\U0001F3AF 全球直连"
+- "RULE-SET,Bing,Ⓜ️ 微软Bing"
+- "RULE-SET,OneDrive,Ⓜ️ 微软云盘"
+- "RULE-SET,Microsoft,Ⓜ️ 微软服务"
+- "RULE-SET,Apple,\U0001F34E 苹果服务"
+- "RULE-SET,Telegram,\U0001F4F2 电报消息"
+- "RULE-SET,AI,\U0001F4AC Ai平台"
+- "RULE-SET,NetEaseMusic,\U0001F3B6 网易音乐"
+- "RULE-SET,Epic,\U0001F3AE 游戏平台"
+- "RULE-SET,Origin,\U0001F3AE 游戏平台"
+- "RULE-SET,Sony,\U0001F3AE 游戏平台"
+- "RULE-SET,Steam,\U0001F3AE 游戏平台"
+- "RULE-SET,Nintendo,\U0001F3AE 游戏平台"
+- "RULE-SET,YouTube,\U0001F4F9 油管视频"
+- "RULE-SET,Netflix,\U0001F3A5 奈飞视频"
+- "RULE-SET,Bahamut,\U0001F4FA 巴哈姆特"
+- "RULE-SET,BilibiliHMT,\U0001F4FA 哔哩哔哩"
+- "RULE-SET,Bilibili,\U0001F4FA 哔哩哔哩"
+- "RULE-SET,ChinaMedia,\U0001F30F 国内媒体"
+- "RULE-SET,ProxyMedia,\U0001F30D 国外媒体"
+- "RULE-SET,ProxyGFWlist,\U0001F680 节点选择"
+- "RULE-SET,ChinaDomain,\U0001F3AF 全球直连"
+- "RULE-SET,ChinaCompanyIp,\U0001F3AF 全球直连"
+- "RULE-SET,Download,\U0001F3AF 全球直连"
+- "GEOIP,CN,\U0001F3AF 全球直连"
+- "MATCH,\U0001F41F 漏网之鱼"
+"allow-lan": false
